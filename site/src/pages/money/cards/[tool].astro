@@ -1,0 +1,31 @@
+---
+import ToolPage from '@/components/ToolPage.astro';
+import FinderTool from '@/components/tools/FinderTool';
+import CompareTool from '@/components/tools/CompareTool';
+import PickTool from '@/components/tools/PickTool';
+import LoungeTool from '@/components/tools/LoungeTool';
+import RewardsTool from '@/components/tools/RewardsTool';
+import FeeWaiverTool from '@/components/tools/FeeWaiverTool';
+import ForexTool from '@/components/tools/ForexTool';
+import InterestTool from '@/components/tools/InterestTool';
+import StatementTool from '@/components/tools/StatementTool';
+import { CARD_TOOLS, type CardToolSlug } from '@/lib/cards/registry';
+import { getPopularPairs } from '@/lib/cards/loader';
+
+export function getStaticPaths() {
+  return CARD_TOOLS.map((t) => ({ params: { tool: t.slug } }));
+}
+const slug = Astro.params.tool as CardToolSlug;
+const pairs = slug === 'compare' ? getPopularPairs() : [];
+---
+<ToolPage slug={slug}>
+  {slug === 'finder' && <FinderTool client:load />}
+  {slug === 'compare' && <CompareTool pairs={pairs} client:load />}
+  {slug === 'pick' && <PickTool client:load />}
+  {slug === 'lounge' && <LoungeTool client:load />}
+  {slug === 'rewards' && <RewardsTool client:load />}
+  {slug === 'fee-waiver' && <FeeWaiverTool client:load />}
+  {slug === 'forex' && <ForexTool client:load />}
+  {slug === 'interest' && <InterestTool client:load />}
+  {slug === 'statement' && <StatementTool client:load />}
+</ToolPage>

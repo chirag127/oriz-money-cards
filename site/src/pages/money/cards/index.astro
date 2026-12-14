@@ -1,0 +1,58 @@
+---
+import AdArea from '@/components/AdArea';
+import CardsLayout from '@/layouts/CardsLayout.astro';
+import { getIssuers, getPopularPairs, loadAllCards } from '@/lib/cards/loader';
+import { compareHref, issuerHref } from '@/lib/cards/paths';
+import { CARD_TOOL_GROUPS, CARD_TOOLS, toolHref } from '@/lib/cards/registry';
+import { absoluteUrl, SITE, withBase, YMYL_DISCLAIMER } from '@/lib/site';
+
+const all = loadAllCards();
+const issuers = getIssuers();
+const pairs = getPopularPairs();
+const creditCount = all.filter((c) => c.type === 'credit').length;
+const checkedCount = all.filter((c) => c.confidence !== 'low').length;
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'ItemList', name: 'Oriz Indian Card Tools',
+  itemListElement: CARD_TOOLS.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, url: absoluteUrl(toolHref(t.slug)) })),
+}];
+---
+<CardsLayout title="Free Indian card tools in your browser | Oriz Cards" description={SITE.description ?? ''} jsonLd={jsonLd}>
+  <section class="space-y-3 py-4 text-center">
+    <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Free Indian card tools in your browser</h1>
+    <p class="mx-auto max-w-2xl text-base text-muted-foreground sm:text-lg">
+      {all.length.toLocaleString('en-IN')} Indian credit, debit, prepaid, forex and corporate cards across {issuers.length} issuers ({creditCount.toLocaleString('en-IN')} credit cards, {checkedCount} source-checked). Every calculator and statement tool runs locally on your device.
+    </p>
+    <div class="flex flex-wrap justify-center gap-3 pt-2">
+      <a href={withBase('/finder/')} class="inline-flex h-10 items-center rounded-md bg-primary px-5 text-sm font-medium text-primary-foreground hover:bg-primary/90">Open card screener</a>
+      <a href={withBase('/pick/')} class="inline-flex h-10 items-center rounded-md border bg-background px-5 text-sm font-medium hover:bg-muted">Best card for my spend</a>
+    </div>
+  </section>
+  <div class="space-y-8">
+    {CARD_TOOL_GROUPS.map((g) => (
+      <section aria-labelledby={`group-${g.id}`} class="space-y-3">
+        <div><h2 id={`group-${g.id}`} class="text-xl font-semibold tracking-tight">{g.title}</h2><p class="text-sm text-muted-foreground">{g.description}</p></div>
+        <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {CARD_TOOLS.filter((t) => t.group === g.id).map((t) => (
+            <li><a href={withBase(toolHref(t.slug))} class="flex h-full flex-col gap-2 rounded-xl border bg-card p-5 shadow-xs hover:bg-muted"><span class="font-semibold">{t.name}</span><p class="text-sm text-muted-foreground">{t.tagline}</p>{t.localOnlyAi && <span class="mt-auto w-fit rounded-md border px-2 py-0.5 text-xs font-medium">Local-only privacy</span>}</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    {pairs.length > 0 && (
+      <section aria-labelledby="popular-pairs" class="space-y-3">
+        <div><h2 id="popular-pairs" class="text-xl font-semibold tracking-tight">Popular card comparisons</h2><p class="text-sm text-muted-foreground">Quick side-by-side summaries built from our catalog data.</p></div>
+        <ul class="grid gap-3 sm:grid-cols-2">
+          {pairs.map((p) => (<li class="rounded-lg border p-4 text-sm"><a class="font-semibold hover:underline" href={withBase(compareHref(p.ids))}>{p.title}</a><p class="mt-1 text-xs text-muted-foreground">{p.summary}</p></li>))}
+        </ul>
+      </section>
+    )}
+    <section aria-labelledby="top-issuers" class="space-y-3">
+      <div class="flex items-baseline justify-between gap-4"><h2 id="top-issuers" class="text-xl font-semibold tracking-tight">Major Indian banks and issuers</h2><a class="text-sm font-medium underline" href="/money/cards/issuers/">All {issuers.length} issuers</a></div>
+      <ul class="grid gap-2 sm:grid-cols-2 md:grid-cols-4">
+        {issuers.slice(0, 12).map((i) => (<li><a href={withBase(issuerHref(i.id))} class="flex items-center justify-between rounded-lg border px-3 py-2 text-sm hover:bg-muted"><span class="truncate font-medium">{i.name}</span><span class="text-xs text-muted-foreground">{i.total}</span></a></li>))}
+      </ul>
+    </section>
+    <p role="note" class="rounded-lg border bg-muted/50 px-3.5 py-2.5 text-sm text-muted-foreground">{YMYL_DISCLAIMER}</p>
+    <AdArea client:idle />
+  </div>
+</CardsLayout>

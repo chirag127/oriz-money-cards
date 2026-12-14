@@ -1,0 +1,30 @@
+---
+import Crumbs from '@/components/Crumbs.astro';
+import { CardDetail } from '@/components/cards/CardDetail';
+import CardsLayout from '@/layouts/CardsLayout.astro';
+import { inr } from '@/lib/cards/format';
+import { getCardById, loadAllCards } from '@/lib/cards/loader';
+import { hasStaticPage, issuerHref } from '@/lib/cards/paths';
+import { absoluteUrl, YMYL_DISCLAIMER } from '@/lib/site';
+
+export function getStaticPaths() {
+  return loadAllCards().filter(hasStaticPage).map((c) => ({ params: { id: c.id } }));
+}
+const card = getCardById(Astro.params.id as string)!;
+const fee = card.fees.annualInr === null ? '' : ` Annual fee ${inr(card.fees.annualInr)} before GST.`;
+const crumbs = [
+  { label: 'Oriz', href: 'https://oriz.in/' },
+  { label: 'Cards', href: '/' },
+  { label: card.issuerName, href: issuerHref(card.issuerId) },
+  { label: card.name, href: `/c/${card.id}/` },
+];
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.label, item: c.href.startsWith('http') ? c.href : absoluteUrl(c.href) })),
+}];
+---
+<CardsLayout title={`${card.name} fees, rewards and lounge | Oriz Cards`} description={`${card.name} by ${card.issuerName}: joining and annual fee, fee waiver, reward rate, forex markup and lounge access in plain words.${fee}`} jsonLd={jsonLd} noindex={card.confidence === 'low'}>
+  <Crumbs items={crumbs} />
+  <CardDetail card={card} />
+  <p role="note" class="mt-6 rounded-lg border bg-muted/50 px-3.5 py-2.5 text-sm text-muted-foreground">{YMYL_DISCLAIMER}</p>
+</CardsLayout>

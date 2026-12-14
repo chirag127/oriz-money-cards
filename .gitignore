@@ -1,0 +1,10 @@
+node_modules/
+site/out/
+.astro/
+site/.astro/
+site/src/public/money/cards/data/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
