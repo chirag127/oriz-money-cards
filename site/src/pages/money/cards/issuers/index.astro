@@ -12,7 +12,7 @@ const issuers = getIssuers();
   <p class="text-muted-foreground">{issuers.length} issuers. The number is the cards we list; checked cards were compared with the issuer’s own pages.</p>
   <ul class="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
     {issuers.map((i) => (
-      <li><a href={withBase(issuerHref(i.id))} class="flex items-center justify-between gap-2 rounded-lg border px-3 py-2 text-sm hover:bg-muted"><span class="font-medium">{i.name}</span><span class="shrink-0 text-xs text-muted-foreground">{i.total} cards{i.verified > 0 && `, ${i.verified} checked`}</span></a></li>
+      <li class="min-w-0"><a href={withBase(issuerHref(i.id))} class="flex min-h-11 min-w-0 flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2 text-sm hover:bg-muted"><span class="min-w-0 break-words font-medium">{i.name}</span><span class="shrink-0 text-xs text-muted-foreground tabular-nums">{i.total} cards{i.verified > 0 && `, ${i.verified} checked`}</span></a></li>
     ))}
   </ul>
 </CardsLayout>

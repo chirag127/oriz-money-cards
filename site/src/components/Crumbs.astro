@@ -7,11 +7,11 @@ const { items } = Astro.props;
 <nav aria-label="Breadcrumb" class="mb-4">
   <ol class="flex flex-wrap items-center gap-1.5 text-sm text-muted-foreground">
     {items.map((item, i) => (
-      <li class="inline-flex items-center gap-1.5">
-        {i > 0 && <span aria-hidden="true">/</span>}
+      <li class="inline-flex min-w-0 max-w-full items-center gap-1.5">
+        {i > 0 && <span aria-hidden="true" class="shrink-0">/</span>}
         {i === items.length - 1
-          ? <span aria-current="page" class="font-medium text-foreground">{item.label}</span>
-          : <a href={withBase(item.href)} class="hover:text-foreground hover:underline">{item.label}</a>}
+          ? <span aria-current="page" class="min-w-0 break-words font-medium text-foreground">{item.label}</span>
+          : <a href={withBase(item.href)} class="min-w-0 break-words hover:text-foreground hover:underline">{item.label}</a>}
       </li>
     ))}
   </ol>

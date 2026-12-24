@@ -61,6 +61,24 @@ describe('parseStatementCsv', () => {
     expect(parseStatementCsv('').rows).toHaveLength(0);
   });
 
+  it('does not mistake a Debit/Credit indicator for the amount column', () => {
+    const s = parseStatementCsv(
+      [
+        'Date,Description,Debit/Credit,Amount',
+        '2026-11-01,LOCAL SHOP,DR,1250',
+        '2026-11-02,REFUND,CR,500',
+      ].join('\n'),
+    );
+    expect(s.rows.map((r) => r.amount)).toEqual([1250]);
+    expect(s.skippedCredits).toBe(1);
+  });
+
+  it('skips compact credit suffixes instead of counting refunds as spend', () => {
+    const s = parseStatementCsv('Date,Description,Amount\n2026-11-01,REFUND,500CR');
+    expect(s.rows).toHaveLength(0);
+    expect(s.skippedCredits).toBe(1);
+  });
+
   it('recomputes totals after a manual category change', () => {
     const s = parseStatementCsv(SAMPLE_STATEMENT_CSV);
     const edited = summarizeRows(

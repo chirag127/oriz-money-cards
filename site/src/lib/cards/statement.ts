@@ -67,7 +67,7 @@ function parseAmount(raw: string | undefined): number | null {
 function isCreditRow(rawAmount: string, typeVal: string): boolean {
   const t = typeVal.trim().toLowerCase();
   if (t === 'cr' || t === 'credit' || t === 'c') return true;
-  if (/\bcr\b/i.test(rawAmount)) return true;
+  if (/cr\s*$/i.test(rawAmount)) return true;
   return false;
 }
 
@@ -105,9 +105,11 @@ export function parseStatementCsv(csvText: string): StatementSummary {
   const headers = matrix[headerIdx] ?? [];
   const dateCol = findColumn(headers, DATE_COLS);
   const descCol = findColumn(headers, DESC_COLS);
-  const debitCol = findColumn(headers, DEBIT_COLS);
-  const amountCol = debitCol >= 0 ? debitCol : findColumn(headers, AMOUNT_COLS);
   const typeCol = findColumn(headers, TYPE_COLS);
+  // An indicator such as Debit/Credit or Dr/Cr is not a monetary column.
+  const amountHeaders = headers.map((header, index) => (index === typeCol ? '' : header));
+  const debitCol = findColumn(amountHeaders, DEBIT_COLS);
+  const amountCol = debitCol >= 0 ? debitCol : findColumn(amountHeaders, AMOUNT_COLS);
   const mccCol = findColumn(headers, MCC_COLS);
 
   const rows: StatementRow[] = [];

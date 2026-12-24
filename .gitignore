@@ -3,6 +3,7 @@ site/out/
 .astro/
 site/.astro/
 site/src/public/money/cards/data/
+site/src/public/money/cards/.cards-data-*/
 *.log
 .DS_Store
 .env

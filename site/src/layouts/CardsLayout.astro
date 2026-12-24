@@ -25,6 +25,8 @@ const more = [
   <link slot="head" rel="icon" type="image/svg+xml" href="/money/cards/favicon.svg" />
   <link slot="head" rel="manifest" href="/money/cards/manifest.webmanifest" />
   <Header slot="header" name={SITE.name} homeHref="/money/cards/" section="Cards" nav={nav} />
-  <slot />
+  <div class="cards-content min-w-0">
+    <slot />
+  </div>
   <Footer slot="footer" name={SITE.name} blurb={SITE.tagline ?? ''} sectionTitle="Cards" links={nav} toolsTitle="Card tools" tools={tools} more={more} credit="Information only, not financial advice. Confirm terms with the issuer." />
 </Base>

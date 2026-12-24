@@ -27,20 +27,30 @@ export default function PickTool() {
   const [openOnly, setOpenOnly] = useState(true);
   const [visitsUsed, setVisitsUsed] = useState(0);
   const [visitValue, setVisitValue] = useState(1000);
+  const [transferError, setTransferError] = useState<string | null>(null);
 
-  // The statement tool hands over its monthly totals in the query string (?online=8000&dining=...).
+  // Consume a one-shot same-tab handoff, never financial totals from a URL.
   useEffect(() => {
-    const q = new URLSearchParams(window.location.search);
-    const next: SpendProfile = {};
-    let found = false;
-    for (const cat of SPEND_CATEGORIES) {
-      const n = Number.parseFloat(q.get(cat) ?? '');
-      if (Number.isFinite(n) && n >= 0) {
+    if (window.location.hash !== '#statement-spend') return;
+    window.history.replaceState(window.history.state, '', window.location.pathname);
+    try {
+      const raw = sessionStorage.getItem('oriz-cards:statement-spend');
+      sessionStorage.removeItem('oriz-cards:statement-spend');
+      const saved: unknown = raw === null ? null : JSON.parse(raw);
+      if (!saved || typeof saved !== 'object' || Array.isArray(saved)) throw new Error('Missing transfer');
+      const next: SpendProfile = {};
+      for (const cat of SPEND_CATEGORIES) {
+        const n: unknown = (saved as Record<string, unknown>)[cat];
+        if (n === undefined) continue;
+        if (typeof n !== 'number' || !Number.isFinite(n) || n < 0) throw new Error('Invalid transfer');
         next[cat] = n;
-        found = true;
       }
+      setSpend(next);
+    } catch {
+      setTransferError(
+        'The statement totals could not be transferred. Return to the statement tool or enter them below.',
+      );
     }
-    if (found) setSpend(next);
   }, []);
 
   const result = useMemo(
@@ -60,7 +70,7 @@ export default function PickTool() {
 
   return (
     <div className="space-y-6">
-      <LoadState error={error} loading={loading} />
+      <LoadState error={transferError ?? error} loading={loading} />
       <fieldset className="space-y-3">
         <legend className="text-sm font-semibold">Your monthly spend (₹)</legend>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

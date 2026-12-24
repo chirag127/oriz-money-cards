@@ -23,8 +23,8 @@ const jsonLd = [{
       {all.length.toLocaleString('en-IN')} Indian credit, debit, prepaid, forex and corporate cards across {issuers.length} issuers ({creditCount.toLocaleString('en-IN')} credit cards, {checkedCount} source-checked). Every calculator and statement tool runs locally on your device.
     </p>
     <div class="flex flex-wrap justify-center gap-3 pt-2">
-      <a href={withBase('/finder/')} class="inline-flex h-10 items-center rounded-md bg-primary px-5 text-sm font-medium text-primary-foreground hover:bg-primary/90">Open card screener</a>
-      <a href={withBase('/pick/')} class="inline-flex h-10 items-center rounded-md border bg-background px-5 text-sm font-medium hover:bg-muted">Best card for my spend</a>
+      <a href={withBase('/finder/')} class="inline-flex min-h-11 items-center justify-center rounded-md bg-primary px-5 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90">Open card screener</a>
+      <a href={withBase('/pick/')} class="inline-flex min-h-11 items-center justify-center rounded-md border bg-background px-5 py-2 text-sm font-medium hover:bg-muted">Best card for my spend</a>
     </div>
   </section>
   <div class="space-y-8">
@@ -47,9 +47,9 @@ const jsonLd = [{
       </section>
     )}
     <section aria-labelledby="top-issuers" class="space-y-3">
-      <div class="flex items-baseline justify-between gap-4"><h2 id="top-issuers" class="text-xl font-semibold tracking-tight">Major Indian banks and issuers</h2><a class="text-sm font-medium underline" href="/money/cards/issuers/">All {issuers.length} issuers</a></div>
+      <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2"><h2 id="top-issuers" class="text-xl font-semibold tracking-tight">Major Indian banks and issuers</h2><a class="text-sm font-medium underline" href="/money/cards/issuers/">All {issuers.length} issuers</a></div>
       <ul class="grid gap-2 sm:grid-cols-2 md:grid-cols-4">
-        {issuers.slice(0, 12).map((i) => (<li><a href={withBase(issuerHref(i.id))} class="flex items-center justify-between rounded-lg border px-3 py-2 text-sm hover:bg-muted"><span class="truncate font-medium">{i.name}</span><span class="text-xs text-muted-foreground">{i.total}</span></a></li>))}
+        {issuers.slice(0, 12).map((i) => (<li class="min-w-0"><a href={withBase(issuerHref(i.id))} class="flex min-h-11 min-w-0 items-center justify-between gap-2 rounded-lg border px-3 py-2 text-sm hover:bg-muted"><span class="min-w-0 truncate font-medium">{i.name}</span><span class="shrink-0 text-xs text-muted-foreground tabular-nums">{i.total}</span></a></li>))}
       </ul>
     </section>
     <p role="note" class="rounded-lg border bg-muted/50 px-3.5 py-2.5 text-sm text-muted-foreground">{YMYL_DISCLAIMER}</p>

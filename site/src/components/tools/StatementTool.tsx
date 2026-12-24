@@ -2,7 +2,6 @@ import { UploadIcon } from 'lucide-react';
 import { useState } from 'react';
 import { useDropzone } from 'react-dropzone';
 import { Stat } from '@/components/cards/bits';
-import Link from '@/components/Link';
 import { AiPanel } from '@/components/tools/AiPanel';
 import { Button } from '@/components/ui/button';
 import { Alert } from '@/components/ui/primitives';
@@ -15,6 +14,7 @@ import {
   summarizeRows,
 } from '@/lib/cards/statement';
 import { SPEND_CATEGORIES, type SpendCategory } from '@/lib/cards/types';
+import { withBase } from '@/lib/site';
 
 const MAX_BYTES = 5 * 1024 * 1024;
 
@@ -52,11 +52,19 @@ export default function StatementTool() {
     setSummary(summarizeRows(rows, summary.skippedCredits));
   };
 
-  const pickQuery = summary
-    ? SPEND_CATEGORIES.filter((c) => (summary.monthly[c] ?? 0) > 0)
-        .map((c) => `${c}=${summary.monthly[c]}`)
-        .join('&')
-    : '';
+  const openPicker = () => {
+    if (!summary) return;
+    try {
+      // One-shot, same-tab handoff: financial totals never enter a navigation URL.
+      sessionStorage.setItem('oriz-cards:statement-spend', JSON.stringify(summary.monthly));
+    } catch {
+      setError(
+        'Your browser blocked the private transfer. Open Best card for me and enter the totals manually.',
+      );
+      return;
+    }
+    window.location.assign(withBase('/pick/#statement-spend'));
+  };
   const unmatched = summary?.rows.filter((r) => r.unmatched) ?? [];
 
   return (
@@ -95,9 +103,9 @@ export default function StatementTool() {
                 <Stat key={c} label={CATEGORY_LABEL[c]} value={inr(summary.byCategory[c])} />
               ))}
           </div>
-          <Link className="inline-block text-sm font-medium underline" href={`/pick/?${pickQuery}`}>
+          <Button variant="link" onClick={openPicker}>
             Find best cards for this spend
-          </Link>
+          </Button>
           <div className="overflow-x-auto rounded-lg border">
             <table className="w-full min-w-[36rem] text-sm" data-testid="statement-table">
               <caption className="sr-only">Categorized statement rows</caption>
