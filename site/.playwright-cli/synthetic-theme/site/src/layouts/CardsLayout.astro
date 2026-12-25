@@ -1,0 +1,32 @@
+---
+import '@/styles/global.css';
+import Base from '@chirag127/oriz-shell/BaseLayout.astro';
+import Footer from '@chirag127/oriz-shell/Footer.astro';
+import Header from '@chirag127/oriz-shell/Header.astro';
+import { CARD_TOOLS, toolHref } from '@/lib/cards/registry';
+import { SITE, withBase } from '@/lib/site';
+
+interface Props { title: string; description: string; jsonLd?: Record<string, unknown>[]; noindex?: boolean }
+const { title, description, jsonLd = [], noindex = false } = Astro.props;
+const nav = [
+  { label: 'Cards', href: '/money/cards/' },
+  { label: 'Screener', href: withBase(toolHref('finder')) },
+  { label: 'Best card for me', href: withBase(toolHref('pick')) },
+  { label: 'Issuers', href: '/money/cards/issuers/' },
+  { label: 'All tools', href: '/tools/' },
+];
+const tools = CARD_TOOLS.map((t) => ({ label: t.shortName, href: withBase(toolHref(t.slug)) }));
+const more = [
+  { label: 'Privacy', href: '/money/cards/privacy/' },
+  { label: 'Source code (MIT)', href: 'https://github.com/chirag127/oriz-money-cards' },
+];
+---
+<Base title={title} description={description} siteName={SITE.name} siteUrl={SITE.url} jsonLd={jsonLd} noindex={noindex}>
+  <link slot="head" rel="icon" type="image/svg+xml" href="/money/cards/favicon.svg" />
+  <link slot="head" rel="manifest" href="/money/cards/manifest.webmanifest" />
+  <Header slot="header" name={SITE.name} homeHref="/money/cards/" section="Cards" nav={nav} />
+  <div class="cards-content min-w-0">
+    <slot />
+  </div>
+  <Footer slot="footer" name={SITE.name} blurb={SITE.tagline ?? ''} sectionTitle="Cards" links={nav} toolsTitle="Card tools" tools={tools} more={more} credit="Information only, not financial advice. Confirm terms with the issuer." />
+</Base>

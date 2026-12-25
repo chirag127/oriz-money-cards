@@ -1,0 +1,9 @@
+---
+import CardView from '@/components/tools/CardView';
+import CardsLayout from '@/layouts/CardsLayout.astro';
+import { YMYL_DISCLAIMER } from '@/lib/site';
+---
+<CardsLayout title="Card details | Oriz Cards" description="Fees, rewards, lounge access and eligibility for one Indian card, loaded in your browser." noindex>
+  <CardView client:load />
+  <p role="note" class="mt-6 rounded-lg border bg-muted/50 px-3.5 py-2.5 text-sm text-muted-foreground">{YMYL_DISCLAIMER}</p>
+</CardsLayout>

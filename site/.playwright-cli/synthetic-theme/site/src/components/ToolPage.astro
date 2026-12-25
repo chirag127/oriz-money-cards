@@ -1,0 +1,65 @@
+---
+import AdArea from '@/components/AdArea';
+import Crumbs from '@/components/Crumbs.astro';
+import CardsLayout from '@/layouts/CardsLayout.astro';
+import { type CardToolSlug, getCardTool, getRelatedCardTools, toolHref } from '@/lib/cards/registry';
+import { buildToolJsonLd, type Crumb, withBase, YMYL_DISCLAIMER } from '@/lib/site';
+
+interface Props { slug: CardToolSlug }
+const { slug } = Astro.props;
+const tool = getCardTool(slug);
+const pathname = toolHref(slug);
+const related = getRelatedCardTools(slug);
+const crumbs: readonly Crumb[] = [
+  { label: 'Oriz', href: 'https://oriz.in/' },
+  { label: 'Cards', href: '/' },
+  { label: tool.name, href: pathname },
+];
+const jsonLd = buildToolJsonLd({
+  name: tool.name, description: tool.description, pathname, howToTitle: tool.howToTitle,
+  steps: tool.steps, faqs: tool.faqs, crumbs,
+}) as unknown as Record<string, unknown>[];
+---
+<CardsLayout title={`${tool.name}: free Indian card tool | Oriz Cards`} description={tool.description} jsonLd={jsonLd}>
+  <Crumbs items={crumbs} />
+  <div class="space-y-2">
+    <div class="flex flex-wrap items-center gap-2">
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">{tool.name}</h1>
+      <span class="inline-flex items-center rounded-md border px-2 py-0.5 text-xs font-medium">Runs in your browser</span>
+    </div>
+    <p class="text-base text-muted-foreground sm:text-lg">{tool.tagline}</p>
+  </div>
+  <section aria-label={`${tool.name} workspace`} class="mt-6 rounded-xl border bg-card p-4 shadow-xs sm:p-6">
+    <slot />
+  </section>
+  <p role="note" class="mt-4 rounded-lg border bg-muted/50 px-3.5 py-2.5 text-sm text-muted-foreground">{YMYL_DISCLAIMER}</p>
+  <AdArea client:idle />
+  <section aria-labelledby="how-to" class="mt-10 space-y-4">
+    <h2 id="how-to" class="text-2xl font-semibold">{tool.howToTitle}</h2>
+    <ol class="grid gap-4 sm:grid-cols-3">
+      {tool.steps.map((s, i) => (
+        <li class="rounded-lg border p-4">
+          <p class="text-sm font-medium text-muted-foreground">Step {i + 1}</p>
+          <h3 class="mt-1 font-semibold">{s.title}</h3>
+          <p class="mt-2 text-sm text-muted-foreground">{s.text}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+  <section aria-labelledby="faq" class="mt-10 space-y-4">
+    <h2 id="faq" class="text-2xl font-semibold">Frequently asked questions</h2>
+    <div class="divide-y rounded-lg border">
+      {tool.faqs.map((f) => (
+        <details class="p-4"><summary class="cursor-pointer font-medium">{f.question}</summary><p class="mt-3 text-sm text-muted-foreground">{f.answer}</p></details>
+      ))}
+    </div>
+  </section>
+  <section aria-labelledby="related" class="mt-10 space-y-4">
+    <h2 id="related" class="text-2xl font-semibold">Related card tools</h2>
+    <ul class="grid gap-4 sm:grid-cols-3">
+      {related.map((r) => (
+        <li><a href={withBase(toolHref(r.slug))} class="flex h-full flex-col gap-1 rounded-lg border p-4 hover:bg-muted"><span class="font-semibold">{r.name}</span><span class="text-sm text-muted-foreground">{r.tagline}</span></a></li>
+      ))}
+    </ul>
+  </section>
+</CardsLayout>
