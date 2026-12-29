@@ -1,5 +1,4 @@
 ---
-import AdArea from '@/components/AdArea';
 import Crumbs from '@/components/Crumbs.astro';
 import CardsLayout from '@/layouts/CardsLayout.astro';
 import { type CardToolSlug, getCardTool, getRelatedCardTools, toolHref } from '@/lib/cards/registry';
@@ -33,7 +32,6 @@ const jsonLd = buildToolJsonLd({
     <slot />
   </section>
   <p role="note" class="mt-4 rounded-lg border bg-muted/50 px-3.5 py-2.5 text-sm text-muted-foreground">{YMYL_DISCLAIMER}</p>
-  <AdArea client:idle />
   <section aria-labelledby="how-to" class="mt-10 space-y-4">
     <h2 id="how-to" class="text-2xl font-semibold">{tool.howToTitle}</h2>
     <ol class="grid gap-4 sm:grid-cols-3">

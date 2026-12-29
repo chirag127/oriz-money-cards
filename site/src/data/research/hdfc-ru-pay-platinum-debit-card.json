@@ -1,0 +1,1415 @@
+{
+  "cardId": "hdfc-ru-pay-platinum-debit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "title": "RuPay Platinum Debit Card | HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "title": "Airport lounge access on RuPay Debit Cards — revised 20 April 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-1",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Official product page: RuPay Platinum Debit Card | HDFC Bank",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 300,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-2",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Annual fees ₹300 + taxes. Replacement/Reissuance charges ₹240 + applicable taxes w.e.f.1 May 2026. Daily ATM withdrawal ... ₹25,000; Daily Shopping ... ₹2.75 lacs (Domestic & International Combined).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-3",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Annual fees ₹300 + taxes. Replacement/Reissuance charges ₹240 + applicable taxes w.e.f.1 May 2026. Daily ATM withdrawal ... ₹25,000; Daily Shopping ... ₹2.75 lacs (Domestic & International Combined).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "value": 25000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-4",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Annual fees ₹300 + taxes. Replacement/Reissuance charges ₹240 + applicable taxes w.e.f.1 May 2026. Daily ATM withdrawal ... ₹25,000; Daily Shopping ... ₹2.75 lacs (Domestic & International Combined).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "value": 275000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-5",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Annual fees ₹300 + taxes. Replacement/Reissuance charges ₹240 + applicable taxes w.e.f.1 May 2026. Daily ATM withdrawal ... ₹25,000; Daily Shopping ... ₹2.75 lacs (Domestic & International Combined).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.international_usage_allowed",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-6",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Annual fees ₹300 + taxes. Replacement/Reissuance charges ₹240 + applicable taxes w.e.f.1 May 2026. Daily ATM withdrawal ... ₹25,000; Daily Shopping ... ₹2.75 lacs (Domestic & International Combined).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.network",
+      "value": [
+        "RuPay"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-7",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_required",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-8",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_names",
+      "value": [
+        "Salary Account",
+        "Savings Account",
+        "Current Account",
+        "NRE Account"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-9",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.nri_eligible",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-10",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-11",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "quotation": "Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-14",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.visits_count",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-15",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.period",
+      "value": "half-year (April–September / October–March)",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-16",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.spend_condition_inr",
+      "value": 20000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-17",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.spend_condition_period",
+      "value": "same half-year (April–September / October–March)",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-18",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.lounge_list_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-19",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.lounge_redemption_method",
+      "value": "Spend-linked voucher: claim using eligibility SMS/email link and registered-mobile OTP; show voucher/QR at empanelled lounge. Card swipe no longer provides access under new program.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-20",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "quotation": "Process effective 20th April 2026: Voucher Based Access ... link ... registered mobile number ... Claim Now ... Show voucher received through email/sms.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_lounge_spend_categories",
+      "value": [
+        "ATM withdrawals",
+        "Account-based or wallet-based payments",
+        "Wallet reloads",
+        "Credit-card bill payments",
+        "Debit-card EMI paid from accounts"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-21",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "quotation": "ATM cash withdrawals will not be counted ... only POS/PG(Ecom)/SI ... wallet reloads, credit card bills and DC EMI ... not considered.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-23",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "quotation": "Replacement/Reissuance Charges for Debit Cards – Rs. 240 + applicable taxes (effective 1st May’26).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.reissue_damaged_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-24",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "quotation": "Replacement/Reissuance Charges for Debit Cards – Rs. 240 + applicable taxes (effective 1st May’26).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-25",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "quotation": "3.5% + applicable taxes on foreign currency transaction carried out on Debit Cards. Preferential cross currency mark-up of 0.99% applicable only on Infiniti Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-26",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "quotation": "3.5% + applicable taxes on foreign currency transaction carried out on Debit Cards. Preferential cross currency mark-up of 0.99% applicable only on Infiniti Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-27",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "quotation": "With effect from February 2025, a Markup fee of 1%+taxes will be levied on all transactions carried out in Indian Currency at an international location or at merchants which are located in India but registered overseas through Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.railway_ticket_surcharge_rule",
+      "value": "Railway stations: INR 30 per ticket plus 1.8%; IRCTC: 1.8% of transaction amount.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-ru-pay-platinum-debit-card-claim-30",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "quotation": "Railway Stations: Flat charge of Rs. 30 per ticket + 1.8% of the transaction amount. IRCTC: Transaction charge of 1.8% of the transaction amount",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "title": "RuPay Platinum Debit Card | HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "title": "Airport lounge access on RuPay Debit Cards — revised 20 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product retains old 1 domestic+1 international annual swipe-based lounge text alongside new 2-domestic/half-year voucher program. Dedicated revised program effective 20 April 2026 supersedes old text.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Dedicated lounge page says voucher valid 6 months in one section, but detailed validity section fixes expiry at end of quarter following eligibility half-year; fixed-window rule retained with this conflict.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "NCMC/transit wallet capability not established; do not import catalog NCMC assertion.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No current complimentary overseas lounge entitlement proven under revised domestic program; absence is not evidence of card discontinuation.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No annual INR50000 spend waiver proven.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.nri_eligible"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.nri_eligible",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.nri_eligible\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card\",\"quote\":\"Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Concierge is best-effort across India, English/Hindi at 1800-26-78729; most services chargeable by service provider. Assistance includes referrals/reservations, not free underlying purchases.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card\",\"quote\":\"Concierge is best-effort across India, English/Hindi at 1800-26-78729; most services chargeable by service provider. Assistance includes referrals/reservations, not free underlying purchases.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-12"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"NPCI insurance up to INR200000 includes personal accidents, accidental death and permanent total disability. At least one POS/e-commerce/standing-instruction transaction every 30 days to keep cover active. Multiple cards: policy applicable to highest sum insured/limit; detailed claim documents linked.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card\",\"quote\":\"NPCI insurance up to INR200000 includes personal accidents, accidental death and permanent total disability. At least one POS/e-commerce/standing-instruction transaction every 30 days to keep cover active. Multiple cards: policy applicable to highest sum insured/limit; detailed claim documents linked.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-13"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.enabled",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.enabled\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\",\"quote\":\"Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-14"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.visits_count",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.visits_count\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\",\"quote\":\"Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.period\",\"value\":\"half-year (April–September / October–March)\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\",\"quote\":\"Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-16"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_inr"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.spend_condition_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.spend_condition_inr\",\"value\":20000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\",\"quote\":\"Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-17"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.spend_condition_period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.spend_condition_period\",\"value\":\"same half-year (April–September / October–March)\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\",\"quote\":\"Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-18"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.lounge_list_url"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.lounge_list_url",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.lounge_list_url\",\"value\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\",\"quote\":\"Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-19"
+      ]
+    },
+    {
+      "paths": [
+        "operational_and_friction.lounge_redemption_method"
+      ],
+      "topic": "Unpromoted report claim: operational_and_friction.lounge_redemption_method",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"operational_and_friction.lounge_redemption_method\",\"value\":\"Spend-linked voucher: claim using eligibility SMS/email link and registered-mobile OTP; show voucher/QR at empanelled lounge. Card swipe no longer provides access under new program.\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\",\"quote\":\"Process effective 20th April 2026: Voucher Based Access ... link ... registered mobile number ... Claim Now ... Show voucher received through email/sms.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-20"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_lounge_spend_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_lounge_spend_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_lounge_spend_categories\",\"value\":[\"ATM withdrawals\",\"Account-based or wallet-based payments\",\"Wallet reloads\",\"Credit-card bill payments\",\"Debit-card EMI paid from accounts\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\",\"quote\":\"ATM cash withdrawals will not be counted ... only POS/PG(Ecom)/SI ... wallet reloads, credit card bills and DC EMI ... not considered.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-21"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Eligibility SMS/email normally within 7 working days; voucher validity section says until end of quarter following six-month eligibility period (Apr–Sep vouchers valid to 31 December). First-come-first-served; lounge may impose stay/extra-service charges.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\",\"quote\":\"Eligibility SMS/email normally within 7 working days; voucher validity section says until end of quarter following six-month eligibility period (Apr–Sep vouchers valid to 31 December). First-come-first-served; lounge may impose stay/extra-service charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"For HNW Customers (Classic, Preferred & Imperia), the Debit Card will be free, as long as the customer is part of the respective program. For Corporate Salary customers, the charges will be as per corporate eligibility, as long as the customer is part of the respective corporate.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"For HNW Customers (Classic, Preferred & Imperia), the Debit Card will be free, as long as the customer is part of the respective program. For Corporate Salary customers, the charges will be as per corporate eligibility, as long as the customer is part of the respective corporate.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Charges at International ATMs: Non-managed segment Rs.25 + taxes per balance enquiry and Rs.125 + taxes per cash withdrawal +3.5% cross currency markup; managed segment Rs.15 + taxes per balance enquiry and Rs.110 + taxes per cash withdrawal +3.5% cross currency markup.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Charges at International ATMs: Non-managed segment Rs.25 + taxes per balance enquiry and Rs.125 + taxes per cash withdrawal +3.5% cross currency markup; managed segment Rs.15 + taxes per balance enquiry and Rs.110 + taxes per cash withdrawal +3.5% cross currency markup.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-29"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Savings & Salary Account: HDFC Bank ATMs 5 free transactions; other-bank metro ATMs 3, non-metro ATMs 5. Beyond prescribed free limit: cash withdrawal Rs23 plus taxes (effective 1 May 2025); non-financial transaction Rs8.50 plus taxes. Current-account entitlements differ by account variant; do not assume savings allowances.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Savings & Salary Account: HDFC Bank ATMs 5 free transactions; other-bank metro ATMs 3, non-metro ATMs 5. Beyond prescribed free limit: cash withdrawal Rs23 plus taxes (effective 1 May 2025); non-financial transaction Rs8.50 plus taxes. Current-account entitlements differ by account variant; do not assume savings allowances.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-31"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Transactions declined at other bank ATMs anywhere in the world or at a merchant outlet / website outside India due to insufficient funds will be charged at Rs.25 + applicable taxes per transaction.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Transactions declined at other bank ATMs anywhere in the world or at a merchant outlet / website outside India due to insufficient funds will be charged at Rs.25 + applicable taxes per transaction.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-ru-pay-platinum-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-ru-pay-platinum-debit-card-claim-32"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card\"",
+      "quotation": "Official product page: RuPay Platinum Debit Card | HDFC Bank",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-2",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "300",
+      "quotation": "Annual fees ₹300 + taxes. Replacement/Reissuance charges ₹240 + applicable taxes w.e.f.1 May 2026. Daily ATM withdrawal ... ₹25,000; Daily Shopping ... ₹2.75 lacs (Domestic & International Combined).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-3",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Annual fees ₹300 + taxes. Replacement/Reissuance charges ₹240 + applicable taxes w.e.f.1 May 2026. Daily ATM withdrawal ... ₹25,000; Daily Shopping ... ₹2.75 lacs (Domestic & International Combined).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-4",
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "reported_value_json": "25000",
+      "quotation": "Annual fees ₹300 + taxes. Replacement/Reissuance charges ₹240 + applicable taxes w.e.f.1 May 2026. Daily ATM withdrawal ... ₹25,000; Daily Shopping ... ₹2.75 lacs (Domestic & International Combined).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-5",
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "reported_value_json": "275000",
+      "quotation": "Annual fees ₹300 + taxes. Replacement/Reissuance charges ₹240 + applicable taxes w.e.f.1 May 2026. Daily ATM withdrawal ... ₹25,000; Daily Shopping ... ₹2.75 lacs (Domestic & International Combined).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-6",
+      "paths": [
+        "limits_and_non_credit_fields.international_usage_allowed"
+      ],
+      "topic": "limits_and_non_credit_fields.international_usage_allowed",
+      "reported_value_json": "true",
+      "quotation": "Annual fees ₹300 + taxes. Replacement/Reissuance charges ₹240 + applicable taxes w.e.f.1 May 2026. Daily ATM withdrawal ... ₹25,000; Daily Shopping ... ₹2.75 lacs (Domestic & International Combined).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-7",
+      "paths": [
+        "identity.network"
+      ],
+      "topic": "identity.network",
+      "reported_value_json": "[\"RuPay\"]",
+      "quotation": "Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-8",
+      "paths": [
+        "identity.linked_account_required"
+      ],
+      "topic": "identity.linked_account_required",
+      "reported_value_json": "true",
+      "quotation": "Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-9",
+      "paths": [
+        "identity.linked_account_names"
+      ],
+      "topic": "identity.linked_account_names",
+      "reported_value_json": "[\"Salary Account\",\"Savings Account\",\"Current Account\",\"NRE Account\"]",
+      "quotation": "Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-10",
+      "paths": [
+        "eligibility_and_application.nri_eligible"
+      ],
+      "topic": "eligibility_and_application.nri_eligible",
+      "reported_value_json": "true",
+      "quotation": "Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-11",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Both Resident and Non-Resident (External) Account Holders can apply ... Salary Account, Savings Account, Current Account. RuPay debit card is accepted internationally ... disabled per RBI guidelines ... enable using NetBanking or Mobile Banking.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-12",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Concierge is best-effort across India, English/Hindi at 1800-26-78729; most services chargeable by service provider. Assistance includes referrals/reservations, not free underlying purchases.\"]",
+      "quotation": "Concierge is best-effort across India, English/Hindi at 1800-26-78729; most services chargeable by service provider. Assistance includes referrals/reservations, not free underlying purchases.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-13",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"NPCI insurance up to INR200000 includes personal accidents, accidental death and permanent total disability. At least one POS/e-commerce/standing-instruction transaction every 30 days to keep cover active. Multiple cards: policy applicable to highest sum insured/limit; detailed claim documents linked.\"]",
+      "quotation": "NPCI insurance up to INR200000 includes personal accidents, accidental death and permanent total disability. At least one POS/e-commerce/standing-instruction transaction every 30 days to keep cover active. Multiple cards: policy applicable to highest sum insured/limit; detailed claim documents linked.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-14",
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "lounge_access.domestic_airport.enabled",
+      "reported_value_json": "true",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-15",
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "lounge_access.domestic_airport.visits_count",
+      "reported_value_json": "1",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-16",
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "lounge_access.domestic_airport.period",
+      "reported_value_json": "\"half-year (April–September / October–March)\"",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-17",
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_inr"
+      ],
+      "topic": "lounge_access.domestic_airport.spend_condition_inr",
+      "reported_value_json": "20000",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-18",
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_period"
+      ],
+      "topic": "lounge_access.domestic_airport.spend_condition_period",
+      "reported_value_json": "\"same half-year (April–September / October–March)\"",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-19",
+      "paths": [
+        "lounge_access.domestic_airport.lounge_list_url"
+      ],
+      "topic": "lounge_access.domestic_airport.lounge_list_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards\"",
+      "quotation": "Effective 20 April 2026 ... 2 complimentary domestic airport lounge visits per year (1 visit every six months). Spend ₹20,000 ... April–September; October–March.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-20",
+      "paths": [
+        "operational_and_friction.lounge_redemption_method"
+      ],
+      "topic": "operational_and_friction.lounge_redemption_method",
+      "reported_value_json": "\"Spend-linked voucher: claim using eligibility SMS/email link and registered-mobile OTP; show voucher/QR at empanelled lounge. Card swipe no longer provides access under new program.\"",
+      "quotation": "Process effective 20th April 2026: Voucher Based Access ... link ... registered mobile number ... Claim Now ... Show voucher received through email/sms.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-21",
+      "paths": [
+        "exclusions.no_lounge_spend_categories"
+      ],
+      "topic": "exclusions.no_lounge_spend_categories",
+      "reported_value_json": "[\"ATM withdrawals\",\"Account-based or wallet-based payments\",\"Wallet reloads\",\"Credit-card bill payments\",\"Debit-card EMI paid from accounts\"]",
+      "quotation": "ATM cash withdrawals will not be counted ... only POS/PG(Ecom)/SI ... wallet reloads, credit card bills and DC EMI ... not considered.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-22",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Eligibility SMS/email normally within 7 working days; voucher validity section says until end of quarter following six-month eligibility period (Apr–Sep vouchers valid to 31 December). First-come-first-served; lounge may impose stay/extra-service charges.\"]",
+      "quotation": "Eligibility SMS/email normally within 7 working days; voucher validity section says until end of quarter following six-month eligibility period (Apr–Sep vouchers valid to 31 December). First-come-first-served; lounge may impose stay/extra-service charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-rupay-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-23",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Replacement/Reissuance Charges for Debit Cards – Rs. 240 + applicable taxes (effective 1st May’26).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-24",
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "fees_and_charges.reissue_damaged_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Replacement/Reissuance Charges for Debit Cards – Rs. 240 + applicable taxes (effective 1st May’26).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-25",
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "fees_and_charges.forex_markup_pct",
+      "reported_value_json": "3.5",
+      "quotation": "3.5% + applicable taxes on foreign currency transaction carried out on Debit Cards. Preferential cross currency mark-up of 0.99% applicable only on Infiniti Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-26",
+      "paths": [
+        "fees_and_charges.forex_gst_extra"
+      ],
+      "topic": "fees_and_charges.forex_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "3.5% + applicable taxes on foreign currency transaction carried out on Debit Cards. Preferential cross currency mark-up of 0.99% applicable only on Infiniti Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-27",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1",
+      "quotation": "With effect from February 2025, a Markup fee of 1%+taxes will be levied on all transactions carried out in Indian Currency at an international location or at merchants which are located in India but registered overseas through Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-28",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"For HNW Customers (Classic, Preferred & Imperia), the Debit Card will be free, as long as the customer is part of the respective program. For Corporate Salary customers, the charges will be as per corporate eligibility, as long as the customer is part of the respective corporate.\"]",
+      "quotation": "For HNW Customers (Classic, Preferred & Imperia), the Debit Card will be free, as long as the customer is part of the respective program. For Corporate Salary customers, the charges will be as per corporate eligibility, as long as the customer is part of the respective corporate.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-29",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Charges at International ATMs: Non-managed segment Rs.25 + taxes per balance enquiry and Rs.125 + taxes per cash withdrawal +3.5% cross currency markup; managed segment Rs.15 + taxes per balance enquiry and Rs.110 + taxes per cash withdrawal +3.5% cross currency markup.\"]",
+      "quotation": "Charges at International ATMs: Non-managed segment Rs.25 + taxes per balance enquiry and Rs.125 + taxes per cash withdrawal +3.5% cross currency markup; managed segment Rs.15 + taxes per balance enquiry and Rs.110 + taxes per cash withdrawal +3.5% cross currency markup.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-30",
+      "paths": [
+        "fees_and_charges.railway_ticket_surcharge_rule"
+      ],
+      "topic": "fees_and_charges.railway_ticket_surcharge_rule",
+      "reported_value_json": "\"Railway stations: INR 30 per ticket plus 1.8%; IRCTC: 1.8% of transaction amount.\"",
+      "quotation": "Railway Stations: Flat charge of Rs. 30 per ticket + 1.8% of the transaction amount. IRCTC: Transaction charge of 1.8% of the transaction amount",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-31",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Savings & Salary Account: HDFC Bank ATMs 5 free transactions; other-bank metro ATMs 3, non-metro ATMs 5. Beyond prescribed free limit: cash withdrawal Rs23 plus taxes (effective 1 May 2025); non-financial transaction Rs8.50 plus taxes. Current-account entitlements differ by account variant; do not assume savings allowances.\"]",
+      "quotation": "Savings & Salary Account: HDFC Bank ATMs 5 free transactions; other-bank metro ATMs 3, non-metro ATMs 5. Beyond prescribed free limit: cash withdrawal Rs23 plus taxes (effective 1 May 2025); non-financial transaction Rs8.50 plus taxes. Current-account entitlements differ by account variant; do not assume savings allowances.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-ru-pay-platinum-debit-card-claim-32",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Transactions declined at other bank ATMs anywhere in the world or at a merchant outlet / website outside India due to insufficient funds will be charged at Rs.25 + applicable taxes per transaction.\"]",
+      "quotation": "Transactions declined at other bank ATMs anywhere in the world or at a merchant outlet / website outside India due to insufficient funds will be charged at Rs.25 + applicable taxes per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-ru-pay-platinum-debit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    }
+  ]
+}

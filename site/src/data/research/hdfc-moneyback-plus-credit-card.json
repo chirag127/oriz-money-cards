@@ -1,0 +1,2861 @@
+{
+  "cardId": "hdfc-moneyback-plus-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "title": "MoneyBack+ Credit Card | HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "title": "Terms & Conditions – HDFC Bank MoneyBack+ Credit Card — published 15 May 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-1",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Official product page: MoneyBack+ Credit Card | HDFC Bank",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-2",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-3",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-4",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-5",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-6",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "year before renewal date",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-7",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-8",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.indian_citizen_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-9",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_salaried",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-10",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_salaried",
+      "value": 60,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-11",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_self_employed",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-12",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_self_employed",
+      "value": 65,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-13",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.income_disclosed",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-14",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.employment_types",
+      "value": [
+        "Salaried",
+        "Self-employed"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-15",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_points",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-17",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_spend_unit_inr",
+      "value": 200,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-18",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "CashPoints",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-19",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "CashPoints",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-20",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 24,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-21",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.reward_terms_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-22",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.accelerated_rules",
+      "value": [
+        {
+          "reward_pct": null,
+          "spend_min_inr": 200,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "Amazon, BigBasket, Flipkart, Reliance Smart SuperStore and Swiggy",
+          "earn_rate_raw": "20 CashPoints per INR200 (10X); maximum 2500 CashPoints/calendar month",
+          "period": "calendar month",
+          "conditions": "Non-EMI direct merchant transactions; eligible TID/MID required; no points beyond accelerated cap; SmartBuy/PayZapp merchant transactions only base 2 CashPoints/INR200 under this offer."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-23",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "Earn 10X CashPoints i.e.20 CashPoints per ₹200 ... 2500 ... non-EMI ... TIDs & MIDs ... spends beyond capping ... A cardholder ...2 CashPoints per ₹200 ... SmartBuy/PayZapp.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.upi_earn_rate_raw",
+      "value": "RuPay variant: 2 points per INR200 eligible UPI spends; maximum 500 points/calendar month; not proof all variants are RuPay.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-24",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "For Rupay Credit Cardholders, all UPI spends (excluding fuel, Wallet / Prepaid Card loads or Voucher Purchases) earn 2 RPs for every Rs200 ... capped at500 reward points/calendar month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Fuel",
+        "EMI including preclosed EMI",
+        "Rent",
+        "Government-related transactions",
+        "Wallet/gift/prepaid loads and voucher purchases",
+        "Cash advances",
+        "Outstanding-balance payments",
+        "Card fees and charges",
+        "Education through third-party apps",
+        "Online skill-based gaming"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-25",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "Except Fuel, EMI, Rent payments, Govt ... Wallet/Gift/Prepaid loads & Voucher Purchase ... Cash Advances ... fees ... Education payments through third-party apps NOT earn Reward Points.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.best_redemption_value_inr",
+      "value": 0.25,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-27",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "quotation": "1 CashPoint ... Product Catalogue up to₹0.25; Flights/Hotels up to₹0.25; CashBack ₹0.2; Airmiles 0.25 airmiles.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.statement_credit_value_inr",
+      "value": 0.2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-28",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "With effect from 1st November 2025 ... 20 paise per point for Money Back Plus.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "value_per_point_inr": 0.2,
+          "min_points": null,
+          "fee_inr": 50,
+          "method": "Statement credit",
+          "notes": "MITC sets INR0.20/point effective 1 November 2025 and INR50+GST/request. Minimum threshold conflicting; do not convert old 2000-point threshold using new value without confirmation."
+        },
+        {
+          "value_per_point_inr": 0.25,
+          "min_points": null,
+          "fee_inr": null,
+          "method": "SmartBuy flights/hotels",
+          "notes": "Up to INR0.25/point; maximum 50% booking paid in points, rest same card; 50000 points/calendar-month redemption cap."
+        },
+        {
+          "value_per_point_inr": 0.25,
+          "min_points": null,
+          "fee_inr": 99,
+          "method": "Product catalogue",
+          "notes": "Up to INR0.25/point; fee INR99+taxes per request; up to70% value on selected products/vouchers."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "CashPoints Redemption: ₹50 cashback fee; travel ... up to₹0.25 ... maximum50% ... flights/hotels cap50000 ... catalogue ... ₹99+Taxes ... select products/vouchers70%.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-32",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "1% Fuel Surcharge waiver ... minimum₹400 maximum₹5000 ... maximum waiver₹250 per statement cycle; taxes apply.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "value": 400,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-33",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "1% Fuel Surcharge waiver ... minimum₹400 maximum₹5000 ... maximum waiver₹250 per statement cycle; taxes apply.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "value": 5000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-34",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "1% Fuel Surcharge waiver ... minimum₹400 maximum₹5000 ... maximum waiver₹250 per statement cycle; taxes apply.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_monthly_cap_inr",
+      "value": 250,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-35",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "quotation": "1% Fuel Surcharge waiver ... minimum₹400 maximum₹5000 ... maximum waiver₹250 per statement cycle; taxes apply.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-36",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; Updated on 21th December’26",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-37",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_apr_pct",
+      "value": 45,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-38",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-39",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-40",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Cash advance fee: transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-41",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Cash advance fee: transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-42",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or if the Cardmember has availed of cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-43",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or if the Cardmember has availed of cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-44",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_joining_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-45",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-46",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-47",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550; requires explicit consent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 550,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-48",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550; requires explicit consent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-49",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "value": 450,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-50",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-51",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Cash Processing Fee: ₹100 (for all card payments made by depositing in HDFC Bank branches or ATMs). Duplicate physical statement charges: ₹10 per duplicate physical statement.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.duplicate_statement_fee_inr",
+      "value": 10,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-52",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Cash Processing Fee: ₹100 (for all card payments made by depositing in HDFC Bank branches or ATMs). Duplicate physical statement charges: ₹10 per duplicate physical statement.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-53",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "With effect from 15th May 2026, a Markup fee of 1.75% will be levied on all transactions carried out in Indian Currency at an international location or at merchants which are located in India but registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.rent_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-54",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-55",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_third_party_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-56",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-57",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "value": 15000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-58",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-59",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_threshold_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-60",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-61",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-62",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-63",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-64",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.late_payment_fee_slabs",
+      "value": [
+        {
+          "min_outstanding_inr": 0,
+          "max_outstanding_inr": 100,
+          "fee_inr": 0,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 101,
+          "max_outstanding_inr": 500,
+          "fee_inr": 100,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 501,
+          "max_outstanding_inr": 1000,
+          "fee_inr": 500,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 1001,
+          "max_outstanding_inr": 5000,
+          "fee_inr": 600,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 5001,
+          "max_outstanding_inr": 10000,
+          "fee_inr": 750,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 10001,
+          "max_outstanding_inr": 25000,
+          "fee_inr": 900,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 25001,
+          "max_outstanding_inr": 50000,
+          "fee_inr": 1100,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 50001,
+          "max_outstanding_inr": null,
+          "fee_inr": 1300,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-moneyback-plus-credit-card-claim-65",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "quotation": "Late Payment Fee table: <=₹100 Nil; ₹101–500 ₹100; ₹501–1000 ₹500; ₹1001–5000 ₹600; ₹5001–10000 ₹750; ₹10001–25000 ₹900; ₹25001–50000 ₹1100; >₹50000 ₹1300.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "title": "MoneyBack+ Credit Card | HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "title": "Terms & Conditions – HDFC Bank MoneyBack+ Credit Card — published 15 May 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product terms published May2026 still say up-to INR0.25 statement redemption and 2000 points=INR500; current December2026 MITC explicitly sets INR0.20 from1 November2025, consistent with product-page cashback table. INR0.20 used; minimum redemption points left unknown.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product page says3000 monthly redemption points; product PDF and newer MITC say50000 monthly cashback redemption points. Retain newer MITC50000, not3000.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "fees_and_charges.utility_surcharge_pct",
+        "fees_and_charges.utility_surcharge_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "PDF retains INR3000 fee caps/per-transaction utility threshold in historical charges section; December2026 MITC sets INR4999 caps and calendar-month utility aggregation. Current MITC used.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Lounge entitlement not established; no assumed zero.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.is_ltf",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No fixed savings/benefit valuation or LTF claim made.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct",
+        "fees_and_charges.fuel_surcharge_threshold_inr",
+        "fees_and_charges.fuel_surcharge_waiver_pct",
+        "fees_and_charges.fuel_surcharge_min_txn_inr",
+        "fees_and_charges.fuel_surcharge_max_txn_inr",
+        "fees_and_charges.fuel_surcharge_monthly_cap_inr",
+        "fees_and_charges.fuel_waiver_networks",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Some scalar schema labels say monthly cap although official fuel cap is statement-cycle; preserve period in quote.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.indian_citizen_only",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.indian_citizen_only\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card\",\"quote\":\"Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-9"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_salaried\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card\",\"quote\":\"Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_salaried\",\"value\":60,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card\",\"quote\":\"Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_self_employed\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card\",\"quote\":\"Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-12"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_self_employed\",\"value\":65,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card\",\"quote\":\"Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-13"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.income_disclosed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.income_disclosed\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card\",\"quote\":\"Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-14"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.employment_types",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.employment_types\",\"value\":[\"Salaried\",\"Self-employed\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card\",\"quote\":\"Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Eligibility income thresholds are strict greater-than: salaried net monthly >INR20000; self-employed annual ITR >INR600000. Minimum numeric fields not used to imply inclusive thresholds.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card\",\"quote\":\"Eligibility income thresholds are strict greater-than: salaried net monthly >INR20000; self-employed annual ITR >INR600000. Minimum numeric fields not used to imply inclusive thresholds.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-16"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_points",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_points\",\"value\":2,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-17"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_spend_unit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_spend_unit_inr\",\"value\":200,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-18"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"CashPoints\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-19"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"CashPoints\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-20"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":24,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-21"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "Unpromoted report claim: rewards.accelerated_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.accelerated_rules\",\"value\":[{\"reward_pct\":null,\"spend_min_inr\":200,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"Amazon, BigBasket, Flipkart, Reliance Smart SuperStore and Swiggy\",\"earn_rate_raw\":\"20 CashPoints per INR200 (10X); maximum 2500 CashPoints/calendar month\",\"period\":\"calendar month\",\"conditions\":\"Non-EMI direct merchant transactions; eligible TID/MID required; no points beyond accelerated cap; SmartBuy/PayZapp merchant transactions only base 2 CashPoints/INR200 under this offer.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"Earn 10X CashPoints i.e.20 CashPoints per ₹200 ... 2500 ... non-EMI ... TIDs & MIDs ... spends beyond capping ... A cardholder ...2 CashPoints per ₹200 ... SmartBuy/PayZapp.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.upi_earn_rate_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.upi_earn_rate_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.upi_earn_rate_raw\",\"value\":\"RuPay variant: 2 points per INR200 eligible UPI spends; maximum 500 points/calendar month; not proof all variants are RuPay.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"For Rupay Credit Cardholders, all UPI spends (excluding fuel, Wallet / Prepaid Card loads or Voucher Purchases) earn 2 RPs for every Rs200 ... capped at500 reward points/calendar month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-24"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"Fuel\",\"EMI including preclosed EMI\",\"Rent\",\"Government-related transactions\",\"Wallet/gift/prepaid loads and voucher purchases\",\"Cash advances\",\"Outstanding-balance payments\",\"Card fees and charges\",\"Education through third-party apps\",\"Online skill-based gaming\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"Except Fuel, EMI, Rent payments, Govt ... Wallet/Gift/Prepaid loads & Voucher Purchase ... Cash Advances ... fees ... Education payments through third-party apps NOT earn Reward Points.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-25"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"MoneyBack+ gaming exclusion is additionally supported by current MITC section I(f): online skill-based gaming earns no Reward Points/CashPoints from 1 July 2025.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"With effect from 1st July 2025, Online Skill-Based gaming transactions will not earn Reward Points/CashPoints on all the cards.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-26"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.best_redemption_value_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.best_redemption_value_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.best_redemption_value_inr\",\"value\":0.25,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card\",\"quote\":\"1 CashPoint ... Product Catalogue up to₹0.25; Flights/Hotels up to₹0.25; CashBack ₹0.2; Airmiles 0.25 airmiles.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.statement_credit_value_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.statement_credit_value_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.statement_credit_value_inr\",\"value\":0.2,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"With effect from 1st November 2025 ... 20 paise per point for Money Back Plus.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "Unpromoted report claim: rewards.redemption_options",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.redemption_options\",\"value\":[{\"value_per_point_inr\":0.2,\"min_points\":null,\"fee_inr\":50,\"method\":\"Statement credit\",\"notes\":\"MITC sets INR0.20/point effective 1 November 2025 and INR50+GST/request. Minimum threshold conflicting; do not convert old 2000-point threshold using new value without confirmation.\"},{\"value_per_point_inr\":0.25,\"min_points\":null,\"fee_inr\":null,\"method\":\"SmartBuy flights/hotels\",\"notes\":\"Up to INR0.25/point; maximum 50% booking paid in points, rest same card; 50000 points/calendar-month redemption cap.\"},{\"value_per_point_inr\":0.25,\"min_points\":null,\"fee_inr\":99,\"method\":\"Product catalogue\",\"notes\":\"Up to INR0.25/point; fee INR99+taxes per request; up to70% value on selected products/vouchers.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"CashPoints Redemption: ₹50 cashback fee; travel ... up to₹0.25 ... maximum50% ... flights/hotels cap50000 ... catalogue ... ₹99+Taxes ... select products/vouchers70%.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-29"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Milestone: INR500 voucher for net settled INR50000/calendar quarter. EMI principal within quarter counts; SmartEMI/DAE not counted. Voucher message within60 working days; claim message active120 days; queries after90 days following quarter not entertained; chosen voucher cannot change/reissue.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"Milestone: INR500 voucher for net settled INR50000/calendar quarter. EMI principal within quarter counts; SmartEMI/DAE not counted. Voucher message within60 working days; claim message active120 days; queries after90 days following quarter not entertained; chosen voucher cannot change/reissue.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-30"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Welcome and renewal benefit500 CashPoints only on payment of corresponding membership fee. Grocery reward cap1000 points/month. 5X merchant EMI feature removed effective1 September2024. Merchant settlements/returns determine monthly points.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\",\"quote\":\"Welcome and renewal benefit500 CashPoints only on payment of corresponding membership fee. Grocery reward cap1000 points/month. 5X merchant EMI feature removed effective1 September2024. Merchant settlements/returns determine monthly points.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-31"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.rent_fee_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.rent_fee_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-54"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.utility_surcharge_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.utility_surcharge_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-59"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.utility_surcharge_threshold_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.utility_surcharge_threshold_inr\",\"value\":50000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-60"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Rewards Redemption Fee: Rs99 + GST per catalogue redemption request. Cashback Redemption Charges: Rs50 + GST per cashback redemption request. GST applicable on all Fees, Interest and other Charges. Cashback credits are not payment for the previous statement; customer must pay previous outstanding.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Rewards Redemption Fee: Rs99 + GST per catalogue redemption request. Cashback Redemption Charges: Rs50 + GST per cashback redemption request. GST applicable on all Fees, Interest and other Charges. Cashback credits are not payment for the previous statement; customer must pay previous outstanding.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-66"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Reward points: insurance maximum 2000/month for these variants; utility and telecom 2000 points each/calendar month; online skill-based gaming no points from 1 July 2025; education through third-party apps no points from 1 September 2024; rent and government transactions excluded for consumer variants; points nullified after more than 365 days of non-use.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Reward points: insurance maximum 2000/month for these variants; utility and telecom 2000 points each/calendar month; online skill-based gaming no points from 1 July 2025; education through third-party apps no points from 1 September 2024; rent and government transactions excluded for consumer variants; points nullified after more than 365 days of non-use.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-moneyback-plus-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-moneyback-plus-credit-card-claim-67"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card\"",
+      "quotation": "Official product page: MoneyBack+ Credit Card | HDFC Bank",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-2",
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-3",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-4",
+      "paths": [
+        "fees_and_charges.joining_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.joining_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-5",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-6",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "reported_value_json": "50000",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-7",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_period",
+      "reported_value_json": "\"year before renewal date\"",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-8",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Joining/Renewal Membership Fee ₹500 + Applicable Taxes. Spend ₹50000 or more in a year before renewal date ... renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-9",
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "eligibility_and_application.indian_citizen_only",
+      "reported_value_json": "true",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-10",
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "eligibility_and_application.min_age_salaried",
+      "reported_value_json": "21",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-11",
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "eligibility_and_application.max_age_salaried",
+      "reported_value_json": "60",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-12",
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.min_age_self_employed",
+      "reported_value_json": "21",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-13",
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.max_age_self_employed",
+      "reported_value_json": "65",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-14",
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "eligibility_and_application.income_disclosed",
+      "reported_value_json": "true",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-15",
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "eligibility_and_application.employment_types",
+      "reported_value_json": "[\"Salaried\",\"Self-employed\"]",
+      "quotation": "Salaried: Nationality Indian; Age 21–60; Net Monthly Income >₹20000. Self-employed: Indian; Age 21–65; ITR >₹6 lakh per annum.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-16",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Eligibility income thresholds are strict greater-than: salaried net monthly >INR20000; self-employed annual ITR >INR600000. Minimum numeric fields not used to imply inclusive thresholds.\"]",
+      "quotation": "Eligibility income thresholds are strict greater-than: salaried net monthly >INR20000; self-employed annual ITR >INR600000. Minimum numeric fields not used to imply inclusive thresholds.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-17",
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "rewards.base_earn_points",
+      "reported_value_json": "2",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-18",
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "rewards.base_earn_spend_unit_inr",
+      "reported_value_json": "200",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-19",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"CashPoints\"",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-20",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"CashPoints\"",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-21",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "24",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-22",
+      "paths": [
+        "audit_and_evidence.reward_terms_url"
+      ],
+      "topic": "audit_and_evidence.reward_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf\"",
+      "quotation": "Earn 2 CashPoints per ₹200 spent on other spends; maximum reward points in statement cycle 15000; unredeemed CashPoints expire after 2 years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-23",
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "rewards.accelerated_rules",
+      "reported_value_json": "[{\"reward_pct\":null,\"spend_min_inr\":200,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"Amazon, BigBasket, Flipkart, Reliance Smart SuperStore and Swiggy\",\"earn_rate_raw\":\"20 CashPoints per INR200 (10X); maximum 2500 CashPoints/calendar month\",\"period\":\"calendar month\",\"conditions\":\"Non-EMI direct merchant transactions; eligible TID/MID required; no points beyond accelerated cap; SmartBuy/PayZapp merchant transactions only base 2 CashPoints/INR200 under this offer.\"}]",
+      "quotation": "Earn 10X CashPoints i.e.20 CashPoints per ₹200 ... 2500 ... non-EMI ... TIDs & MIDs ... spends beyond capping ... A cardholder ...2 CashPoints per ₹200 ... SmartBuy/PayZapp.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-24",
+      "paths": [
+        "rewards.upi_earn_rate_raw"
+      ],
+      "topic": "rewards.upi_earn_rate_raw",
+      "reported_value_json": "\"RuPay variant: 2 points per INR200 eligible UPI spends; maximum 500 points/calendar month; not proof all variants are RuPay.\"",
+      "quotation": "For Rupay Credit Cardholders, all UPI spends (excluding fuel, Wallet / Prepaid Card loads or Voucher Purchases) earn 2 RPs for every Rs200 ... capped at500 reward points/calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-25",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"Fuel\",\"EMI including preclosed EMI\",\"Rent\",\"Government-related transactions\",\"Wallet/gift/prepaid loads and voucher purchases\",\"Cash advances\",\"Outstanding-balance payments\",\"Card fees and charges\",\"Education through third-party apps\",\"Online skill-based gaming\"]",
+      "quotation": "Except Fuel, EMI, Rent payments, Govt ... Wallet/Gift/Prepaid loads & Voucher Purchase ... Cash Advances ... fees ... Education payments through third-party apps NOT earn Reward Points.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-26",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"MoneyBack+ gaming exclusion is additionally supported by current MITC section I(f): online skill-based gaming earns no Reward Points/CashPoints from 1 July 2025.\"]",
+      "quotation": "With effect from 1st July 2025, Online Skill-Based gaming transactions will not earn Reward Points/CashPoints on all the cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-27",
+      "paths": [
+        "rewards.best_redemption_value_inr"
+      ],
+      "topic": "rewards.best_redemption_value_inr",
+      "reported_value_json": "0.25",
+      "quotation": "1 CashPoint ... Product Catalogue up to₹0.25; Flights/Hotels up to₹0.25; CashBack ₹0.2; Airmiles 0.25 airmiles.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-28",
+      "paths": [
+        "rewards.statement_credit_value_inr"
+      ],
+      "topic": "rewards.statement_credit_value_inr",
+      "reported_value_json": "0.2",
+      "quotation": "With effect from 1st November 2025 ... 20 paise per point for Money Back Plus.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-29",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"value_per_point_inr\":0.2,\"min_points\":null,\"fee_inr\":50,\"method\":\"Statement credit\",\"notes\":\"MITC sets INR0.20/point effective 1 November 2025 and INR50+GST/request. Minimum threshold conflicting; do not convert old 2000-point threshold using new value without confirmation.\"},{\"value_per_point_inr\":0.25,\"min_points\":null,\"fee_inr\":null,\"method\":\"SmartBuy flights/hotels\",\"notes\":\"Up to INR0.25/point; maximum 50% booking paid in points, rest same card; 50000 points/calendar-month redemption cap.\"},{\"value_per_point_inr\":0.25,\"min_points\":null,\"fee_inr\":99,\"method\":\"Product catalogue\",\"notes\":\"Up to INR0.25/point; fee INR99+taxes per request; up to70% value on selected products/vouchers.\"}]",
+      "quotation": "CashPoints Redemption: ₹50 cashback fee; travel ... up to₹0.25 ... maximum50% ... flights/hotels cap50000 ... catalogue ... ₹99+Taxes ... select products/vouchers70%.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-30",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Milestone: INR500 voucher for net settled INR50000/calendar quarter. EMI principal within quarter counts; SmartEMI/DAE not counted. Voucher message within60 working days; claim message active120 days; queries after90 days following quarter not entertained; chosen voucher cannot change/reissue.\"]",
+      "quotation": "Milestone: INR500 voucher for net settled INR50000/calendar quarter. EMI principal within quarter counts; SmartEMI/DAE not counted. Voucher message within60 working days; claim message active120 days; queries after90 days following quarter not entertained; chosen voucher cannot change/reissue.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-31",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Welcome and renewal benefit500 CashPoints only on payment of corresponding membership fee. Grocery reward cap1000 points/month. 5X merchant EMI feature removed effective1 September2024. Merchant settlements/returns determine monthly points.\"]",
+      "quotation": "Welcome and renewal benefit500 CashPoints only on payment of corresponding membership fee. Grocery reward cap1000 points/month. 5X merchant EMI feature removed effective1 September2024. Merchant settlements/returns determine monthly points.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-32",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_waiver_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "reported_value_json": "1",
+      "quotation": "1% Fuel Surcharge waiver ... minimum₹400 maximum₹5000 ... maximum waiver₹250 per statement cycle; taxes apply.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-33",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_min_txn_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "reported_value_json": "400",
+      "quotation": "1% Fuel Surcharge waiver ... minimum₹400 maximum₹5000 ... maximum waiver₹250 per statement cycle; taxes apply.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-34",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_max_txn_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "reported_value_json": "5000",
+      "quotation": "1% Fuel Surcharge waiver ... minimum₹400 maximum₹5000 ... maximum waiver₹250 per statement cycle; taxes apply.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-35",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_monthly_cap_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_monthly_cap_inr",
+      "reported_value_json": "250",
+      "quotation": "1% Fuel Surcharge waiver ... minimum₹400 maximum₹5000 ... maximum waiver₹250 per statement cycle; taxes apply.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-36",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; Updated on 21th December’26",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-37",
+      "paths": [
+        "fees_and_charges.interest_rate_monthly_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-38",
+      "paths": [
+        "fees_and_charges.interest_rate_apr_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_apr_pct",
+      "reported_value_json": "45",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-39",
+      "paths": [
+        "fees_and_charges.cash_advance_interest_monthly_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-40",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Cash advance fee: transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-41",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Cash advance fee: transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-42",
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_min_days",
+      "reported_value_json": "20",
+      "quotation": "Interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or if the Cardmember has availed of cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-43",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "Interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or if the Cardmember has availed of cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-44",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "199",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-45",
+      "paths": [
+        "fees_and_charges.addon_joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_joining_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-46",
+      "paths": [
+        "fees_and_charges.addon_annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_annual_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-47",
+      "paths": [
+        "fees_and_charges.overlimit_fee_pct"
+      ],
+      "topic": "fees_and_charges.overlimit_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550; requires explicit consent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-48",
+      "paths": [
+        "fees_and_charges.overlimit_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.overlimit_min_fee_inr",
+      "reported_value_json": "550",
+      "quotation": "Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550; requires explicit consent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-49",
+      "paths": [
+        "fees_and_charges.cheque_bounce_or_autodebit_fee_pct"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "reported_value_json": "2",
+      "quotation": "Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-50",
+      "paths": [
+        "fees_and_charges.cheque_bounce_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "reported_value_json": "450",
+      "quotation": "Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-51",
+      "paths": [
+        "fees_and_charges.cash_payment_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_payment_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "Cash Processing Fee: ₹100 (for all card payments made by depositing in HDFC Bank branches or ATMs). Duplicate physical statement charges: ₹10 per duplicate physical statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-52",
+      "paths": [
+        "fees_and_charges.duplicate_statement_fee_inr"
+      ],
+      "topic": "fees_and_charges.duplicate_statement_fee_inr",
+      "reported_value_json": "10",
+      "quotation": "Cash Processing Fee: ₹100 (for all card payments made by depositing in HDFC Bank branches or ATMs). Duplicate physical statement charges: ₹10 per duplicate physical statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-53",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1.75",
+      "quotation": "With effect from 15th May 2026, a Markup fee of 1.75% will be levied on all transactions carried out in Indian Currency at an international location or at merchants which are located in India but registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-54",
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "fees_and_charges.rent_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-55",
+      "paths": [
+        "fees_and_charges.education_fee_pct"
+      ],
+      "topic": "fees_and_charges.education_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-56",
+      "paths": [
+        "fees_and_charges.education_fee_third_party_only"
+      ],
+      "topic": "fees_and_charges.education_fee_third_party_only",
+      "reported_value_json": "true",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-57",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-58",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "reported_value_json": "15000",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-59",
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_pct",
+      "reported_value_json": "1",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-60",
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_threshold_inr",
+      "reported_value_json": "50000",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-61",
+      "paths": [
+        "fees_and_charges.gaming_fee_pct"
+      ],
+      "topic": "fees_and_charges.gaming_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-62",
+      "paths": [
+        "fees_and_charges.gaming_threshold_inr"
+      ],
+      "topic": "fees_and_charges.gaming_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-63",
+      "paths": [
+        "fees_and_charges.wallet_load_fee_pct"
+      ],
+      "topic": "fees_and_charges.wallet_load_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-64",
+      "paths": [
+        "fees_and_charges.wallet_load_threshold_inr"
+      ],
+      "topic": "fees_and_charges.wallet_load_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-65",
+      "paths": [
+        "fees_and_charges.late_payment_fee_slabs"
+      ],
+      "topic": "fees_and_charges.late_payment_fee_slabs",
+      "reported_value_json": "[{\"min_outstanding_inr\":0,\"max_outstanding_inr\":100,\"fee_inr\":0,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":101,\"max_outstanding_inr\":500,\"fee_inr\":100,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":501,\"max_outstanding_inr\":1000,\"fee_inr\":500,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":1001,\"max_outstanding_inr\":5000,\"fee_inr\":600,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":5001,\"max_outstanding_inr\":10000,\"fee_inr\":750,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":10001,\"max_outstanding_inr\":25000,\"fee_inr\":900,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":25001,\"max_outstanding_inr\":50000,\"fee_inr\":1100,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":50001,\"max_outstanding_inr\":null,\"fee_inr\":1300,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"}]",
+      "quotation": "Late Payment Fee table: <=₹100 Nil; ₹101–500 ₹100; ₹501–1000 ₹500; ₹1001–5000 ₹600; ₹5001–10000 ₹750; ₹10001–25000 ₹900; ₹25001–50000 ₹1100; >₹50000 ₹1300.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-66",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Rewards Redemption Fee: Rs99 + GST per catalogue redemption request. Cashback Redemption Charges: Rs50 + GST per cashback redemption request. GST applicable on all Fees, Interest and other Charges. Cashback credits are not payment for the previous statement; customer must pay previous outstanding.\"]",
+      "quotation": "Rewards Redemption Fee: Rs99 + GST per catalogue redemption request. Cashback Redemption Charges: Rs50 + GST per cashback redemption request. GST applicable on all Fees, Interest and other Charges. Cashback credits are not payment for the previous statement; customer must pay previous outstanding.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-moneyback-plus-credit-card-claim-67",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Reward points: insurance maximum 2000/month for these variants; utility and telecom 2000 points each/calendar month; online skill-based gaming no points from 1 July 2025; education through third-party apps no points from 1 September 2024; rent and government transactions excluded for consumer variants; points nullified after more than 365 days of non-use.\"]",
+      "quotation": "Reward points: insurance maximum 2000/month for these variants; utility and telecom 2000 points each/calendar month; online skill-based gaming no points from 1 July 2025; education through third-party apps no points from 1 September 2024; rent and government transactions excluded for consumer variants; points nullified after more than 365 days of non-use.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-moneyback-plus-credit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    }
+  ]
+}

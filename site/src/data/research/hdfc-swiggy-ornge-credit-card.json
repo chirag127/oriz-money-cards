@@ -1,0 +1,3613 @@
+{
+  "cardId": "hdfc-swiggy-ornge-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "title": "Swiggy Ornge HDFC Bank Credit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "title": "Terms and Conditions-Swiggy Ornge HDFC Bank Credit Card — published 15 December 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/5-percent-cashback-details-swiggy-ornge-credit-card.pdf",
+      "title": "List of Inclusion for 5% Cashback category with Swiggy Ornge HDFC Bank Credit Card"
+    },
+    {
+      "url": "https://www.swiggy.com/terms-and-conditions",
+      "title": "Terms & Conditions | Swiggy"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/fyf-offer-tncs.pdf",
+      "title": "Terms and Conditions for First Year Free (FYF) Offer / Lifetime Free (LTF) Offer — Swiggy Ornge HDFC Bank Credit Card"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-1",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Official product page heading and Card Benefits & Features / Fees and Charges sections.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.reward_terms_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-2",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Terms and Conditions — Swiggy HDFC Bank Ornge Credit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.co_brand_partner",
+      "value": "Swiggy",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-3",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Swiggy HDFC Bank Ornge Credit Card; Cashback Benefits on Swiggy application.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.network",
+      "value": [
+        "Mastercard"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-4",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Swiggy HDFC Bank Credit Card is offered only under Mastercard World platform currently.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.network_tier",
+      "value": "World",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-5",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Swiggy HDFC Bank Credit Card is offered only under Mastercard World platform currently.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.card_type",
+      "value": "credit",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-6",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Swiggy HDFC Bank Ornge Credit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.status",
+      "value": "active",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-7",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Current product page: Swiggy HDFC Bank Ornge Credit Card; Apply Now; Fees and Charges.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-8",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Fees and Charges: Joining Fee / Renewal Membership Fee ₹500 + Applicable Charges; Spend ₹150,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-9",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Fees and Charges: Joining Fee / Renewal Membership Fee ₹500 + Applicable Charges; Spend ₹150,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 150000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-10",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Fees and Charges: Joining Fee / Renewal Membership Fee ₹500 + Applicable Charges; Spend ₹150,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "Year before card renewal date",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-11",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Fees and Charges: Joining Fee / Renewal Membership Fee ₹500 + Applicable Charges; Spend ₹150,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-12",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Section 3.1: Annual fee of INR 500 + applicable taxes; renewal year fee charged from second year onwards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-13",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Section 3.1: Annual fee of INR 500 + applicable taxes; renewal year fee charged from second year onwards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_salaried",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-14",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_salaried",
+      "value": 60,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-15",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_self_employed",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-16",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_self_employed",
+      "value": 65,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-17",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "value": 20000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-18",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_income_self_employed_itr_inr",
+      "value": 600000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-19",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.income_disclosed",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-20",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.employment_types",
+      "value": [
+        "Salaried",
+        "Self-employed"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-21",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.indian_citizen_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-22",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Eligibility Criteria: Nationality: Indian.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-24",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Contactless Payment: Your Swiggy HDFC Bank Ornge Credit Card is enabled for contactless payments.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-25",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Interest-Free Credit Period: Get up to 50 days ... interest-free period ... merchant submits the charge.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.zero_liability_cover",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-26",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Zero Lost Card Liability / Zero Cost Card Liability: zero liability on fraudulent transactions, provided you report the loss immediately to our 24-hour call centre.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "cashback",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-27",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Customer Value Proposition: Cashback on Swiggy HDFC Bank Ornge Credit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "INR cashback",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-28",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Table 1.1: cashback; capping stated in Rs per billing cycle.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_reward_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Table 1.1: Spends on other categories | 1% cashback.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.auto_credit_to_statement",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-30",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Cashback Redemption: Cashback earned for current billing cycle will be auto redeemed against outstanding amount.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.accelerated_rules",
+      "value": [
+        {
+          "reward_pct": 5,
+          "spend_min_inr": 249,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "Swiggy Food Delivery, Instamart, Dineout AND eligible select online merchants",
+          "earn_rate_raw": "5% cashback",
+          "period": "billing cycle",
+          "conditions": "One shared ₹1,500 cashback bucket across all eligible 5% categories (Swiggy plus select online); NOT ₹1,500 separately for Swiggy and online. Only select merchants and listed MCCs qualify. Apparels 5137,5139,5611,5621,5631,5641,5651,5655,5661,5691,5697,5699,5948; pharmacies 5122,5912,5975,8042,8043; pet stores 5192,5733,5735,5941,5942,5945,5995,7829,7941; personal care 5977,7230,7297,7298; Ola/Zoom/Uber 4111,4121,5511,5521,7512; Reliance Retail/Vijay Sales/Croma 1731,5045,5046,5065,5099,5722,5732,5734,5946,7372,7622,7623,7629,7631; Paytm Travel/EaseMyTrip/Ixigo/Yatra/Ibibo 4111,4112,4121,4131,4722,7011. Amazon, Flipkart, Myntra, Nykaa, ClearTrip, Ajio, Netflix, Hotstar, BookMyShow, Meesho: online transactions except excluded MCCs. Merchant MCC capture and Swiggy MID/TID matching control eligibility; not every spend at these brands is eligible."
+        },
+        {
+          "reward_pct": 1,
+          "spend_min_inr": 100,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "Other eligible spends",
+          "earn_rate_raw": "1% cashback",
+          "period": "billing cycle",
+          "conditions": "Separate ₹1,000 cap across all eligible 1% spends; ₹100 minimum transaction. Standard exclusions apply."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-31",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Table 1.1: 5% Swiggy and select online spends share Rs.1500 per billing cycle; other categories 1% Rs.1000 per billing cycle. Cashback terms: minimum Rs.249 for 5%, Rs.100 for 1%.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_mccs",
+      "value": [
+        "5172",
+        "5541",
+        "5542",
+        "5983",
+        "6513",
+        "6540",
+        "5094",
+        "5944",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "9950",
+        "5947",
+        "5816",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-33",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Section 2.5 excluded MCC table: Fuel 5172/5541/5542/5983; Rent6513; Wallet6540; Jewelry5094/5944; Government9211/9222/9223/9311/9399/9402/9405/9950; Gift Cards5947; Gaming5816; Education8211/8220/8241/8244/8249/8299; EMI multiple MCCs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Fuel",
+        "Rent",
+        "Government-related transactions",
+        "Jewellery",
+        "EMI (all types)",
+        "Wallet loads",
+        "Prepaid/gift cards",
+        "Cash advances",
+        "Travellers cheques",
+        "Foreign currency purchases and fees",
+        "Smartpay",
+        "Gaming",
+        "Education"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-34",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Customer Value Proposition exclusions; section 2.5 includes gaming and education MCCs; Prepaid Card/Gift Card/Wallet; Rent; Government related transactions; Fuel; Jewellery; Smartpay; EMI (all type); Cash advances, Purchase of travelers’ cheques; Purchase of foreign currency and fees. Gaming; Education.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.excluded_merchants",
+      "value": [
+        "Swiggy Money Wallet",
+        "Swiggy Liquor"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-35",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Table 1.1: Exclusions-Transactions made using Swiggy Money Wallet, Swiggy Liquor.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "NetBanking",
+        "HDFC Bank App",
+        "MyCards",
+        "PayZapp",
+        "WhatsApp Banking",
+        "IVR"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-38",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Credit Card Management & Controls: Netbanking; HDFC Bank App/Mobile Banking; MyCards; PayZapp; WhatsApp Banking; IVR.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.notes",
+      "value": "Mastercard benefit advertised: 12 free lessons per year; four complimentary green-fee rounds per calendar year; 50% green-fee discount beyond quota. Separate Mastercard booking/eligibility terms apply; no monetary valuation assigned.",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-39",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "quotation": "Mastercard Golf Benefits / Golf Benefits: access to golf courses worldwide and 12 free lessons per year; 4 complimentary rounds of green fees per calendar year; discounted golf services at 50% beyond complimentary sessions.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "benefits_catalog",
+      "value": [
+        {
+          "quantity_per_year": null,
+          "benefit_id": null,
+          "benefit_name": "Welcome: Swiggy One membership for 12 months",
+          "category": "membership",
+          "effective_from": null,
+          "unit": "one-time welcome membership; not recurring annually",
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null,
+            "is_transferable_or_resellable": null
+          }
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-40",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "quotation": "Welcome Benefit: eligible cardholders ... complimentary Swiggy One membership for 12 months; activation should happen within 37 days of card issuance; claim in Swiggy app after activation; option available within 2–3 days.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-43",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "Section A(v): All other variants | 3.75% | 45.0%.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_apr_pct",
+      "value": 45,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-44",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "Section A(v): All other variants | 3.75% | 45.0%.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-45",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(ii): A transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher would be levied on the amount withdrawn.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-46",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(ii): A transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-47",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(ii): All cash advances also carry a finance charge equal to charges on revolving credit ... from the date of withdrawal until the date of full payment. A(v): All other variants | 3.75% | 45.0%.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-48",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 550,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-49",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-50",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(c): 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "value": 450,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-51",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(c): 2% of Payment amount subject to minimum of ₹450 (Applicable for cheque payment return or unsuccessful payment attempt through Autopay facility).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-52",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(e): Cash Processing Fee: ₹100 (for all card payments made by depositing in HDFC Bank branches or ATMs).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.duplicate_statement_fee_inr",
+      "value": 10,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-53",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(i): ₹10 per duplicate physical statement.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.rent_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-54",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(k): 1% fee on transaction amount ... rental transactions ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-55",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(p): With effect from 15th May 2026, a Markup fee of 1.75% will be levied on all transactions carried out in Indian Currency at an international location or at merchants which are located in India but registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_joining_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-56",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-57",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-58",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(r): 1% fee ... Fuel transaction exceeding Rs 15,000 for consumer cards ... applied on the total transacted amount ... capped at Rs 4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "value": 15000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-59",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(r): Fuel transaction exceeding Rs 15,000 for consumer cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-60",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(s): 1% fee ... utility spends exceeding Rs 50,000 per Calendar month for consumer cards ... total Utility spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_threshold_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-61",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(s): Utility spends exceeding Rs 50,000 per Calendar month for consumer cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-62",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(t): 1% fee ... Education transactions done through third party applications ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_third_party_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-63",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(t): Education transactions done directly through college / school websites or through POS machines at their premises will not be charged. International Education transactions will not be charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-64",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(w): Wallet Loading (excl PayZapp) ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... total wallet loading spends ... Fee capped at Rs 4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-65",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(w): Wallet Loading (excl PayZapp) ... spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-66",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(v): Online Skill based Gaming ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... total ... spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-67",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(v): Online Skill based gaming spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.emi_foreclosure_fee_pct",
+      "value": 3,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-68",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(j): Pre-Closure Charges: 3% of the Balance Principal Outstanding.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.balance_transfer_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-69",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii)(h): Balance Transfer Processing Charges: 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.railway_ticket_surcharge_rule",
+      "value": "1% of transaction amount plus GST; applicable to these non-IRCTC cards.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-70",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(iii): Railway Ticket Purchase Fee: 1% of the transaction amount + GST ... Applicable for all cards other than IRCTC.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.billing_date_change_supported",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-71",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "Section B/C: Cardholders will have flexibility to change their billing cycle at least once ... through phone banking, email ... or ... physical letter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_fee_waiver_categories",
+      "value": [
+        "Cash on Call",
+        "Balance Transfer",
+        "Cash Withdrawal"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-72",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(i), fee-waiver footnote: Exclude transactions-Cash on Call, Balance Transfer, Cash Withdrawal.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.late_payment_fee_slabs",
+      "value": [
+        {
+          "min_outstanding_inr": 0,
+          "max_outstanding_inr": 100,
+          "fee_inr": 0,
+          "notes": "GST extra; late fee if MAD not paid by due date."
+        },
+        {
+          "min_outstanding_inr": 101,
+          "max_outstanding_inr": 500,
+          "fee_inr": 100,
+          "notes": "GST extra; late fee if MAD not paid by due date."
+        },
+        {
+          "min_outstanding_inr": 501,
+          "max_outstanding_inr": 1000,
+          "fee_inr": 500,
+          "notes": "GST extra; late fee if MAD not paid by due date."
+        },
+        {
+          "min_outstanding_inr": 1001,
+          "max_outstanding_inr": 5000,
+          "fee_inr": 600,
+          "notes": "GST extra; late fee if MAD not paid by due date."
+        },
+        {
+          "min_outstanding_inr": 5001,
+          "max_outstanding_inr": 10000,
+          "fee_inr": 750,
+          "notes": "GST extra; late fee if MAD not paid by due date."
+        },
+        {
+          "min_outstanding_inr": 10001,
+          "max_outstanding_inr": 25000,
+          "fee_inr": 900,
+          "notes": "GST extra; late fee if MAD not paid by due date."
+        },
+        {
+          "min_outstanding_inr": 25001,
+          "max_outstanding_inr": 50000,
+          "fee_inr": 1100,
+          "notes": "GST extra; late fee if MAD not paid by due date."
+        },
+        {
+          "min_outstanding_inr": 50001,
+          "max_outstanding_inr": null,
+          "fee_inr": 1300,
+          "notes": "GST extra; late fee if MAD not paid by due date."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-73",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "A(vi)/B: Late Payment Charges (Excl. GST): ≤₹100 Nil; ₹101–500 ₹100; ₹501–1,000 ₹500; ₹1,001–5,000 ₹600; ₹5,001–10,000 ₹750; ₹10,001–25,000 ₹900; ₹25,001–50,000 ₹1100; more than ₹50,000 ₹1300.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-swiggy-ornge-credit-card-claim-76",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "quotation": "PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; updated 21 December 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "title": "Swiggy Ornge HDFC Bank Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "title": "Terms and Conditions-Swiggy Ornge HDFC Bank Credit Card — published 15 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/5-percent-cashback-details-swiggy-ornge-credit-card.pdf",
+      "title": "List of Inclusion for 5% Cashback category with Swiggy Ornge HDFC Bank Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-4",
+      "url": "https://www.swiggy.com/terms-and-conditions",
+      "title": "Terms & Conditions | Swiggy",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-6",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/fyf-offer-tncs.pdf",
+      "title": "Terms and Conditions for First Year Free (FYF) Offer / Lifetime Free (LTF) Offer — Swiggy Ornge HDFC Bank Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Official product metadata still says 10% cashback/Swiggy One generic description; product body and 15-Dec-2026 Ornge terms say 5%. Use variant-specific body/terms.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "The older merchant-inclusion leaflet lists some different brand names from 15-Dec-2026 Table 2.1 (e.g. SonyLiv/Prime/Pharmeasy); current eligibility is constrained to current terms, merchant/MCC mapping and exclusions, not the union of all lists.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Ornge birthday-offer paragraph says over and above 10% cashback, inconsistent with its own 5% core rate. Do not promote 10% core cashback from this boilerplate.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.network_tier",
+        "identity.network",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.renewal_benefit_value_inr",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.renewal_benefit_description",
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "lifestyle_and_perks.movies.max_discount_inr",
+        "lifestyle_and_perks.movies.uses_per_month",
+        "lifestyle_and_perks.movies.min_tickets",
+        "lifestyle_and_perks.movies.spend_condition_inr",
+        "lifestyle_and_perks.movies.platform",
+        "lifestyle_and_perks.movies.offer_type",
+        "lifestyle_and_perks.movies.spend_condition_period",
+        "lifestyle_and_perks.movies.enabled",
+        "lifestyle_and_perks.dining.discount_pct",
+        "lifestyle_and_perks.dining.monthly_cap_inr",
+        "lifestyle_and_perks.dining.min_bill_inr",
+        "lifestyle_and_perks.dining.program",
+        "lifestyle_and_perks.dining.notes",
+        "lifestyle_and_perks.dining.enabled",
+        "lifestyle_and_perks.rupay_select_and_wellness.spa_sessions",
+        "lifestyle_and_perks.rupay_select_and_wellness.gym_membership",
+        "lifestyle_and_perks.rupay_select_and_wellness.health_checkup",
+        "lifestyle_and_perks.rupay_select_and_wellness.pharmacy_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_memberships",
+        "lifestyle_and_perks.rupay_select_and_wellness.cab_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.concierge_24x7",
+        "lifestyle_and_perks.rupay_select_and_wellness.airport_meet_and_greet",
+        "lifestyle_and_perks.rupay_select_and_wellness.roadside_assistance",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_membership_names",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_fee_waiver_categories",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Legacy ₹1 lakh fee waiver, three-month welcome membership, ₹25,000 income and Visa network are contradicted by current ₹1.5 lakh waiver, 12-month One membership, income >₹20,000 and Mastercard World.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.is_ltf",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No current public fixed credit limit, guaranteed underwriting/CIBIL threshold, universal lifetime-free status, or benefit resale price was verified.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.network_tier",
+        "identity.network",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No card-specific airport/railway lounge entitlement or quantified insurance cover was verified; unknown is not zero. No UPI/RuPay applicability established for this Mastercard World product.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.forex_markup_pct",
+        "fees_and_charges.fuel_surcharge_fee_pct",
+        "fees_and_charges.fuel_surcharge_threshold_inr",
+        "fees_and_charges.fuel_surcharge_waiver_pct",
+        "fees_and_charges.fuel_surcharge_min_txn_inr",
+        "fees_and_charges.fuel_surcharge_max_txn_inr",
+        "fees_and_charges.fuel_surcharge_monthly_cap_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.forex_gst_extra",
+        "fees_and_charges.fuel_waiver_networks",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_fee_waiver_categories",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "MITC foreign-currency percentage and fuel-waiver table cells are merged in the extracted PDF; no guessed forex rate or fuel waiver is asserted.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Published Swiggy product PDFs are publicly linked on HDFC product pages but carry Classification-Internal labels; this report uses only their public content.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.network_tier",
+        "identity.network",
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "operational_and_friction.perk_booking_lead_time_notes"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Mastercard golf terms and live booking availability were not independently retrieved; only the issuer-advertised quota is recorded, without assuming transferability or cash value.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.network"
+      ],
+      "topic": "Unpromoted report claim: identity.network",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"identity.network\",\"value\":[\"Mastercard\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Swiggy HDFC Bank Credit Card is offered only under Mastercard World platform currently.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-4"
+      ]
+    },
+    {
+      "paths": [
+        "identity.network_tier"
+      ],
+      "topic": "Unpromoted report claim: identity.network_tier",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"identity.network_tier\",\"value\":\"World\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Swiggy HDFC Bank Credit Card is offered only under Mastercard World platform currently.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "Unpromoted report claim: identity.status",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"identity.status\",\"value\":\"active\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Current product page: Swiggy HDFC Bank Ornge Credit Card; Apply Now; Fees and Charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-7"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.annual_fee_waiver_spend_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.annual_fee_waiver_spend_inr\",\"value\":150000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Fees and Charges: Joining Fee / Renewal Membership Fee ₹500 + Applicable Charges; Spend ₹150,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.annual_fee_waiver_period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.annual_fee_waiver_period\",\"value\":\"Year before card renewal date\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Fees and Charges: Joining Fee / Renewal Membership Fee ₹500 + Applicable Charges; Spend ₹150,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_salaried\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-14"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_salaried\",\"value\":60,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_self_employed\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-16"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_self_employed\",\"value\":65,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-17"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_income_salaried_monthly_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_income_salaried_monthly_inr\",\"value\":20000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-18"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_income_self_employed_itr_inr"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_income_self_employed_itr_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_income_self_employed_itr_inr\",\"value\":600000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-19"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.income_disclosed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.income_disclosed\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-20"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.employment_types",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.employment_types\",\"value\":[\"Salaried\",\"Self-employed\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-21"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.indian_citizen_only",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.indian_citizen_only\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Eligibility Criteria: Nationality: Indian.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"The recorded income figure is the printed threshold, not an approval promise. Salaried net monthly income must be greater than ₹20,000; self-employed ITR must be greater than ₹600,000. Issuance also depends on credit profile and location; no published CIBIL minimum was verified.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Eligibility Criteria: In addition to the income criteria, the card variants are issued based on a combination of assessment which include customer's credit profile & location.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"cashback\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Customer Value Proposition: Cashback on Swiggy HDFC Bank Ornge Credit Card.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"INR cashback\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Table 1.1: cashback; capping stated in Rs per billing cycle.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_reward_pct"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_reward_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_reward_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Table 1.1: Spends on other categories | 1% cashback.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-29"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.auto_credit_to_statement"
+      ],
+      "topic": "Unpromoted report claim: rewards.auto_credit_to_statement",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.auto_credit_to_statement\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Cashback Redemption: Cashback earned for current billing cycle will be auto redeemed against outstanding amount.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-30"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "Unpromoted report claim: rewards.accelerated_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.accelerated_rules\",\"value\":[{\"reward_pct\":5,\"spend_min_inr\":249,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"Swiggy Food Delivery, Instamart, Dineout AND eligible select online merchants\",\"earn_rate_raw\":\"5% cashback\",\"period\":\"billing cycle\",\"conditions\":\"One shared ₹1,500 cashback bucket across all eligible 5% categories (Swiggy plus select online); NOT ₹1,500 separately for Swiggy and online. Only select merchants and listed MCCs qualify. Apparels 5137,5139,5611,5621,5631,5641,5651,5655,5661,5691,5697,5699,5948; pharmacies 5122,5912,5975,8042,8043; pet stores 5192,5733,5735,5941,5942,5945,5995,7829,7941; personal care 5977,7230,7297,7298; Ola/Zoom/Uber 4111,4121,5511,5521,7512; Reliance Retail/Vijay Sales/Croma 1731,5045,5046,5065,5099,5722,5732,5734,5946,7372,7622,7623,7629,7631; Paytm Travel/EaseMyTrip/Ixigo/Yatra/Ibibo 4111,4112,4121,4131,4722,7011. Amazon, Flipkart, Myntra, Nykaa, ClearTrip, Ajio, Netflix, Hotstar, BookMyShow, Meesho: online transactions except excluded MCCs. Merchant MCC capture and Swiggy MID/TID matching control eligibility; not every spend at these brands is eligible.\"},{\"reward_pct\":1,\"spend_min_inr\":100,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"Other eligible spends\",\"earn_rate_raw\":\"1% cashback\",\"period\":\"billing cycle\",\"conditions\":\"Separate ₹1,000 cap across all eligible 1% spends; ₹100 minimum transaction. Standard exclusions apply.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Table 1.1: 5% Swiggy and select online spends share Rs.1500 per billing cycle; other categories 1% Rs.1000 per billing cycle. Cashback terms: minimum Rs.249 for 5%, Rs.100 for 1%.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-31"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Shared bucket corroboration: all eligible 5% categories together are capped at ₹1,500 per billing cycle; do not model a separate Swiggy cap and online cap.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/5-percent-cashback-details-swiggy-ornge-credit-card.pdf\",\"quote\":\"Capping of Rs.1500 per billing per cycle is applicable on eligible 5% Cashback categories with Swiggy Ornge HDFC Bank Credit Card.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-32"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_mccs",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_mccs\",\"value\":[\"5172\",\"5541\",\"5542\",\"5983\",\"6513\",\"6540\",\"5094\",\"5944\",\"9211\",\"9222\",\"9223\",\"9311\",\"9399\",\"9402\",\"9405\",\"9950\",\"5947\",\"5816\",\"8211\",\"8220\",\"8241\",\"8244\",\"8249\",\"8299\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Section 2.5 excluded MCC table: Fuel 5172/5541/5542/5983; Rent6513; Wallet6540; Jewelry5094/5944; Government9211/9222/9223/9311/9399/9402/9405/9950; Gift Cards5947; Gaming5816; Education8211/8220/8241/8244/8249/8299; EMI multiple MCCs.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-33"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"Fuel\",\"Rent\",\"Government-related transactions\",\"Jewellery\",\"EMI (all types)\",\"Wallet loads\",\"Prepaid/gift cards\",\"Cash advances\",\"Travellers cheques\",\"Foreign currency purchases and fees\",\"Smartpay\",\"Gaming\",\"Education\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Customer Value Proposition exclusions; section 2.5 includes gaming and education MCCs; Prepaid Card/Gift Card/Wallet; Rent; Government related transactions; Fuel; Jewellery; Smartpay; EMI (all type); Cash advances, Purchase of travelers’ cheques; Purchase of foreign currency and fees. Gaming; Education.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-34"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Cashback is based on settlement/posting date and net of returns/refunds; EMI conversion reverses cashback even if subsequently cancelled/foreclosed. Cancellation or MAD default invalidates remaining cashback. Cashback cannot offset finance charges and must not be mistaken for the required customer payment. Discrepancies must be reported in writing within 30 days of statement generation. Statements show category summaries, not transaction-level cashback.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Cashback T&Cs: Posting date ... cashback calculation; returns or refunds; cancellation/default; no cashback on EMI transactions; discrepancy ... within 30 days; transaction level details ... not ... displayed. Cashback Redemption: excluding the Finance charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-36"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Card is for personal expenses only; purchases for resale or commercial/business purposes are prohibited. Do not assign a resale value to cashback or welcome memberships.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"The Cardholder must not use the Credit Card to purchase anything for resale, for commercial or business purposes.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-37"
+      ]
+    },
+    {
+      "paths": [
+        "lifestyle_and_perks.golf.notes"
+      ],
+      "topic": "Unpromoted report claim: lifestyle_and_perks.golf.notes",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lifestyle_and_perks.golf.notes\",\"value\":\"Mastercard benefit advertised: 12 free lessons per year; four complimentary green-fee rounds per calendar year; 50% green-fee discount beyond quota. Separate Mastercard booking/eligibility terms apply; no monetary valuation assigned.\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\",\"quote\":\"Mastercard Golf Benefits / Golf Benefits: access to golf courses worldwide and 12 free lessons per year; 4 complimentary rounds of green fees per calendar year; discounted golf services at 50% beyond complimentary sessions.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-39"
+      ]
+    },
+    {
+      "paths": [
+        "benefits_catalog"
+      ],
+      "topic": "Unpromoted report claim: benefits_catalog",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"benefits_catalog\",\"value\":[{\"quantity_per_year\":null,\"benefit_id\":null,\"benefit_name\":\"Welcome: Swiggy One membership for 12 months\",\"category\":\"membership\",\"effective_from\":null,\"unit\":\"one-time welcome membership; not recurring annually\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":null,\"is_transferable_or_resellable\":null}}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Welcome Benefit: eligible cardholders ... complimentary Swiggy One membership for 12 months; activation should happen within 37 days of card issuance; claim in Swiggy app after activation; option available within 2–3 days.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-40"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Welcome membership requires card activation and a claim in Swiggy app; existing memberships have extension/conversion rules, not a cash payout promise. Membership retail price and resale permission were not verified.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Welcome Benefit: customers need to claim ... on Swiggy app post card activation to unlock the benefit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-41"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Swiggy One membership is personal and may not be transferred/assigned except as expressly allowed by its terms. Availability is app-only/select cities and merchants; free delivery has order minima. No assumed membership market/resale price.\"],\"sourceUrl\":\"https://www.swiggy.com/terms-and-conditions\",\"quote\":\"Section 9c: You may not transfer or assign your Swiggy One ... membership or ... benefits, except as allowed in these Terms; membership priced for individual and personal usage; minimum Order amounts.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-42"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.rent_fee_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.rent_fee_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(iii)(k): 1% fee on transaction amount ... rental transactions ... Fee capped at Rs 4999 per transaction.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-54"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_fee_waiver_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_fee_waiver_categories\",\"value\":[\"Cash on Call\",\"Balance Transfer\",\"Cash Withdrawal\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(i), fee-waiver footnote: Exclude transactions-Cash on Call, Balance Transfer, Cash Withdrawal.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-72"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"MITC: fees/interest/other charges attract applicable GST; fee-waiver spend excludes Cash on Call, balance transfer and cash withdrawal. Utility, wallet and gaming thresholds are calendar-month aggregate spend thresholds; the fee applies to the entire category total after threshold breach, not only the excess. Rent/fuel/education caps are per transaction; payment-return cap is per instance. Cash advances accrue interest immediately. Grace period is unavailable on carried balances/cash withdrawals; paying MAD is not paying in full.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section L: Goods and Services Tax (GST): Applicable on all Fees, Interest, and other Charges. A(iv): not applicable if the Previous month's balance has not been cleared in full or if ... cash from ATM. A(iii)(r,s,t,v,w) specifies total-spend basis and ₹4999 caps.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-74"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Limits are issuer-assessed, not a published guaranteed limit. Add-on cards share the primary credit limit. MITC states cash withdrawal limit 40% of credit limit; this is not a daily ATM limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"B(i): HDFC Bank at its sole discretion will determine ... credit limit and cash withdrawal limit. (Add-on Cardmembers share the same limit as the primary cardholders). C: Cash withdrawal limit: 40% of the Credit Limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-75"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Conditional LTF offer: applications through Swiggy portal 01-Jul-2026–31-Mar-2027. Standard price remains ₹500 + taxes where offer not applicable; do not set universal is_ltf=true.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Section 5.3: Customers are eligible for LTF ... applications through Swiggy portal from 1st July’2026 to 31st March’2027.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-77"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Bank-channel FYF dated 15-Apr-2026–10-Sep-2026 has ended as of check date. Separate select-corporate LTF terms start 01-Apr-2026 and exclude applicants who consented to non-LTF pricing; channel and company verification restrictions apply. Not a general new-card free offer.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/fyf-offer-tncs.pdf\",\"quote\":\"FYF ... 15th April’26 -10th September’26. LTF ... starting 1st April’26 ... Bank’s portal ... select corporates ... NOT applicable ... consent on Non-LTF variant.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-78"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"BLCK↔Ornge conversion requires current card age at least six months; Ornge→BLCK additionally requires credit limit at least ₹1.5 lakh and bank-policy approval. Classic migration follows separate terms; previously redeemed/ongoing welcome benefits can bar a second welcome redemption after variant conversion.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Section 3.2: strictly applicable only ... BLCK and Ornge ... issuance date ... less than 6 Months ... minimum credit limit ... Rs.1,50,000. Welcome Benefit conversion scenarios.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-79"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Limited-period merchant offers are not a permanent earn rate: Cleartrip coupon CTSWHDFC is required for the advertised instant flight/hotel discount; Nykaa 5% instant discount needs ≥₹1,000 transaction, cap ₹100 each, maximum two transactions a month. End date was not specified in checked terms; validate at booking rather than value as guaranteed.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Table 1.1 notes: Nykaa ... Rs.1000 and above ... Rs.100 per transaction ... maximum two transactions in a month; offers ... limited period; Cleartrip ... coupon CTSWHDFC.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-80"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Birthday-week Dineout offer advertised: extra10% discount up to₹500 on minimum₹3,000 order, once per holder,3 days before through3 days after bank-record birthday. Requires30 days since activation, claim and SWIGGYCARDBDAY coupon in app; merchant booking terms apply. Ornge paragraph contains stale10%core-cashback wording, flagged separately.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\",\"quote\":\"Additional Offer during Birthday Week: Additional10%discount ... uptoRs500 ... minimumRs3000;7 days(3 before/3 after);once per cardholder;couponSWIGGYCARDBDAY;eligible only post30 days after activation.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-swiggy-ornge-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-swiggy-ornge-credit-card-claim-81"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card\"",
+      "quotation": "Official product page heading and Card Benefits & Features / Fees and Charges sections.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-2",
+      "paths": [
+        "audit_and_evidence.reward_terms_url"
+      ],
+      "topic": "audit_and_evidence.reward_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf\"",
+      "quotation": "Terms and Conditions — Swiggy HDFC Bank Ornge Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-3",
+      "paths": [
+        "identity.co_brand_partner"
+      ],
+      "topic": "identity.co_brand_partner",
+      "reported_value_json": "\"Swiggy\"",
+      "quotation": "Swiggy HDFC Bank Ornge Credit Card; Cashback Benefits on Swiggy application.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-4",
+      "paths": [
+        "identity.network"
+      ],
+      "topic": "identity.network",
+      "reported_value_json": "[\"Mastercard\"]",
+      "quotation": "Swiggy HDFC Bank Credit Card is offered only under Mastercard World platform currently.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-5",
+      "paths": [
+        "identity.network_tier"
+      ],
+      "topic": "identity.network_tier",
+      "reported_value_json": "\"World\"",
+      "quotation": "Swiggy HDFC Bank Credit Card is offered only under Mastercard World platform currently.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-6",
+      "paths": [
+        "identity.card_type"
+      ],
+      "topic": "identity.card_type",
+      "reported_value_json": "\"credit\"",
+      "quotation": "Swiggy HDFC Bank Ornge Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-7",
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "identity.status",
+      "reported_value_json": "\"active\"",
+      "quotation": "Current product page: Swiggy HDFC Bank Ornge Credit Card; Apply Now; Fees and Charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-8",
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Fees and Charges: Joining Fee / Renewal Membership Fee ₹500 + Applicable Charges; Spend ₹150,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-9",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Fees and Charges: Joining Fee / Renewal Membership Fee ₹500 + Applicable Charges; Spend ₹150,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-10",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "reported_value_json": "150000",
+      "quotation": "Fees and Charges: Joining Fee / Renewal Membership Fee ₹500 + Applicable Charges; Spend ₹150,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-11",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_period",
+      "reported_value_json": "\"Year before card renewal date\"",
+      "quotation": "Fees and Charges: Joining Fee / Renewal Membership Fee ₹500 + Applicable Charges; Spend ₹150,000 or more in a year, before your Credit Card renewal date and get your renewal fee waived off.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-12",
+      "paths": [
+        "fees_and_charges.joining_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.joining_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Section 3.1: Annual fee of INR 500 + applicable taxes; renewal year fee charged from second year onwards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-13",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Section 3.1: Annual fee of INR 500 + applicable taxes; renewal year fee charged from second year onwards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-14",
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "eligibility_and_application.min_age_salaried",
+      "reported_value_json": "21",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-15",
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "eligibility_and_application.max_age_salaried",
+      "reported_value_json": "60",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-16",
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.min_age_self_employed",
+      "reported_value_json": "21",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-17",
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.max_age_self_employed",
+      "reported_value_json": "65",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-18",
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "reported_value_json": "20000",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-19",
+      "paths": [
+        "eligibility_and_application.min_income_self_employed_itr_inr"
+      ],
+      "topic": "eligibility_and_application.min_income_self_employed_itr_inr",
+      "reported_value_json": "600000",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-20",
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "eligibility_and_application.income_disclosed",
+      "reported_value_json": "true",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-21",
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "eligibility_and_application.employment_types",
+      "reported_value_json": "[\"Salaried\",\"Self-employed\"]",
+      "quotation": "Eligibility: salaried age 21–60, monthly income net monthly income > ₹20,000; self-employed age 21–65, annual ITR > ₹600,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-22",
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "eligibility_and_application.indian_citizen_only",
+      "reported_value_json": "true",
+      "quotation": "Eligibility Criteria: Nationality: Indian.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-23",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"The recorded income figure is the printed threshold, not an approval promise. Salaried net monthly income must be greater than ₹20,000; self-employed ITR must be greater than ₹600,000. Issuance also depends on credit profile and location; no published CIBIL minimum was verified.\"]",
+      "quotation": "Eligibility Criteria: In addition to the income criteria, the card variants are issued based on a combination of assessment which include customer's credit profile & location.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-24",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Contactless Payment: Your Swiggy HDFC Bank Ornge Credit Card is enabled for contactless payments.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-25",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "Interest-Free Credit Period: Get up to 50 days ... interest-free period ... merchant submits the charge.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-26",
+      "paths": [
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "insurance_and_protection.zero_liability_cover",
+      "reported_value_json": "true",
+      "quotation": "Zero Lost Card Liability / Zero Cost Card Liability: zero liability on fraudulent transactions, provided you report the loss immediately to our 24-hour call centre.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-27",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"cashback\"",
+      "quotation": "Customer Value Proposition: Cashback on Swiggy HDFC Bank Ornge Credit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-28",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"INR cashback\"",
+      "quotation": "Table 1.1: cashback; capping stated in Rs per billing cycle.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-29",
+      "paths": [
+        "rewards.base_reward_pct"
+      ],
+      "topic": "rewards.base_reward_pct",
+      "reported_value_json": "1",
+      "quotation": "Table 1.1: Spends on other categories | 1% cashback.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-30",
+      "paths": [
+        "rewards.auto_credit_to_statement"
+      ],
+      "topic": "rewards.auto_credit_to_statement",
+      "reported_value_json": "true",
+      "quotation": "Cashback Redemption: Cashback earned for current billing cycle will be auto redeemed against outstanding amount.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-31",
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "rewards.accelerated_rules",
+      "reported_value_json": "[{\"reward_pct\":5,\"spend_min_inr\":249,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"Swiggy Food Delivery, Instamart, Dineout AND eligible select online merchants\",\"earn_rate_raw\":\"5% cashback\",\"period\":\"billing cycle\",\"conditions\":\"One shared ₹1,500 cashback bucket across all eligible 5% categories (Swiggy plus select online); NOT ₹1,500 separately for Swiggy and online. Only select merchants and listed MCCs qualify. Apparels 5137,5139,5611,5621,5631,5641,5651,5655,5661,5691,5697,5699,5948; pharmacies 5122,5912,5975,8042,8043; pet stores 5192,5733,5735,5941,5942,5945,5995,7829,7941; personal care 5977,7230,7297,7298; Ola/Zoom/Uber 4111,4121,5511,5521,7512; Reliance Retail/Vijay Sales/Croma 1731,5045,5046,5065,5099,5722,5732,5734,5946,7372,7622,7623,7629,7631; Paytm Travel/EaseMyTrip/Ixigo/Yatra/Ibibo 4111,4112,4121,4131,4722,7011. Amazon, Flipkart, Myntra, Nykaa, ClearTrip, Ajio, Netflix, Hotstar, BookMyShow, Meesho: online transactions except excluded MCCs. Merchant MCC capture and Swiggy MID/TID matching control eligibility; not every spend at these brands is eligible.\"},{\"reward_pct\":1,\"spend_min_inr\":100,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"Other eligible spends\",\"earn_rate_raw\":\"1% cashback\",\"period\":\"billing cycle\",\"conditions\":\"Separate ₹1,000 cap across all eligible 1% spends; ₹100 minimum transaction. Standard exclusions apply.\"}]",
+      "quotation": "Table 1.1: 5% Swiggy and select online spends share Rs.1500 per billing cycle; other categories 1% Rs.1000 per billing cycle. Cashback terms: minimum Rs.249 for 5%, Rs.100 for 1%.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-32",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Shared bucket corroboration: all eligible 5% categories together are capped at ₹1,500 per billing cycle; do not model a separate Swiggy cap and online cap.\"]",
+      "quotation": "Capping of Rs.1500 per billing per cycle is applicable on eligible 5% Cashback categories with Swiggy Ornge HDFC Bank Credit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/5-percent-cashback-details-swiggy-ornge-credit-card.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-33",
+      "paths": [
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "exclusions.no_reward_mccs",
+      "reported_value_json": "[\"5172\",\"5541\",\"5542\",\"5983\",\"6513\",\"6540\",\"5094\",\"5944\",\"9211\",\"9222\",\"9223\",\"9311\",\"9399\",\"9402\",\"9405\",\"9950\",\"5947\",\"5816\",\"8211\",\"8220\",\"8241\",\"8244\",\"8249\",\"8299\"]",
+      "quotation": "Section 2.5 excluded MCC table: Fuel 5172/5541/5542/5983; Rent6513; Wallet6540; Jewelry5094/5944; Government9211/9222/9223/9311/9399/9402/9405/9950; Gift Cards5947; Gaming5816; Education8211/8220/8241/8244/8249/8299; EMI multiple MCCs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-34",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"Fuel\",\"Rent\",\"Government-related transactions\",\"Jewellery\",\"EMI (all types)\",\"Wallet loads\",\"Prepaid/gift cards\",\"Cash advances\",\"Travellers cheques\",\"Foreign currency purchases and fees\",\"Smartpay\",\"Gaming\",\"Education\"]",
+      "quotation": "Customer Value Proposition exclusions; section 2.5 includes gaming and education MCCs; Prepaid Card/Gift Card/Wallet; Rent; Government related transactions; Fuel; Jewellery; Smartpay; EMI (all type); Cash advances, Purchase of travelers’ cheques; Purchase of foreign currency and fees. Gaming; Education.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-35",
+      "paths": [
+        "exclusions.excluded_merchants"
+      ],
+      "topic": "exclusions.excluded_merchants",
+      "reported_value_json": "[\"Swiggy Money Wallet\",\"Swiggy Liquor\"]",
+      "quotation": "Table 1.1: Exclusions-Transactions made using Swiggy Money Wallet, Swiggy Liquor.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-36",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Cashback is based on settlement/posting date and net of returns/refunds; EMI conversion reverses cashback even if subsequently cancelled/foreclosed. Cancellation or MAD default invalidates remaining cashback. Cashback cannot offset finance charges and must not be mistaken for the required customer payment. Discrepancies must be reported in writing within 30 days of statement generation. Statements show category summaries, not transaction-level cashback.\"]",
+      "quotation": "Cashback T&Cs: Posting date ... cashback calculation; returns or refunds; cancellation/default; no cashback on EMI transactions; discrepancy ... within 30 days; transaction level details ... not ... displayed. Cashback Redemption: excluding the Finance charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-37",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Card is for personal expenses only; purchases for resale or commercial/business purposes are prohibited. Do not assign a resale value to cashback or welcome memberships.\"]",
+      "quotation": "The Cardholder must not use the Credit Card to purchase anything for resale, for commercial or business purposes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-38",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"NetBanking\",\"HDFC Bank App\",\"MyCards\",\"PayZapp\",\"WhatsApp Banking\",\"IVR\"]",
+      "quotation": "Credit Card Management & Controls: Netbanking; HDFC Bank App/Mobile Banking; MyCards; PayZapp; WhatsApp Banking; IVR.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-39",
+      "paths": [
+        "lifestyle_and_perks.golf.notes"
+      ],
+      "topic": "lifestyle_and_perks.golf.notes",
+      "reported_value_json": "\"Mastercard benefit advertised: 12 free lessons per year; four complimentary green-fee rounds per calendar year; 50% green-fee discount beyond quota. Separate Mastercard booking/eligibility terms apply; no monetary valuation assigned.\"",
+      "quotation": "Mastercard Golf Benefits / Golf Benefits: access to golf courses worldwide and 12 free lessons per year; 4 complimentary rounds of green fees per calendar year; discounted golf services at 50% beyond complimentary sessions.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-40",
+      "paths": [
+        "benefits_catalog"
+      ],
+      "topic": "benefits_catalog",
+      "reported_value_json": "[{\"quantity_per_year\":null,\"benefit_id\":null,\"benefit_name\":\"Welcome: Swiggy One membership for 12 months\",\"category\":\"membership\",\"effective_from\":null,\"unit\":\"one-time welcome membership; not recurring annually\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":null,\"is_transferable_or_resellable\":null}}]",
+      "quotation": "Welcome Benefit: eligible cardholders ... complimentary Swiggy One membership for 12 months; activation should happen within 37 days of card issuance; claim in Swiggy app after activation; option available within 2–3 days.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-41",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Welcome membership requires card activation and a claim in Swiggy app; existing memberships have extension/conversion rules, not a cash payout promise. Membership retail price and resale permission were not verified.\"]",
+      "quotation": "Welcome Benefit: customers need to claim ... on Swiggy app post card activation to unlock the benefit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-42",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Swiggy One membership is personal and may not be transferred/assigned except as expressly allowed by its terms. Availability is app-only/select cities and merchants; free delivery has order minima. No assumed membership market/resale price.\"]",
+      "quotation": "Section 9c: You may not transfer or assign your Swiggy One ... membership or ... benefits, except as allowed in these Terms; membership priced for individual and personal usage; minimum Order amounts.",
+      "locator": null,
+      "source_url": "https://www.swiggy.com/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-43",
+      "paths": [
+        "fees_and_charges.interest_rate_monthly_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "Section A(v): All other variants | 3.75% | 45.0%.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-44",
+      "paths": [
+        "fees_and_charges.interest_rate_apr_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_apr_pct",
+      "reported_value_json": "45",
+      "quotation": "Section A(v): All other variants | 3.75% | 45.0%.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-45",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A(ii): A transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher would be levied on the amount withdrawn.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-46",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "A(ii): A transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-47",
+      "paths": [
+        "fees_and_charges.cash_advance_interest_monthly_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "A(ii): All cash advances also carry a finance charge equal to charges on revolving credit ... from the date of withdrawal until the date of full payment. A(v): All other variants | 3.75% | 45.0%.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-48",
+      "paths": [
+        "fees_and_charges.overlimit_fee_pct"
+      ],
+      "topic": "fees_and_charges.overlimit_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-49",
+      "paths": [
+        "fees_and_charges.overlimit_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.overlimit_min_fee_inr",
+      "reported_value_json": "550",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-50",
+      "paths": [
+        "fees_and_charges.cheque_bounce_or_autodebit_fee_pct"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "reported_value_json": "2",
+      "quotation": "A(iii)(c): 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-51",
+      "paths": [
+        "fees_and_charges.cheque_bounce_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "reported_value_json": "450",
+      "quotation": "A(iii)(c): 2% of Payment amount subject to minimum of ₹450 (Applicable for cheque payment return or unsuccessful payment attempt through Autopay facility).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-52",
+      "paths": [
+        "fees_and_charges.cash_payment_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_payment_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "A(iii)(e): Cash Processing Fee: ₹100 (for all card payments made by depositing in HDFC Bank branches or ATMs).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-53",
+      "paths": [
+        "fees_and_charges.duplicate_statement_fee_inr"
+      ],
+      "topic": "fees_and_charges.duplicate_statement_fee_inr",
+      "reported_value_json": "10",
+      "quotation": "A(iii)(i): ₹10 per duplicate physical statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-54",
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "fees_and_charges.rent_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(k): 1% fee on transaction amount ... rental transactions ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-55",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1.75",
+      "quotation": "A(iii)(p): With effect from 15th May 2026, a Markup fee of 1.75% will be levied on all transactions carried out in Indian Currency at an international location or at merchants which are located in India but registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-56",
+      "paths": [
+        "fees_and_charges.addon_joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_joining_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-57",
+      "paths": [
+        "fees_and_charges.addon_annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_annual_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-58",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(r): 1% fee ... Fuel transaction exceeding Rs 15,000 for consumer cards ... applied on the total transacted amount ... capped at Rs 4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-59",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "reported_value_json": "15000",
+      "quotation": "A(iii)(r): Fuel transaction exceeding Rs 15,000 for consumer cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-60",
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(s): 1% fee ... utility spends exceeding Rs 50,000 per Calendar month for consumer cards ... total Utility spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-61",
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_threshold_inr",
+      "reported_value_json": "50000",
+      "quotation": "A(iii)(s): Utility spends exceeding Rs 50,000 per Calendar month for consumer cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-62",
+      "paths": [
+        "fees_and_charges.education_fee_pct"
+      ],
+      "topic": "fees_and_charges.education_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(t): 1% fee ... Education transactions done through third party applications ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-63",
+      "paths": [
+        "fees_and_charges.education_fee_third_party_only"
+      ],
+      "topic": "fees_and_charges.education_fee_third_party_only",
+      "reported_value_json": "true",
+      "quotation": "A(iii)(t): Education transactions done directly through college / school websites or through POS machines at their premises will not be charged. International Education transactions will not be charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-64",
+      "paths": [
+        "fees_and_charges.wallet_load_fee_pct"
+      ],
+      "topic": "fees_and_charges.wallet_load_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(w): Wallet Loading (excl PayZapp) ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... total wallet loading spends ... Fee capped at Rs 4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-65",
+      "paths": [
+        "fees_and_charges.wallet_load_threshold_inr"
+      ],
+      "topic": "fees_and_charges.wallet_load_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "A(iii)(w): Wallet Loading (excl PayZapp) ... spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-66",
+      "paths": [
+        "fees_and_charges.gaming_fee_pct"
+      ],
+      "topic": "fees_and_charges.gaming_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(v): Online Skill based Gaming ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... total ... spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-67",
+      "paths": [
+        "fees_and_charges.gaming_threshold_inr"
+      ],
+      "topic": "fees_and_charges.gaming_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "A(iii)(v): Online Skill based gaming spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-68",
+      "paths": [
+        "fees_and_charges.emi_foreclosure_fee_pct"
+      ],
+      "topic": "fees_and_charges.emi_foreclosure_fee_pct",
+      "reported_value_json": "3",
+      "quotation": "A(iii)(j): Pre-Closure Charges: 3% of the Balance Principal Outstanding.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-69",
+      "paths": [
+        "fees_and_charges.balance_transfer_fee_pct"
+      ],
+      "topic": "fees_and_charges.balance_transfer_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(h): Balance Transfer Processing Charges: 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-70",
+      "paths": [
+        "fees_and_charges.railway_ticket_surcharge_rule"
+      ],
+      "topic": "fees_and_charges.railway_ticket_surcharge_rule",
+      "reported_value_json": "\"1% of transaction amount plus GST; applicable to these non-IRCTC cards.\"",
+      "quotation": "A(iii): Railway Ticket Purchase Fee: 1% of the transaction amount + GST ... Applicable for all cards other than IRCTC.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-71",
+      "paths": [
+        "operational_and_friction.billing_date_change_supported"
+      ],
+      "topic": "operational_and_friction.billing_date_change_supported",
+      "reported_value_json": "true",
+      "quotation": "Section B/C: Cardholders will have flexibility to change their billing cycle at least once ... through phone banking, email ... or ... physical letter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-72",
+      "paths": [
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "exclusions.no_fee_waiver_categories",
+      "reported_value_json": "[\"Cash on Call\",\"Balance Transfer\",\"Cash Withdrawal\"]",
+      "quotation": "A(i), fee-waiver footnote: Exclude transactions-Cash on Call, Balance Transfer, Cash Withdrawal.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-73",
+      "paths": [
+        "fees_and_charges.late_payment_fee_slabs"
+      ],
+      "topic": "fees_and_charges.late_payment_fee_slabs",
+      "reported_value_json": "[{\"min_outstanding_inr\":0,\"max_outstanding_inr\":100,\"fee_inr\":0,\"notes\":\"GST extra; late fee if MAD not paid by due date.\"},{\"min_outstanding_inr\":101,\"max_outstanding_inr\":500,\"fee_inr\":100,\"notes\":\"GST extra; late fee if MAD not paid by due date.\"},{\"min_outstanding_inr\":501,\"max_outstanding_inr\":1000,\"fee_inr\":500,\"notes\":\"GST extra; late fee if MAD not paid by due date.\"},{\"min_outstanding_inr\":1001,\"max_outstanding_inr\":5000,\"fee_inr\":600,\"notes\":\"GST extra; late fee if MAD not paid by due date.\"},{\"min_outstanding_inr\":5001,\"max_outstanding_inr\":10000,\"fee_inr\":750,\"notes\":\"GST extra; late fee if MAD not paid by due date.\"},{\"min_outstanding_inr\":10001,\"max_outstanding_inr\":25000,\"fee_inr\":900,\"notes\":\"GST extra; late fee if MAD not paid by due date.\"},{\"min_outstanding_inr\":25001,\"max_outstanding_inr\":50000,\"fee_inr\":1100,\"notes\":\"GST extra; late fee if MAD not paid by due date.\"},{\"min_outstanding_inr\":50001,\"max_outstanding_inr\":null,\"fee_inr\":1300,\"notes\":\"GST extra; late fee if MAD not paid by due date.\"}]",
+      "quotation": "A(vi)/B: Late Payment Charges (Excl. GST): ≤₹100 Nil; ₹101–500 ₹100; ₹501–1,000 ₹500; ₹1,001–5,000 ₹600; ₹5,001–10,000 ₹750; ₹10,001–25,000 ₹900; ₹25,001–50,000 ₹1100; more than ₹50,000 ₹1300.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-74",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"MITC: fees/interest/other charges attract applicable GST; fee-waiver spend excludes Cash on Call, balance transfer and cash withdrawal. Utility, wallet and gaming thresholds are calendar-month aggregate spend thresholds; the fee applies to the entire category total after threshold breach, not only the excess. Rent/fuel/education caps are per transaction; payment-return cap is per instance. Cash advances accrue interest immediately. Grace period is unavailable on carried balances/cash withdrawals; paying MAD is not paying in full.\"]",
+      "quotation": "Section L: Goods and Services Tax (GST): Applicable on all Fees, Interest, and other Charges. A(iv): not applicable if the Previous month's balance has not been cleared in full or if ... cash from ATM. A(iii)(r,s,t,v,w) specifies total-spend basis and ₹4999 caps.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-75",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Limits are issuer-assessed, not a published guaranteed limit. Add-on cards share the primary credit limit. MITC states cash withdrawal limit 40% of credit limit; this is not a daily ATM limit.\"]",
+      "quotation": "B(i): HDFC Bank at its sole discretion will determine ... credit limit and cash withdrawal limit. (Add-on Cardmembers share the same limit as the primary cardholders). C: Cash withdrawal limit: 40% of the Credit Limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-76",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; updated 21 December 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-77",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Conditional LTF offer: applications through Swiggy portal 01-Jul-2026–31-Mar-2027. Standard price remains ₹500 + taxes where offer not applicable; do not set universal is_ltf=true.\"]",
+      "quotation": "Section 5.3: Customers are eligible for LTF ... applications through Swiggy portal from 1st July’2026 to 31st March’2027.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-78",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Bank-channel FYF dated 15-Apr-2026–10-Sep-2026 has ended as of check date. Separate select-corporate LTF terms start 01-Apr-2026 and exclude applicants who consented to non-LTF pricing; channel and company verification restrictions apply. Not a general new-card free offer.\"]",
+      "quotation": "FYF ... 15th April’26 -10th September’26. LTF ... starting 1st April’26 ... Bank’s portal ... select corporates ... NOT applicable ... consent on Non-LTF variant.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/fyf-offer-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-6",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-79",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"BLCK↔Ornge conversion requires current card age at least six months; Ornge→BLCK additionally requires credit limit at least ₹1.5 lakh and bank-policy approval. Classic migration follows separate terms; previously redeemed/ongoing welcome benefits can bar a second welcome redemption after variant conversion.\"]",
+      "quotation": "Section 3.2: strictly applicable only ... BLCK and Ornge ... issuance date ... less than 6 Months ... minimum credit limit ... Rs.1,50,000. Welcome Benefit conversion scenarios.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-80",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Limited-period merchant offers are not a permanent earn rate: Cleartrip coupon CTSWHDFC is required for the advertised instant flight/hotel discount; Nykaa 5% instant discount needs ≥₹1,000 transaction, cap ₹100 each, maximum two transactions a month. End date was not specified in checked terms; validate at booking rather than value as guaranteed.\"]",
+      "quotation": "Table 1.1 notes: Nykaa ... Rs.1000 and above ... Rs.100 per transaction ... maximum two transactions in a month; offers ... limited period; Cleartrip ... coupon CTSWHDFC.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-swiggy-ornge-credit-card-claim-81",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Birthday-week Dineout offer advertised: extra10% discount up to₹500 on minimum₹3,000 order, once per holder,3 days before through3 days after bank-record birthday. Requires30 days since activation, claim and SWIGGYCARDBDAY coupon in app; merchant booking terms apply. Ornge paragraph contains stale10%core-cashback wording, flagged separately.\"]",
+      "quotation": "Additional Offer during Birthday Week: Additional10%discount ... uptoRs500 ... minimumRs3000;7 days(3 before/3 after);once per cardholder;couponSWIGGYCARDBDAY;eligible only post30 days after activation.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/tncs-swiggy-ornge-hdfc-bank-credit-card-15122026.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-swiggy-ornge-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    }
+  ]
+}

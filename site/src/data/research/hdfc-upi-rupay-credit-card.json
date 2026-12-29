@@ -1,0 +1,2902 @@
+{
+  "cardId": "hdfc-upi-rupay-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "title": "Apply for RuPay UPI Credit Card - Get Cashpoints on Spends | HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "title": "UPI RuPay Credit Card Fees & Charges | HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "title": "Terms & Conditions – HDFC Bank UPI RuPay Credit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-1",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "quotation": "Product page canonical URL and product heading.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.network",
+      "value": [
+        "RuPay"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-2",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "quotation": "Product: Seamless UPI payments with a virtual card. FAQ: additional floater only, not standalone; virtual only and no physical card issued.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_virtual_issued",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-3",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "quotation": "Product: Seamless UPI payments with a virtual card. FAQ: additional floater only, not standalone; virtual only and no physical card issued.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_upi_enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-4",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "quotation": "Product: Seamless UPI payments with a virtual card. FAQ: additional floater only, not standalone; virtual only and no physical card issued.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 99,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-5",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-6",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 25000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-7",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "Previous annual year (12 months); renewal waiver from second year",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-8",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 99,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-9",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-10",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.existing_card_rules",
+      "value": "Additional floater card only; not standalone. Existing eligible HDFC cardholders use MyCards/PayZapp. Others require an HDFC Visa/Mastercard/Diners primary card.",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-11",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "quotation": "Can UPI RuPay Credit Card be availed standalone? No, additional floater only. New-to-bank customer first applies for Visa/Mastercard/Diners primary card and requests additional UPI RuPay.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "CashPoints",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-13",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "CashPoints",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-14",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "1 CashPoint per ₹100 of eligible other spends, 500 CashPoints/calendar-month cap; minimum transaction ₹100. This is not 1% cashback.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-15",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.upi_earn_rate_raw",
+      "value": "Same product CashPoints earn rules for UPI purchases; 3% CashPoints groceries/supermarket/dining/PayZapp through 31 December 2026, 2% utility, 1% other eligible; separate 500-point calendar-month bucket caps.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-16",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.statement_credit_value_inr",
+      "value": 0.25,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-17",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.best_redemption_value_inr",
+      "value": 0.25,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-18",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 24,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-19",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.reward_terms_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-20",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "Terms & Conditions – HDFC Bank UPI RuPay Credit Card: CashPoints Proposition and Redemption.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "value_per_point_inr": 0.25,
+          "min_points": 2000,
+          "fee_inr": 50,
+          "method": "Statement cashback",
+          "notes": "₹50 plus GST per request; 50,000 points/calendar-month redemption cap; manual request, not automatic statement cashback."
+        },
+        {
+          "value_per_point_inr": 0.25,
+          "min_points": null,
+          "fee_inr": null,
+          "method": "Flights/hotels via SmartBuy",
+          "notes": "Maximum 50% booking value through points; rest on same credit card; cap 50,000 points per calendar month."
+        },
+        {
+          "value_per_point_inr": 0.25,
+          "min_points": null,
+          "fee_inr": 99,
+          "method": "Reward catalogue",
+          "notes": "₹99 plus taxes handling fee; select products/vouchers permit up to 70% points payment."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-21",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints Redemption: minimum balance for statement redemption 2,000 CashPoints/equivalent ₹500. Cashback ₹50 + GST/request; reward catalogue ₹99 + taxes. Flights/hotels max 50% booking value; 50,000-point monthly travel and cashback redemption caps.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Fuel",
+        "Insurance",
+        "Education",
+        "Government",
+        "Rent",
+        "Wallet/gift/prepaid card loads",
+        "Voucher purchases",
+        "Cash advances",
+        "Outstanding balance payments",
+        "Card fees and charges",
+        "All EMI"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-22",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints not eligible: fuel, insurance, education/government, rent, wallet/gift/prepaid loads/voucher purchases, cash advances, payment of outstanding balances, card fees/charges, all EMI. MCC 6540 excluded.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_mccs",
+      "value": [
+        "6540"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-23",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints not eligible: fuel, insurance, education/government, rent, wallet/gift/prepaid loads/voucher purchases, cash advances, payment of outstanding balances, card fees/charges, all EMI. MCC 6540 excluded.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_fee_waiver_categories",
+      "value": [
+        "Cash advances",
+        "Outstanding balance payments",
+        "Card fees and charges",
+        "All EMI"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-24",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "CashPoints not eligible: fuel, insurance, education/government, rent, wallet/gift/prepaid loads/voucher purchases, cash advances, payment of outstanding balances, card fees/charges, all EMI. MCC 6540 excluded.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.virtual_card_supported",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-25",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "Virtual Credit Card: card auto registered in MyCards. CashPoints settled/posting date basis, first week subsequent calendar month; net of returns/refunds.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "MyCards",
+        "NetBanking",
+        "Phone Banking"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-26",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "Virtual Credit Card: card auto registered in MyCards. CashPoints settled/posting date basis, first week subsequent calendar month; net of returns/refunds.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.payment_rails_supported",
+      "value": [
+        "UPI",
+        "Credit-card e-commerce"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-27",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "quotation": "Virtual Credit Card: card auto registered in MyCards. CashPoints settled/posting date basis, first week subsequent calendar month; net of returns/refunds.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards; updated 21 December 2026. Applicable card named in membership-fee table.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-30",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(ii), cash advance fee: A transaction fee of 2.5% ... or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-31",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(ii), cash advance fee: A transaction fee of 2.5% ... or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-32",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550; overlimit requires explicit consent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 550,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-33",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550; overlimit requires explicit consent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-34",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "value": 450,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-35",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-36",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(e), (i): Cash Processing Fee ₹100 for card payments at branches or ATMs; duplicate physical statement ₹10.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.duplicate_statement_fee_inr",
+      "value": 10,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-37",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(e), (i): Cash Processing Fee ₹100 for card payments at branches or ATMs; duplicate physical statement ₹10.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-38",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(p): With effect from 15 May 2026, markup fee 1.75% on INR transactions at an international location or at India merchants registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_joining_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-39",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-40",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.rent_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-41",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(k): 1% fee on rental transaction amount; capped at ₹4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-42",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(t): 1% fee for education through third-party applications; cap ₹4999 per transaction; direct school/college website/POS and international education not charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_third_party_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-43",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(t): 1% fee for education through third-party applications; cap ₹4999 per transaction; direct school/college website/POS and international education not charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-44",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(r): 1% fee on entire fuel transaction exceeding ₹15,000 for consumer cards or ₹30,000 for business cards; fee capped ₹4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "value": 15000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-45",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(r): 1% fee on entire fuel transaction exceeding ₹15,000 for consumer cards or ₹30,000 for business cards; fee capped ₹4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-46",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(s): 1% fee on entire utility spends exceeding ₹50,000 per calendar month for consumer cards or ₹75,000 for business cards; fee capped ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_threshold_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-47",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(s): 1% fee on entire utility spends exceeding ₹50,000 per calendar month for consumer cards or ₹75,000 for business cards; fee capped ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-48",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-49",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-50",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-51",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-52",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iv): grace period 20–50 days; business BizBlack Metal 25–55 days. Not applicable when previous month balance not cleared in full or ATM cash availed.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-53",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iv): grace period 20–50 days; business BizBlack Metal 25–55 days. Not applicable when previous month balance not cleared in full or ATM cash availed.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 24,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-54",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "I(a): Reward Points/CashPoints valid 2 years except Diners Black Metal Edition, Diners Black, BizBlack Metal (among named exceptions) valid 3 years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.late_payment_fee_slabs",
+      "value": [
+        {
+          "min_outstanding_inr": 0,
+          "max_outstanding_inr": 100,
+          "fee_inr": 0,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 101,
+          "max_outstanding_inr": 500,
+          "fee_inr": 100,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 501,
+          "max_outstanding_inr": 1000,
+          "fee_inr": 500,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 1001,
+          "max_outstanding_inr": 5000,
+          "fee_inr": 600,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 5001,
+          "max_outstanding_inr": 10000,
+          "fee_inr": 750,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 10001,
+          "max_outstanding_inr": 25000,
+          "fee_inr": 900,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 25001,
+          "max_outstanding_inr": 50000,
+          "fee_inr": 1100,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 50001,
+          "max_outstanding_inr": null,
+          "fee_inr": 1300,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-59",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii) late-payment table:≤₹100Nil;₹101–500₹100;₹501–1000₹500;₹1001–5000₹600;₹5001–10000₹750;₹10001–25000₹900;₹25001–50000₹1100;>₹50000₹1300.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-60",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(o): Reissue Lost/Stolen/Damaged Card or Network Change: ₹199 for non-metal cards including virtual cards; ₹3500 for metal cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.reissue_damaged_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-upi-rupay-credit-card-claim-61",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "quotation": "A(iii)(o): Reissue Lost/Stolen/Damaged Card or Network Change: ₹199 for non-metal cards including virtual cards; ₹3500 for metal cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "title": "Apply for RuPay UPI Credit Card - Get Cashpoints on Spends | HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "title": "UPI RuPay Credit Card Fees & Charges | HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "title": "Terms & Conditions – HDFC Bank UPI RuPay Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product FAQ says minimum 500 CashPoints for redemption and main page says ₹500 statement balance; detailed CashPoints terms unambiguously require 2,000 CashPoints/equivalent ₹500. Detailed terms preferred.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Main product Redemption Limit renders monthly travel cap ₹50,000; terms say 50,000 Reward Points. Cap recorded in points, not rupees.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product FAQ claims ATM withdrawals despite virtual-only description; cash fee is documented but operational cash-withdrawal availability not independently established.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "fees_and_charges.interest_rate_monthly_pct",
+        "fees_and_charges.interest_rate_apr_pct",
+        "fees_and_charges.interest_free_period_min_days",
+        "fees_and_charges.interest_free_period_max_days",
+        "fees_and_charges.cash_advance_interest_monthly_pct",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Fees-page FAQ says 3.6% monthly interest while current common MITC extracted table places “all other variants” at 3.75%; UPI-specific preceding table row is extraction-ambiguous. Interest left unnormalized pending clear applicable KFS.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.network_tier",
+        "identity.network",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "MITC generic UPI line says purchases via UPI max 500 points/calendar month; dedicated UPI RuPay terms give separate 500-point caps for three buckets. Per-product rules recorded with this unresolved aggregate-cap conflict.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Income/age cutoffs for floater card not established; primary-card underwriting applies but no guessed primary variant requirements imported.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Lounge/insurance entitlement and physical-card ATM access not established.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No derived cashback percentage, benefit market price or resale permission asserted.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Customer-specific credit/cash limits, offer-specific fee concessions, exact tax treatment on individual charges and unsupported fields remain unknown; public evidence is not a credit approval promise.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.network"
+      ],
+      "topic": "Unpromoted report claim: identity.network",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"identity.network\",\"value\":[\"RuPay\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card\",\"quote\":\"Product: Seamless UPI payments with a virtual card. FAQ: additional floater only, not standalone; virtual only and no physical card issued.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-2"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.existing_card_rules"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.existing_card_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.existing_card_rules\",\"value\":\"Additional floater card only; not standalone. Existing eligible HDFC cardholders use MyCards/PayZapp. Others require an HDFC Visa/Mastercard/Diners primary card.\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card\",\"quote\":\"Can UPI RuPay Credit Card be availed standalone? No, additional floater only. New-to-bank customer first applies for Visa/Mastercard/Diners primary card and requests additional UPI RuPay.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.official_apply_url"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.official_apply_url",
+      "status": "unavailable",
+      "reason": "Untrusted source or URL target: not independently approved for this issuer/card. Retained as unmapped provenance only. Original claim: {\"path\":\"eligibility_and_application.official_apply_url\",\"value\":\"https://applyonline.hdfc.bank.in/cards/credit-cards?FUNC=FLOAT&LGcode=MKTG&icid=website_organic_prod_hero_banner\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card\",\"quote\":\"Can UPI RuPay Credit Card be availed standalone? No, additional floater only. New-to-bank customer first applies for Visa/Mastercard/Diners primary card and requests additional UPI RuPay.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-12"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"CashPoints\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-13"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"CashPoints\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-14"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"1 CashPoint per ₹100 of eligible other spends, 500 CashPoints/calendar-month cap; minimum transaction ₹100. This is not 1% cashback.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.upi_earn_rate_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.upi_earn_rate_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.upi_earn_rate_raw\",\"value\":\"Same product CashPoints earn rules for UPI purchases; 3% CashPoints groceries/supermarket/dining/PayZapp through 31 December 2026, 2% utility, 1% other eligible; separate 500-point calendar-month bucket caps.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-16"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.statement_credit_value_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.statement_credit_value_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.statement_credit_value_inr\",\"value\":0.25,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-17"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.best_redemption_value_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.best_redemption_value_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.best_redemption_value_inr\",\"value\":0.25,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-18"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":24,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-19"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "Unpromoted report claim: rewards.redemption_options",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.redemption_options\",\"value\":[{\"value_per_point_inr\":0.25,\"min_points\":2000,\"fee_inr\":50,\"method\":\"Statement cashback\",\"notes\":\"₹50 plus GST per request; 50,000 points/calendar-month redemption cap; manual request, not automatic statement cashback.\"},{\"value_per_point_inr\":0.25,\"min_points\":null,\"fee_inr\":null,\"method\":\"Flights/hotels via SmartBuy\",\"notes\":\"Maximum 50% booking value through points; rest on same credit card; cap 50,000 points per calendar month.\"},{\"value_per_point_inr\":0.25,\"min_points\":null,\"fee_inr\":99,\"method\":\"Reward catalogue\",\"notes\":\"₹99 plus taxes handling fee; select products/vouchers permit up to 70% points payment.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"CashPoints Redemption: minimum balance for statement redemption 2,000 CashPoints/equivalent ₹500. Cashback ₹50 + GST/request; reward catalogue ₹99 + taxes. Flights/hotels max 50% booking value; 50,000-point monthly travel and cashback redemption caps.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-21"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"Fuel\",\"Insurance\",\"Education\",\"Government\",\"Rent\",\"Wallet/gift/prepaid card loads\",\"Voucher purchases\",\"Cash advances\",\"Outstanding balance payments\",\"Card fees and charges\",\"All EMI\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"CashPoints not eligible: fuel, insurance, education/government, rent, wallet/gift/prepaid loads/voucher purchases, cash advances, payment of outstanding balances, card fees/charges, all EMI. MCC 6540 excluded.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_mccs",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_mccs\",\"value\":[\"6540\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"CashPoints not eligible: fuel, insurance, education/government, rent, wallet/gift/prepaid loads/voucher purchases, cash advances, payment of outstanding balances, card fees/charges, all EMI. MCC 6540 excluded.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Future wording is retained as provenance, not a current field. Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Current high bucket uses MCC 5411 groceries/supermarket, 5812/5814 dining, PayZapp transactions; utility MCC 4900. Effective 1 January 2027 pharmacy MCC 5912 replaces PayZapp in the 3% CashPoints bucket; not yet effective on checked date. Additional eligible PayZapp points are credited as PayZapp CashPoints. This is a points rate, not cash return.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\",\"quote\":\"3% table valid till 31st Dec’26; w.e.f. 1st Jan’27 groceries/supermarket/dining/pharmacy; PayZapp additional points credited as PayZapp CashPoints; eligible MCC tables and 4900 utility.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.rent_fee_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.rent_fee_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(iii)(k): 1% fee on rental transaction amount; capped at ₹4999 per transaction.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-41"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.interest_free_period_min_days",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.interest_free_period_min_days\",\"value\":20,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(iv): grace period 20–50 days; business BizBlack Metal 25–55 days. Not applicable when previous month balance not cleared in full or ATM cash availed.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-52"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.interest_free_period_max_days",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.interest_free_period_max_days\",\"value\":50,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(iv): grace period 20–50 days; business BizBlack Metal 25–55 days. Not applicable when previous month balance not cleared in full or ATM cash availed.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-53"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":24,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"I(a): Reward Points/CashPoints valid 2 years except Diners Black Metal Edition, Diners Black, BizBlack Metal (among named exceptions) valid 3 years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-54"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Credit charges are pre-tax unless stated; GST applies to fees, interest and other charges. Grace period is lost if total amount due is not paid in full. Cash advances accrue finance charges immediately. Fee amounts may vary by cardholder offer.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(i): fees may vary for each Cardmember and from offer to offer. A(v): interest-free benefit available only when Total Amount Due paid in full. L: GST applicable on all Fees, Interest, and other Charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-55"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Rewards: no rent, wallet-loading/EasyEMI or online skill-based gaming rewards; retail rewards reversed on SmartEMI conversion. Government transactions excluded for consumer cards; BizBlack is a named exception. Third-party education payments excluded. Rewards lapse after more than 365 days of no card use.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"I(b),(f),(k),(o): SmartEMI reversal; no gaming rewards; rent payments will not earn Reward Points; government exception includes BizBlack Metal; third-party education points reversed; more than 365 days unused points nullified.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-56"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Per-calendar-month redemption caps: flight/hotel 75,000 points for Diners Black/Black Metal/BizBlack, 50,000 for other cards; cashback 50,000 points for these assigned variants. Insurance earning cap: 5,000 points/month for Black/Black Metal/BizBlack, 2,000 for other cards. Grocery cap 2,000/month for Black/Black Metal/BizBlack/Privilege, 1,000 for other cards. Utility and telecom caps each 2,000/calendar month except product-specific UPI caps.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"I(d),(g),(i),(l),(m): named monthly insurance, flight/hotel, cashback, grocery, utility and telecom caps; product-feature caps continue for UPI.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-57"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Catalogue redemption handling₹99+GST per request; statement-cashback redemption₹50+GST per request where cashback is available. Cashback credit does not satisfy payment of the preceding statement/MAD.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(iii)(f),(g):₹99+GST catalogue,₹50+GST cashback; I: cashback credits not considered payment for last statement.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-upi-rupay-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-upi-rupay-credit-card-claim-58"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card\"",
+      "quotation": "Product page canonical URL and product heading.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-2",
+      "paths": [
+        "identity.network"
+      ],
+      "topic": "identity.network",
+      "reported_value_json": "[\"RuPay\"]",
+      "quotation": "Product: Seamless UPI payments with a virtual card. FAQ: additional floater only, not standalone; virtual only and no physical card issued.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-3",
+      "paths": [
+        "identity.is_virtual_issued"
+      ],
+      "topic": "identity.is_virtual_issued",
+      "reported_value_json": "true",
+      "quotation": "Product: Seamless UPI payments with a virtual card. FAQ: additional floater only, not standalone; virtual only and no physical card issued.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-4",
+      "paths": [
+        "identity.is_upi_enabled"
+      ],
+      "topic": "identity.is_upi_enabled",
+      "reported_value_json": "true",
+      "quotation": "Product: Seamless UPI payments with a virtual card. FAQ: additional floater only, not standalone; virtual only and no physical card issued.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-5",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "99",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-6",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-7",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "reported_value_json": "25000",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-8",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_period",
+      "reported_value_json": "\"Previous annual year (12 months); renewal waiver from second year\"",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-9",
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_inr",
+      "reported_value_json": "99",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-10",
+      "paths": [
+        "fees_and_charges.joining_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.joining_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Membership fee details: joining/renewal ₹99 + taxes; spend ₹25,000 or more annually before renewal date for renewal waiver from second year.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-11",
+      "paths": [
+        "eligibility_and_application.existing_card_rules"
+      ],
+      "topic": "eligibility_and_application.existing_card_rules",
+      "reported_value_json": "\"Additional floater card only; not standalone. Existing eligible HDFC cardholders use MyCards/PayZapp. Others require an HDFC Visa/Mastercard/Diners primary card.\"",
+      "quotation": "Can UPI RuPay Credit Card be availed standalone? No, additional floater only. New-to-bank customer first applies for Visa/Mastercard/Diners primary card and requests additional UPI RuPay.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-12",
+      "paths": [
+        "eligibility_and_application.official_apply_url"
+      ],
+      "topic": "eligibility_and_application.official_apply_url",
+      "reported_value_json": "\"https://applyonline.hdfc.bank.in/cards/credit-cards?FUNC=FLOAT&LGcode=MKTG&icid=website_organic_prod_hero_banner\"",
+      "quotation": "Can UPI RuPay Credit Card be availed standalone? No, additional floater only. New-to-bank customer first applies for Visa/Mastercard/Diners primary card and requests additional UPI RuPay.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Untrusted source or URL target: not independently approved for this issuer/card. Retained as unmapped provenance only."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-13",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"CashPoints\"",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-14",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"CashPoints\"",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-15",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"1 CashPoint per ₹100 of eligible other spends, 500 CashPoints/calendar-month cap; minimum transaction ₹100. This is not 1% cashback.\"",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-16",
+      "paths": [
+        "rewards.upi_earn_rate_raw"
+      ],
+      "topic": "rewards.upi_earn_rate_raw",
+      "reported_value_json": "\"Same product CashPoints earn rules for UPI purchases; 3% CashPoints groceries/supermarket/dining/PayZapp through 31 December 2026, 2% utility, 1% other eligible; separate 500-point calendar-month bucket caps.\"",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-17",
+      "paths": [
+        "rewards.statement_credit_value_inr"
+      ],
+      "topic": "rewards.statement_credit_value_inr",
+      "reported_value_json": "0.25",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-18",
+      "paths": [
+        "rewards.best_redemption_value_inr"
+      ],
+      "topic": "rewards.best_redemption_value_inr",
+      "reported_value_json": "0.25",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-19",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "24",
+      "quotation": "CashPoints Proposition: 3% on groceries/supermarket/dining/PayZapp valid through 31 December 2026; 2% utilities; 1% other eligible spends; each bucket capped 500 CashPoints per calendar month. Each CashPoint ₹0.25; transactions ≥₹100.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-20",
+      "paths": [
+        "audit_and_evidence.reward_terms_url"
+      ],
+      "topic": "audit_and_evidence.reward_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf\"",
+      "quotation": "Terms & Conditions – HDFC Bank UPI RuPay Credit Card: CashPoints Proposition and Redemption.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-21",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"value_per_point_inr\":0.25,\"min_points\":2000,\"fee_inr\":50,\"method\":\"Statement cashback\",\"notes\":\"₹50 plus GST per request; 50,000 points/calendar-month redemption cap; manual request, not automatic statement cashback.\"},{\"value_per_point_inr\":0.25,\"min_points\":null,\"fee_inr\":null,\"method\":\"Flights/hotels via SmartBuy\",\"notes\":\"Maximum 50% booking value through points; rest on same credit card; cap 50,000 points per calendar month.\"},{\"value_per_point_inr\":0.25,\"min_points\":null,\"fee_inr\":99,\"method\":\"Reward catalogue\",\"notes\":\"₹99 plus taxes handling fee; select products/vouchers permit up to 70% points payment.\"}]",
+      "quotation": "CashPoints Redemption: minimum balance for statement redemption 2,000 CashPoints/equivalent ₹500. Cashback ₹50 + GST/request; reward catalogue ₹99 + taxes. Flights/hotels max 50% booking value; 50,000-point monthly travel and cashback redemption caps.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-22",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"Fuel\",\"Insurance\",\"Education\",\"Government\",\"Rent\",\"Wallet/gift/prepaid card loads\",\"Voucher purchases\",\"Cash advances\",\"Outstanding balance payments\",\"Card fees and charges\",\"All EMI\"]",
+      "quotation": "CashPoints not eligible: fuel, insurance, education/government, rent, wallet/gift/prepaid loads/voucher purchases, cash advances, payment of outstanding balances, card fees/charges, all EMI. MCC 6540 excluded.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-23",
+      "paths": [
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "exclusions.no_reward_mccs",
+      "reported_value_json": "[\"6540\"]",
+      "quotation": "CashPoints not eligible: fuel, insurance, education/government, rent, wallet/gift/prepaid loads/voucher purchases, cash advances, payment of outstanding balances, card fees/charges, all EMI. MCC 6540 excluded.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-24",
+      "paths": [
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "exclusions.no_fee_waiver_categories",
+      "reported_value_json": "[\"Cash advances\",\"Outstanding balance payments\",\"Card fees and charges\",\"All EMI\"]",
+      "quotation": "CashPoints not eligible: fuel, insurance, education/government, rent, wallet/gift/prepaid loads/voucher purchases, cash advances, payment of outstanding balances, card fees/charges, all EMI. MCC 6540 excluded.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-25",
+      "paths": [
+        "operational_and_friction.virtual_card_supported"
+      ],
+      "topic": "operational_and_friction.virtual_card_supported",
+      "reported_value_json": "true",
+      "quotation": "Virtual Credit Card: card auto registered in MyCards. CashPoints settled/posting date basis, first week subsequent calendar month; net of returns/refunds.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-26",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"MyCards\",\"NetBanking\",\"Phone Banking\"]",
+      "quotation": "Virtual Credit Card: card auto registered in MyCards. CashPoints settled/posting date basis, first week subsequent calendar month; net of returns/refunds.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-27",
+      "paths": [
+        "operational_and_friction.payment_rails_supported"
+      ],
+      "topic": "operational_and_friction.payment_rails_supported",
+      "reported_value_json": "[\"UPI\",\"Credit-card e-commerce\"]",
+      "quotation": "Virtual Credit Card: card auto registered in MyCards. CashPoints settled/posting date basis, first week subsequent calendar month; net of returns/refunds.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-28",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Current high bucket uses MCC 5411 groceries/supermarket, 5812/5814 dining, PayZapp transactions; utility MCC 4900. Effective 1 January 2027 pharmacy MCC 5912 replaces PayZapp in the 3% CashPoints bucket; not yet effective on checked date. Additional eligible PayZapp points are credited as PayZapp CashPoints. This is a points rate, not cash return.\"]",
+      "quotation": "3% table valid till 31st Dec’26; w.e.f. 1st Jan’27 groceries/supermarket/dining/pharmacy; PayZapp additional points credited as PayZapp CashPoints; eligible MCC tables and 4900 utility.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/hdfc-bank-upi-rupay-credit-card/Terms-and-Conditions-HDFC-Bank-UPI-RuPay-Credit-Card-27032025.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Future wording is retained as provenance, not a current field."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-29",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards; updated 21 December 2026. Applicable card named in membership-fee table.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-30",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A(ii), cash advance fee: A transaction fee of 2.5% ... or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-31",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "A(ii), cash advance fee: A transaction fee of 2.5% ... or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-32",
+      "paths": [
+        "fees_and_charges.overlimit_fee_pct"
+      ],
+      "topic": "fees_and_charges.overlimit_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550; overlimit requires explicit consent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-33",
+      "paths": [
+        "fees_and_charges.overlimit_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.overlimit_min_fee_inr",
+      "reported_value_json": "550",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550; overlimit requires explicit consent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-34",
+      "paths": [
+        "fees_and_charges.cheque_bounce_or_autodebit_fee_pct"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "reported_value_json": "2",
+      "quotation": "A(iii)(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-35",
+      "paths": [
+        "fees_and_charges.cheque_bounce_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "reported_value_json": "450",
+      "quotation": "A(iii)(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-36",
+      "paths": [
+        "fees_and_charges.cash_payment_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_payment_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "A(iii)(e), (i): Cash Processing Fee ₹100 for card payments at branches or ATMs; duplicate physical statement ₹10.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-37",
+      "paths": [
+        "fees_and_charges.duplicate_statement_fee_inr"
+      ],
+      "topic": "fees_and_charges.duplicate_statement_fee_inr",
+      "reported_value_json": "10",
+      "quotation": "A(iii)(e), (i): Cash Processing Fee ₹100 for card payments at branches or ATMs; duplicate physical statement ₹10.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-38",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1.75",
+      "quotation": "A(iii)(p): With effect from 15 May 2026, markup fee 1.75% on INR transactions at an international location or at India merchants registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-39",
+      "paths": [
+        "fees_and_charges.addon_joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_joining_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-40",
+      "paths": [
+        "fees_and_charges.addon_annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_annual_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-41",
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "fees_and_charges.rent_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(k): 1% fee on rental transaction amount; capped at ₹4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-42",
+      "paths": [
+        "fees_and_charges.education_fee_pct"
+      ],
+      "topic": "fees_and_charges.education_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(t): 1% fee for education through third-party applications; cap ₹4999 per transaction; direct school/college website/POS and international education not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-43",
+      "paths": [
+        "fees_and_charges.education_fee_third_party_only"
+      ],
+      "topic": "fees_and_charges.education_fee_third_party_only",
+      "reported_value_json": "true",
+      "quotation": "A(iii)(t): 1% fee for education through third-party applications; cap ₹4999 per transaction; direct school/college website/POS and international education not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-44",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(r): 1% fee on entire fuel transaction exceeding ₹15,000 for consumer cards or ₹30,000 for business cards; fee capped ₹4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-45",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "reported_value_json": "15000",
+      "quotation": "A(iii)(r): 1% fee on entire fuel transaction exceeding ₹15,000 for consumer cards or ₹30,000 for business cards; fee capped ₹4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-46",
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(s): 1% fee on entire utility spends exceeding ₹50,000 per calendar month for consumer cards or ₹75,000 for business cards; fee capped ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-47",
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_threshold_inr",
+      "reported_value_json": "50000",
+      "quotation": "A(iii)(s): 1% fee on entire utility spends exceeding ₹50,000 per calendar month for consumer cards or ₹75,000 for business cards; fee capped ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-48",
+      "paths": [
+        "fees_and_charges.gaming_fee_pct"
+      ],
+      "topic": "fees_and_charges.gaming_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-49",
+      "paths": [
+        "fees_and_charges.gaming_threshold_inr"
+      ],
+      "topic": "fees_and_charges.gaming_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-50",
+      "paths": [
+        "fees_and_charges.wallet_load_fee_pct"
+      ],
+      "topic": "fees_and_charges.wallet_load_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-51",
+      "paths": [
+        "fees_and_charges.wallet_load_threshold_inr"
+      ],
+      "topic": "fees_and_charges.wallet_load_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-52",
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_min_days",
+      "reported_value_json": "20",
+      "quotation": "A(iv): grace period 20–50 days; business BizBlack Metal 25–55 days. Not applicable when previous month balance not cleared in full or ATM cash availed.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-53",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "A(iv): grace period 20–50 days; business BizBlack Metal 25–55 days. Not applicable when previous month balance not cleared in full or ATM cash availed.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-54",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "24",
+      "quotation": "I(a): Reward Points/CashPoints valid 2 years except Diners Black Metal Edition, Diners Black, BizBlack Metal (among named exceptions) valid 3 years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-55",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Credit charges are pre-tax unless stated; GST applies to fees, interest and other charges. Grace period is lost if total amount due is not paid in full. Cash advances accrue finance charges immediately. Fee amounts may vary by cardholder offer.\"]",
+      "quotation": "A(i): fees may vary for each Cardmember and from offer to offer. A(v): interest-free benefit available only when Total Amount Due paid in full. L: GST applicable on all Fees, Interest, and other Charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-56",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Rewards: no rent, wallet-loading/EasyEMI or online skill-based gaming rewards; retail rewards reversed on SmartEMI conversion. Government transactions excluded for consumer cards; BizBlack is a named exception. Third-party education payments excluded. Rewards lapse after more than 365 days of no card use.\"]",
+      "quotation": "I(b),(f),(k),(o): SmartEMI reversal; no gaming rewards; rent payments will not earn Reward Points; government exception includes BizBlack Metal; third-party education points reversed; more than 365 days unused points nullified.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-57",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Per-calendar-month redemption caps: flight/hotel 75,000 points for Diners Black/Black Metal/BizBlack, 50,000 for other cards; cashback 50,000 points for these assigned variants. Insurance earning cap: 5,000 points/month for Black/Black Metal/BizBlack, 2,000 for other cards. Grocery cap 2,000/month for Black/Black Metal/BizBlack/Privilege, 1,000 for other cards. Utility and telecom caps each 2,000/calendar month except product-specific UPI caps.\"]",
+      "quotation": "I(d),(g),(i),(l),(m): named monthly insurance, flight/hotel, cashback, grocery, utility and telecom caps; product-feature caps continue for UPI.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-58",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Catalogue redemption handling₹99+GST per request; statement-cashback redemption₹50+GST per request where cashback is available. Cashback credit does not satisfy payment of the preceding statement/MAD.\"]",
+      "quotation": "A(iii)(f),(g):₹99+GST catalogue,₹50+GST cashback; I: cashback credits not considered payment for last statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-59",
+      "paths": [
+        "fees_and_charges.late_payment_fee_slabs"
+      ],
+      "topic": "fees_and_charges.late_payment_fee_slabs",
+      "reported_value_json": "[{\"min_outstanding_inr\":0,\"max_outstanding_inr\":100,\"fee_inr\":0,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":101,\"max_outstanding_inr\":500,\"fee_inr\":100,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":501,\"max_outstanding_inr\":1000,\"fee_inr\":500,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":1001,\"max_outstanding_inr\":5000,\"fee_inr\":600,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":5001,\"max_outstanding_inr\":10000,\"fee_inr\":750,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":10001,\"max_outstanding_inr\":25000,\"fee_inr\":900,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":25001,\"max_outstanding_inr\":50000,\"fee_inr\":1100,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":50001,\"max_outstanding_inr\":null,\"fee_inr\":1300,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"}]",
+      "quotation": "A(iii) late-payment table:≤₹100Nil;₹101–500₹100;₹501–1000₹500;₹1001–5000₹600;₹5001–10000₹750;₹10001–25000₹900;₹25001–50000₹1100;>₹50000₹1300.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-60",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "199",
+      "quotation": "A(iii)(o): Reissue Lost/Stolen/Damaged Card or Network Change: ₹199 for non-metal cards including virtual cards; ₹3500 for metal cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-upi-rupay-credit-card-claim-61",
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "fees_and_charges.reissue_damaged_fee_inr",
+      "reported_value_json": "199",
+      "quotation": "A(iii)(o): Reissue Lost/Stolen/Damaged Card or Network Change: ₹199 for non-metal cards including virtual cards; ₹3500 for metal cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-upi-rupay-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    }
+  ]
+}

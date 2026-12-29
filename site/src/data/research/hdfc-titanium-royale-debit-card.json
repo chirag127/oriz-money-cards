@@ -1,0 +1,1157 @@
+{
+  "cardId": "hdfc-titanium-royale-debit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "title": "Titanium Royale Visa Debit Card - Shop, Dine & Pay Bills | HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "title": "Debit Cards Key Fact Sheet — as on 4 April 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-1",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "quotation": "Product page canonical URL and product heading.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.status",
+      "value": "Sourcing stopped; benefits continue for existing customers",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-2",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "quotation": "Sourcing of this Debit Card has been stopped. Existing customers of this card will continue to enjoy the benefits.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 400,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-3",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "quotation": "Phased-out Variants: Titanium Royale Debit Card ₹400 + applicable taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-4",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "quotation": "Phased-out Variants: Titanium Royale Debit Card ₹400 + applicable taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "value": 75000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-5",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "quotation": "Added Delights / FAQ: withdraw up to ₹75,000 a day at ATMs and spend up to ₹3.5 lakh at merchant establishments.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "value": 350000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-6",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "quotation": "Added Delights / FAQ: withdraw up to ₹75,000 a day at ATMs and spend up to ₹3.5 lakh at merchant establishments.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-7",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "quotation": "Contactless Payment: HDFC Bank Titanium Royale Debit Card enabled for contactless payments.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "1 CashBack point/₹100 Telecom and Utilities; detailed CashBack section says 1/₹200 groceries, supermarket, restaurants, apparel, entertainment. Headline conflicts with detailed section; see conflicts.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-8",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "quotation": "CashBack: 1 CashBack point per ₹100 Telecom/Utilities; 1 per ₹200 Groceries/Supermarket, Restaurant/Apparels, Entertainment; maximum ₹750/card/month; points valid next 12 months.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 12,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-9",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "quotation": "CashBack: 1 CashBack point per ₹100 Telecom/Utilities; 1 per ₹200 Groceries/Supermarket, Restaurant/Apparels, Entertainment; maximum ₹750/card/month; points valid next 12 months.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "CashBack points",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-10",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "quotation": "CashBack: 1 CashBack point per ₹100 Telecom/Utilities; 1 per ₹200 Groceries/Supermarket, Restaurant/Apparels, Entertainment; maximum ₹750/card/month; points valid next 12 months.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Categories other than Telecom, Utilities, Groceries/Supermarket, Restaurant/Apparel and Entertainment",
+        "Credit-card BillPay"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-12",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "quotation": "CashBack: No cashback points for all other categories apart from the ones above; credit-card BillPay transactions will NOT earn any CashBack points.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.zero_liability_cover",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-13",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "quotation": "Added Delights, Zero Liability: no liability for fraudulent POS transactions up to 90 days prior to reporting card loss, subject to linked zero-liability terms.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-14",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "quotation": "Key Fact Sheet, as on 4 April 2026; named debit-card variants and common fee schedule.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-15",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "quotation": "a(II): replacement or reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.reissue_damaged_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-16",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "quotation": "a(II): replacement or reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-17",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "quotation": "a(VII): Forex mark-up 3.5% + taxes; a(VIII): DCC markup 1% + taxes effective February 2025 on INR at international locations or India merchants registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-18",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "quotation": "a(VII): Forex mark-up 3.5% + taxes; a(VIII): DCC markup 1% + taxes effective February 2025 on INR at international locations or India merchants registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-19",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "quotation": "a(VII): Forex mark-up 3.5% + taxes; a(VIII): DCC markup 1% + taxes effective February 2025 on INR at international locations or India merchants registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.railway_ticket_surcharge_rule",
+      "value": "IRCTC 1.8% of transaction; railway stations ₹30 per ticket plus 1.8%; taxes as applicable.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-20",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "quotation": "a(III),(IV): Transaction on IRCTC platform 1.8%; railway stations ₹30 per ticket +1.8%.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.customer_care_phone",
+      "value": "1800 202 6161 / 1860 267 6161; overseas +91 22 61606160",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-titanium-royale-debit-card-claim-22",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "quotation": "d: reporting loss of cards is agent-assisted and available 24 hours on all days.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "title": "Titanium Royale Visa Debit Card - Shop, Dine & Pay Bills | HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "title": "Debit Cards Key Fact Sheet — as on 4 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "CashBack Benefits headline says 2 points/₹200 across select categories; detailed CashBack and Added Delights repeatedly say 1 point/₹200. Do not treat the higher headline as settled.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Banking Benefits contains malformed ATM ₹75,00 and cash-at-POS ₹2,00,000/day and ₹10,00,000/month. Added Delights/FAQ give ATM ₹75,000, cash-at-POS ₹2,000/transaction and ₹10,000/month; structured ATM field follows repeated clear sections.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr",
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "FAQ still says replacement ₹200 + taxes; dated fee section and April 2026 KFS specify ₹240 + taxes effective 1 May 2026 and are preferred.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Exact point-to-rupee redemption conversion, minimum redemption and full eligible MCC table not established; no effective cash reward percentage calculated.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Account-specific fee concessions/eligibility and lounge entitlements not established; sourcing stopped explicitly.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_atm_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_atm_limit_inr\",\"value\":75000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card\",\"quote\":\"Added Delights / FAQ: withdraw up to ₹75,000 a day at ATMs and spend up to ₹3.5 lakh at merchant establishments.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-titanium-royale-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-titanium-royale-debit-card-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_pos_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_pos_limit_inr\",\"value\":350000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card\",\"quote\":\"Added Delights / FAQ: withdraw up to ₹75,000 a day at ATMs and spend up to ₹3.5 lakh at merchant establishments.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-titanium-royale-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-titanium-royale-debit-card-claim-6"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"1 CashBack point/₹100 Telecom and Utilities; detailed CashBack section says 1/₹200 groceries, supermarket, restaurants, apparel, entertainment. Headline conflicts with detailed section; see conflicts.\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card\",\"quote\":\"CashBack: 1 CashBack point per ₹100 Telecom/Utilities; 1 per ₹200 Groceries/Supermarket, Restaurant/Apparels, Entertainment; maximum ₹750/card/month; points valid next 12 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-titanium-royale-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-titanium-royale-debit-card-claim-8"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":12,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card\",\"quote\":\"CashBack: 1 CashBack point per ₹100 Telecom/Utilities; 1 per ₹200 Groceries/Supermarket, Restaurant/Apparels, Entertainment; maximum ₹750/card/month; points valid next 12 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-titanium-royale-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-titanium-royale-debit-card-claim-9"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"CashBack points\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card\",\"quote\":\"CashBack: 1 CashBack point per ₹100 Telecom/Utilities; 1 per ₹200 Groceries/Supermarket, Restaurant/Apparels, Entertainment; maximum ₹750/card/month; points valid next 12 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-titanium-royale-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-titanium-royale-debit-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Cashback maximum ₹750 per card per month. Only specified categories and eligible MCCs earn; no reward on other categories or credit-card BillPay. Returned/cancelled/reversed transactions reverse points.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card\",\"quote\":\"CashBack: Maximum cap ₹750/card/month; no cashback points for all other categories; Credit Card BillPay transactions will NOT earn any CashBack points. Important Note: cancelled/returned/reversed points reversed.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-titanium-royale-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-titanium-royale-debit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"Categories other than Telecom, Utilities, Groceries/Supermarket, Restaurant/Apparel and Entertainment\",\"Credit-card BillPay\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card\",\"quote\":\"CashBack: No cashback points for all other categories apart from the ones above; credit-card BillPay transactions will NOT earn any CashBack points.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-titanium-royale-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-titanium-royale-debit-card-claim-12"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.card_replacement_fee_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.card_replacement_fee_inr\",\"value\":240,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"a(II): replacement or reissuance ₹240 + taxes effective 1 May 2026.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-titanium-royale-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-titanium-royale-debit-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.reissue_damaged_fee_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.reissue_damaged_fee_inr\",\"value\":240,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"a(II): replacement or reissuance ₹240 + taxes effective 1 May 2026.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-titanium-royale-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-titanium-royale-debit-card-claim-16"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"International ATM cash withdrawal: non-managed ₹125 + taxes, managed ₹110 + taxes, plus 3.5% cross-currency markup. Domestic cash-withdrawal fee beyond applicable account free limits ₹23 + taxes; allowance depends on account, ATM location and transaction type. ATM limits are further restricted to ₹50,000/day in first six months from account opening and ₹10 lakh/month; variant limit still applies. Relationship downgrade can trigger prorated annual charges.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"a(VI),(IX), b footnote and c: domestic ATM account tables; managed/non-managed international cash fees; first six months ₹0.5 lakh/day and ₹10 lakh/month; prorata charges on relationship change.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-titanium-royale-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-titanium-royale-debit-card-claim-21"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card\"",
+      "quotation": "Product page canonical URL and product heading.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-2",
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "identity.status",
+      "reported_value_json": "\"Sourcing stopped; benefits continue for existing customers\"",
+      "quotation": "Sourcing of this Debit Card has been stopped. Existing customers of this card will continue to enjoy the benefits.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-3",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "400",
+      "quotation": "Phased-out Variants: Titanium Royale Debit Card ₹400 + applicable taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-4",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Phased-out Variants: Titanium Royale Debit Card ₹400 + applicable taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-5",
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "reported_value_json": "75000",
+      "quotation": "Added Delights / FAQ: withdraw up to ₹75,000 a day at ATMs and spend up to ₹3.5 lakh at merchant establishments.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-6",
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "reported_value_json": "350000",
+      "quotation": "Added Delights / FAQ: withdraw up to ₹75,000 a day at ATMs and spend up to ₹3.5 lakh at merchant establishments.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-7",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Contactless Payment: HDFC Bank Titanium Royale Debit Card enabled for contactless payments.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-8",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"1 CashBack point/₹100 Telecom and Utilities; detailed CashBack section says 1/₹200 groceries, supermarket, restaurants, apparel, entertainment. Headline conflicts with detailed section; see conflicts.\"",
+      "quotation": "CashBack: 1 CashBack point per ₹100 Telecom/Utilities; 1 per ₹200 Groceries/Supermarket, Restaurant/Apparels, Entertainment; maximum ₹750/card/month; points valid next 12 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-9",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "12",
+      "quotation": "CashBack: 1 CashBack point per ₹100 Telecom/Utilities; 1 per ₹200 Groceries/Supermarket, Restaurant/Apparels, Entertainment; maximum ₹750/card/month; points valid next 12 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-10",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"CashBack points\"",
+      "quotation": "CashBack: 1 CashBack point per ₹100 Telecom/Utilities; 1 per ₹200 Groceries/Supermarket, Restaurant/Apparels, Entertainment; maximum ₹750/card/month; points valid next 12 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-11",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Cashback maximum ₹750 per card per month. Only specified categories and eligible MCCs earn; no reward on other categories or credit-card BillPay. Returned/cancelled/reversed transactions reverse points.\"]",
+      "quotation": "CashBack: Maximum cap ₹750/card/month; no cashback points for all other categories; Credit Card BillPay transactions will NOT earn any CashBack points. Important Note: cancelled/returned/reversed points reversed.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-12",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"Categories other than Telecom, Utilities, Groceries/Supermarket, Restaurant/Apparel and Entertainment\",\"Credit-card BillPay\"]",
+      "quotation": "CashBack: No cashback points for all other categories apart from the ones above; credit-card BillPay transactions will NOT earn any CashBack points.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-13",
+      "paths": [
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "insurance_and_protection.zero_liability_cover",
+      "reported_value_json": "true",
+      "quotation": "Added Delights, Zero Liability: no liability for fraudulent POS transactions up to 90 days prior to reporting card loss, subject to linked zero-liability terms.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-14",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\"",
+      "quotation": "Key Fact Sheet, as on 4 April 2026; named debit-card variants and common fee schedule.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-15",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "a(II): replacement or reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-16",
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "fees_and_charges.reissue_damaged_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "a(II): replacement or reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-17",
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "fees_and_charges.forex_markup_pct",
+      "reported_value_json": "3.5",
+      "quotation": "a(VII): Forex mark-up 3.5% + taxes; a(VIII): DCC markup 1% + taxes effective February 2025 on INR at international locations or India merchants registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-18",
+      "paths": [
+        "fees_and_charges.forex_gst_extra"
+      ],
+      "topic": "fees_and_charges.forex_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "a(VII): Forex mark-up 3.5% + taxes; a(VIII): DCC markup 1% + taxes effective February 2025 on INR at international locations or India merchants registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-19",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1",
+      "quotation": "a(VII): Forex mark-up 3.5% + taxes; a(VIII): DCC markup 1% + taxes effective February 2025 on INR at international locations or India merchants registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-20",
+      "paths": [
+        "fees_and_charges.railway_ticket_surcharge_rule"
+      ],
+      "topic": "fees_and_charges.railway_ticket_surcharge_rule",
+      "reported_value_json": "\"IRCTC 1.8% of transaction; railway stations ₹30 per ticket plus 1.8%; taxes as applicable.\"",
+      "quotation": "a(III),(IV): Transaction on IRCTC platform 1.8%; railway stations ₹30 per ticket +1.8%.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-21",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"International ATM cash withdrawal: non-managed ₹125 + taxes, managed ₹110 + taxes, plus 3.5% cross-currency markup. Domestic cash-withdrawal fee beyond applicable account free limits ₹23 + taxes; allowance depends on account, ATM location and transaction type. ATM limits are further restricted to ₹50,000/day in first six months from account opening and ₹10 lakh/month; variant limit still applies. Relationship downgrade can trigger prorated annual charges.\"]",
+      "quotation": "a(VI),(IX), b footnote and c: domestic ATM account tables; managed/non-managed international cash fees; first six months ₹0.5 lakh/day and ₹10 lakh/month; prorata charges on relationship change.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-titanium-royale-debit-card-claim-22",
+      "paths": [
+        "operational_and_friction.customer_care_phone"
+      ],
+      "topic": "operational_and_friction.customer_care_phone",
+      "reported_value_json": "\"1800 202 6161 / 1860 267 6161; overseas +91 22 61606160\"",
+      "quotation": "d: reporting loss of cards is agent-assisted and available 24 hours on all days.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-titanium-royale-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    }
+  ]
+}

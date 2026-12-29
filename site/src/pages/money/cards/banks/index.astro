@@ -1,0 +1,13 @@
+---
+import Crumbs from '@/components/Crumbs.astro';
+import CardsLayout from '@/layouts/CardsLayout.astro';
+import { getIssuers } from '@/lib/cards/loader';
+import { withBase } from '@/lib/site';
+const issuers = getIssuers();
+---
+<CardsLayout title="Banks & card issuers in India | Oriz Cards" description="Browse Indian banks and other card issuers in the Oriz catalog. Find their credit, debit, prepaid, corporate and forex card profiles.">
+  <Crumbs items={[{ label: 'Cards', href: '/' }, { label: 'Banks & issuers', href: '/banks/' }]} />
+  <header class="cards-page-header"><p class="cards-eyebrow">The issuer directory</p><h1>Banks & card issuers</h1><p>Browse {issuers.length.toLocaleString('en-IN')} issuers in the catalog. Counts describe catalog coverage—not current availability, verified facts or an endorsement.</p></header>
+  <ul class="cards-grid cards-grid-three">{issuers.map((issuer) => <li><a class="cards-directory-link" href={withBase(`/banks/${issuer.id}/`)}><div><strong>{issuer.name}</strong><small>{issuer.total.toLocaleString('en-IN')} catalog entries{issuer.kind && ` · ${issuer.kind}`}</small></div><span aria-hidden="true">→</span></a></li>)}</ul>
+  <aside class="cards-note mt-8">This directory includes non-bank issuers too. Existing <a class="underline" href={withBase('/issuers/')}>issuer-directory links</a> remain available; the issuer IDs and card records are unchanged.</aside>
+</CardsLayout>

@@ -1,0 +1,1706 @@
+{
+  "cardId": "hdfc-millennia-debit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "title": "Millennia Debit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "title": "HDFC Bank Debit / ATM Card Terms and Conditions"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "title": "Airport Lounge access on Debit Cards"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/millennia-debit-card/pdfs/standard-exclusion-mccs-for-millennia-product-feature-cashback-accrual.pdf",
+      "title": "Standard exclusion MCCs for Millennia product feature cashback accrual; published 22 April 2024"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-1",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Product page heading: Millennia Debit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-millennia-debit-card-claim-2",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.reissue_damaged_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-millennia-debit-card-claim-3",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-millennia-debit-card-claim-4",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-millennia-debit-card-claim-5",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-millennia-debit-card-claim-6",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.railway_ticket_surcharge_rule",
+      "value": "Railway stations: Rs30 per ticket plus 1.8% transaction amount; IRCTC: 1.8% transaction amount.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-millennia-debit-card-claim-7",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "quotation": "Other Charges p.2: Railway Stations: Flat charge of Rs30 per ticket + 1.8% of the transaction amount. IRCTC: Transaction charge of 1.8% of the transaction amount.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_required",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "evidence_id": "hdfc-millennia-debit-card-claim-8",
+      "document_id": "hdfc-millennia-debit-card-doc-3",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "MyCards",
+        "NetBanking",
+        "Mobile Banking",
+        "WhatsApp Banking",
+        "EVA Chatbot",
+        "PhoneBanking"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "evidence_id": "hdfc-millennia-debit-card-claim-9",
+      "document_id": "hdfc-millennia-debit-card-doc-3",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.customer_care_phone",
+      "value": "1800 1600 / 1800 2600; overseas 022-61606160",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "evidence_id": "hdfc-millennia-debit-card-claim-10",
+      "document_id": "hdfc-millennia-debit-card-doc-3",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.card_type",
+      "value": "debit",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-12",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Millennia Debit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-13",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Annual fee per Card ₹500 + applicable taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-14",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Annual fee per Card ₹500 + applicable taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_names",
+      "value": [
+        "Savings Account",
+        "Current Account",
+        "Salary Account"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-15",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Resident Indians should hold ... Savings Account, Current Account, Salary Account.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.nri_eligible",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-16",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Both Residents and NREs can apply for a Millenia Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-17",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Millennia Debit Card is enabled for Contactless Payments.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "CashBack Points",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-18",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "CashBack Points & Rewards",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 12,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-19",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "CashBack Point Validity:1year from date of earning.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_reward_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-20",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "1% CashBack points on eligible spends and Wallet reloads.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "1% eligible spends/wallet reloads;2.5% eligible online;5% PayZapp/SmartBuy; combined cap400points/account/calendar month; transactions must exceed₹400.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-21",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "5% CashBack ... PayZapp and SmartBuy;2.5% ... eligible online;1% eligible spends and Wallet reloads. Every transaction greater than₹400; maximum aggregate points per account per month400.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.accelerated_rules",
+      "value": [
+        {
+          "reward_pct": 5,
+          "spend_min_inr": 400,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "PayZapp/SmartBuy",
+          "earn_rate_raw": "5% cashback points",
+          "period": "calendar month",
+          "conditions": "Strictly transaction greater than₹400; shared400point/account/month combined cap; partner offer terms apply."
+        },
+        {
+          "reward_pct": 2.5,
+          "spend_min_inr": 400,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "eligible online",
+          "earn_rate_raw": "2.5% cashback points",
+          "period": "calendar month",
+          "conditions": "Strictly greater than₹400; shared400point/account/month cap; MCC exclusions apply."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-22",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "5% ... PayZapp/SmartBuy;2.5% ... eligible online; every transaction greater than₹400; maximum aggregateCashBackPoints/account/month400.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "value_per_point_inr": null,
+          "min_points": 400,
+          "fee_inr": null,
+          "method": "NetBanking",
+          "notes": "Redeem in multiples400; no maximum subject to balance. Standard points12months, promotional3months; points not transferred to upgraded debit variant."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-23",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "CashBackPoints ... NetBanking in multiples400; no maximum ... availability;12months; promotional3months; points ... not transferred if upgraded.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "fuel",
+        "jewellery",
+        "business services",
+        "credit-card bill payments",
+        "insurance premium payments"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-24",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "No CashBack points ... Fuel, Jewellery & Business Services including Credit Card Payment, Insurance Premium Payment & other Business Services.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-25",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Debit Card Limits: Daily ATM withdrawal limits Domestic & International Combined ₹50,000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "value": 350000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-26",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Debit Card Limits: Daily Shopping limits Domestic & International Combined₹3.5Lakhs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-27",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "4 complimentary lounges access annually once per calendar quarter at domestic airports acrossIndia.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.visits_count",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-28",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Once per calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.period",
+      "value": "calendar quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "4 ... annually (once per calendar quarter).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.spend_condition_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-30",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Effective10thJanuary2026 ... only if spend₹10,000 or more in calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.spend_condition_period",
+      "value": "calendar quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-31",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "₹10,000 or more in calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.personal_accident_cover_inr",
+      "value": 1000000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-32",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Accelerated Personal Accident Death Cover of up to₹10lakhs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.air_accident_cover_inr",
+      "value": 10000000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-33",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "₹1Crore International Air Coverage on purchase of air ticket using your Millennia Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.purchase_protection_inr",
+      "value": 200000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-34",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Fire&Burglary Protection₹2Lakhs; items purchased using Debit Card up to6months sum assured₹2Lakhs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.baggage_loss_or_delay_inr",
+      "value": 200000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "evidence_id": "hdfc-millennia-debit-card-claim-35",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "quotation": "Checked Baggage Insurance Sum₹2lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.lounge_terms_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "evidence_id": "hdfc-millennia-debit-card-claim-36",
+      "document_id": "hdfc-millennia-debit-card-doc-4",
+      "quotation": "Airport Lounge access on Debit Cards — voucher based programme10-Jan-2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.lounge_redemption_method",
+      "value": "After qualifying₹10,000 card purchases in calendar quarter, SMS/email within2–3working days; claim using registered-mobile OTP and show voucher/QR. Physical swipe not accepted exceptRuPay. Voucher expires nextquarter-end; newly onboarded customers also must meet gate.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "evidence_id": "hdfc-millennia-debit-card-claim-37",
+      "document_id": "hdfc-millennia-debit-card-doc-4",
+      "quotation": "Effective10-Jan-2026 ... spends₹10,000 ... SMS/Email within2-3working days ... OTP ... physical debit ... no longer accepted(exceptRuPay). Validity generation to nextquarter-end; new customers spend mandatory.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_lounge_spend_categories",
+      "value": [
+        "ATM withdrawals",
+        "UPI",
+        "wallet based spends",
+        "Credit Card bill payment",
+        "Debit Card EMI",
+        "MCC6012",
+        "MCC6211",
+        "MCC6010",
+        "MCC6011",
+        "MCC7995"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "evidence_id": "hdfc-millennia-debit-card-claim-38",
+      "document_id": "hdfc-millennia-debit-card-doc-4",
+      "quotation": "No ATM withdrawals; noUPI/wallet; card fullswipe/NonEMI; credit-card payments and MCC6012,6211,6010,6011,7995 notconsidered.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_mccs",
+      "value": [
+        "5944",
+        "5094",
+        "5541",
+        "5983",
+        "5172",
+        "5542",
+        "6211",
+        "6300",
+        "6012",
+        "4816",
+        "4829",
+        "7392",
+        "7210",
+        "4215",
+        "7277",
+        "7311",
+        "7523",
+        "7361",
+        "7395",
+        "7338",
+        "7512",
+        "4784",
+        "8931",
+        "1520",
+        "2741",
+        "7217",
+        "5994",
+        "4214",
+        "7211",
+        "8351",
+        "5051",
+        "7216",
+        "7296",
+        "8911",
+        "7394",
+        "7349",
+        "8041",
+        "7375",
+        "7699",
+        "7841",
+        "2842",
+        "5074",
+        "8111",
+        "9402",
+        "1711",
+        "4821",
+        "7321",
+        "4225",
+        "7519",
+        "4468",
+        "9211",
+        "7339",
+        "780",
+        "7251",
+        "5933",
+        "4457",
+        "5996",
+        "7276",
+        "7393",
+        "7513",
+        "8734",
+        "4119",
+        "7342",
+        "7549"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/millennia-debit-card/pdfs/standard-exclusion-mccs-for-millennia-product-feature-cashback-accrual.pdf",
+      "evidence_id": "hdfc-millennia-debit-card-claim-39",
+      "document_id": "hdfc-millennia-debit-card-doc-5",
+      "quotation": "Standard exclusion MCCs for Millennia product feature cashback accrual, pages1–2:64listed MCCs, published22/04/2024. MCC780 preserved as printed, not normalized/guessed.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "title": "Millennia Debit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-millennia-debit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "title": "HDFC Bank Debit / ATM Card Terms and Conditions",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-millennia-debit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "title": "Airport Lounge access on Debit Cards",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-millennia-debit-card-doc-5",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/millennia-debit-card/pdfs/standard-exclusion-mccs-for-millennia-product-feature-cashback-accrual.pdf",
+      "title": "Standard exclusion MCCs for Millennia product feature cashback accrual; published 22 April 2024",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product page says₹3.5lakh domestic/international combined shopping; datedKFS specifies domestic₹3.5lakh and international₹1lakh. Scalar retained only as domestic cap; international cap must not be inferred equal.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.network_tier",
+        "identity.network",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Publicly linked exclusions PDF bears Classification-Internal label despite public product linking. Only explicit pages1–2 exclusion table used; appended Mastercard code catalogue is NOT a blanket exclusion list.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Page section mistakenly calls Millennia debit a CreditCard in zero-cost-liability text; use debit-specific insurance/terms, not that typo as a credit product identity.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "exclusions.no_fee_waiver_categories",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "GST percentage for debit-card charges was not unambiguously stated in checked product/KFS/SOC; taxes are extra but no assumed rate is inserted. Account-specific waivers and configured limits require the account relationship; neither blanket zero fees nor maximum usable limit is guaranteed.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Exact cashback-point INR conversion and redemption fee not explicitly established by checked text; do not turn400points into₹400 silently.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Advertised accelerated personalaccident₹10lakh is a maximum dependent on separate cover conditions, not automatic payout. Annual₹4,800 headline is not a personal valuation.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Debit cards are enabled only for domestic contact-based ATM/PoS at issuance/reissuance; e-commerce, contactless and international usage must be enabled. NRO cards remain domestic-only. Insurance is conditional: at least one PoS/Ecom/SI transaction in 90 days before loss (SI excluded for RuPay); active card/account and policy conditions apply.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/terms-and-conditions\",\"quote\":\"Validity and Insurance Benefits: all cards at issuance/reissuance are enabled only at contact base points within India; NRO cards valid domestic only. Cardholder needs at least 1 PoS/Ecom/SI transaction (excluding SI on RuPay) 90 days prior to date of loss; cover only while card remains active.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-millennia-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-millennia-debit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.nri_eligible"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.nri_eligible",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.nri_eligible\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/millennia-debit-card\",\"quote\":\"Both Residents and NREs can apply for a Millenia Debit Card.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-millennia-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-millennia-debit-card-claim-16"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.personal_accident_cover_inr"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.personal_accident_cover_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.personal_accident_cover_inr\",\"value\":1000000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/millennia-debit-card\",\"quote\":\"Accelerated Personal Accident Death Cover of up to₹10lakhs.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-millennia-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-millennia-debit-card-claim-32"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.air_accident_cover_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.air_accident_cover_inr\",\"value\":10000000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/millennia-debit-card\",\"quote\":\"₹1Crore International Air Coverage on purchase of air ticket using your Millennia Debit Card.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-millennia-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-millennia-debit-card-claim-33"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.purchase_protection_inr"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.purchase_protection_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.purchase_protection_inr\",\"value\":200000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/millennia-debit-card\",\"quote\":\"Fire&Burglary Protection₹2Lakhs; items purchased using Debit Card up to6months sum assured₹2Lakhs.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-millennia-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-millennia-debit-card-claim-34"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.baggage_loss_or_delay_inr"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.baggage_loss_or_delay_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.baggage_loss_or_delay_inr\",\"value\":200000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/millennia-debit-card\",\"quote\":\"Checked Baggage Insurance Sum₹2lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-millennia-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-millennia-debit-card-claim-35"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/millennia-debit-card\"",
+      "quotation": "Product page heading: Millennia Debit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-2",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-3",
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "fees_and_charges.reissue_damaged_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-4",
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "fees_and_charges.forex_markup_pct",
+      "reported_value_json": "3.5",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-5",
+      "paths": [
+        "fees_and_charges.forex_gst_extra"
+      ],
+      "topic": "fees_and_charges.forex_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-6",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-7",
+      "paths": [
+        "fees_and_charges.railway_ticket_surcharge_rule"
+      ],
+      "topic": "fees_and_charges.railway_ticket_surcharge_rule",
+      "reported_value_json": "\"Railway stations: Rs30 per ticket plus 1.8% transaction amount; IRCTC: 1.8% transaction amount.\"",
+      "quotation": "Other Charges p.2: Railway Stations: Flat charge of Rs30 per ticket + 1.8% of the transaction amount. IRCTC: Transaction charge of 1.8% of the transaction amount.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-8",
+      "paths": [
+        "identity.linked_account_required"
+      ],
+      "topic": "identity.linked_account_required",
+      "reported_value_json": "true",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-9",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"MyCards\",\"NetBanking\",\"Mobile Banking\",\"WhatsApp Banking\",\"EVA Chatbot\",\"PhoneBanking\"]",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-10",
+      "paths": [
+        "operational_and_friction.customer_care_phone"
+      ],
+      "topic": "operational_and_friction.customer_care_phone",
+      "reported_value_json": "\"1800 1600 / 1800 2600; overseas 022-61606160\"",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-11",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Debit cards are enabled only for domestic contact-based ATM/PoS at issuance/reissuance; e-commerce, contactless and international usage must be enabled. NRO cards remain domestic-only. Insurance is conditional: at least one PoS/Ecom/SI transaction in 90 days before loss (SI excluded for RuPay); active card/account and policy conditions apply.\"]",
+      "quotation": "Validity and Insurance Benefits: all cards at issuance/reissuance are enabled only at contact base points within India; NRO cards valid domestic only. Cardholder needs at least 1 PoS/Ecom/SI transaction (excluding SI on RuPay) 90 days prior to date of loss; cover only while card remains active.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-12",
+      "paths": [
+        "identity.card_type"
+      ],
+      "topic": "identity.card_type",
+      "reported_value_json": "\"debit\"",
+      "quotation": "Millennia Debit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-13",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Annual fee per Card ₹500 + applicable taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-14",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Annual fee per Card ₹500 + applicable taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-15",
+      "paths": [
+        "identity.linked_account_names"
+      ],
+      "topic": "identity.linked_account_names",
+      "reported_value_json": "[\"Savings Account\",\"Current Account\",\"Salary Account\"]",
+      "quotation": "Resident Indians should hold ... Savings Account, Current Account, Salary Account.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-16",
+      "paths": [
+        "eligibility_and_application.nri_eligible"
+      ],
+      "topic": "eligibility_and_application.nri_eligible",
+      "reported_value_json": "true",
+      "quotation": "Both Residents and NREs can apply for a Millenia Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-17",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Millennia Debit Card is enabled for Contactless Payments.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-18",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"CashBack Points\"",
+      "quotation": "CashBack Points & Rewards",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-19",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "12",
+      "quotation": "CashBack Point Validity:1year from date of earning.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-20",
+      "paths": [
+        "rewards.base_reward_pct"
+      ],
+      "topic": "rewards.base_reward_pct",
+      "reported_value_json": "1",
+      "quotation": "1% CashBack points on eligible spends and Wallet reloads.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-21",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"1% eligible spends/wallet reloads;2.5% eligible online;5% PayZapp/SmartBuy; combined cap400points/account/calendar month; transactions must exceed₹400.\"",
+      "quotation": "5% CashBack ... PayZapp and SmartBuy;2.5% ... eligible online;1% eligible spends and Wallet reloads. Every transaction greater than₹400; maximum aggregate points per account per month400.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-22",
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "rewards.accelerated_rules",
+      "reported_value_json": "[{\"reward_pct\":5,\"spend_min_inr\":400,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"PayZapp/SmartBuy\",\"earn_rate_raw\":\"5% cashback points\",\"period\":\"calendar month\",\"conditions\":\"Strictly transaction greater than₹400; shared400point/account/month combined cap; partner offer terms apply.\"},{\"reward_pct\":2.5,\"spend_min_inr\":400,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"eligible online\",\"earn_rate_raw\":\"2.5% cashback points\",\"period\":\"calendar month\",\"conditions\":\"Strictly greater than₹400; shared400point/account/month cap; MCC exclusions apply.\"}]",
+      "quotation": "5% ... PayZapp/SmartBuy;2.5% ... eligible online; every transaction greater than₹400; maximum aggregateCashBackPoints/account/month400.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-23",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"value_per_point_inr\":null,\"min_points\":400,\"fee_inr\":null,\"method\":\"NetBanking\",\"notes\":\"Redeem in multiples400; no maximum subject to balance. Standard points12months, promotional3months; points not transferred to upgraded debit variant.\"}]",
+      "quotation": "CashBackPoints ... NetBanking in multiples400; no maximum ... availability;12months; promotional3months; points ... not transferred if upgraded.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-24",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"fuel\",\"jewellery\",\"business services\",\"credit-card bill payments\",\"insurance premium payments\"]",
+      "quotation": "No CashBack points ... Fuel, Jewellery & Business Services including Credit Card Payment, Insurance Premium Payment & other Business Services.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-25",
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "reported_value_json": "50000",
+      "quotation": "Debit Card Limits: Daily ATM withdrawal limits Domestic & International Combined ₹50,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-26",
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "reported_value_json": "350000",
+      "quotation": "Debit Card Limits: Daily Shopping limits Domestic & International Combined₹3.5Lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-27",
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "lounge_access.domestic_airport.enabled",
+      "reported_value_json": "true",
+      "quotation": "4 complimentary lounges access annually once per calendar quarter at domestic airports acrossIndia.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-28",
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "lounge_access.domestic_airport.visits_count",
+      "reported_value_json": "1",
+      "quotation": "Once per calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-29",
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "lounge_access.domestic_airport.period",
+      "reported_value_json": "\"calendar quarter\"",
+      "quotation": "4 ... annually (once per calendar quarter).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-30",
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_inr"
+      ],
+      "topic": "lounge_access.domestic_airport.spend_condition_inr",
+      "reported_value_json": "10000",
+      "quotation": "Effective10thJanuary2026 ... only if spend₹10,000 or more in calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-31",
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_period"
+      ],
+      "topic": "lounge_access.domestic_airport.spend_condition_period",
+      "reported_value_json": "\"calendar quarter\"",
+      "quotation": "₹10,000 or more in calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-32",
+      "paths": [
+        "insurance_and_protection.personal_accident_cover_inr"
+      ],
+      "topic": "insurance_and_protection.personal_accident_cover_inr",
+      "reported_value_json": "1000000",
+      "quotation": "Accelerated Personal Accident Death Cover of up to₹10lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-33",
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr"
+      ],
+      "topic": "insurance_and_protection.air_accident_cover_inr",
+      "reported_value_json": "10000000",
+      "quotation": "₹1Crore International Air Coverage on purchase of air ticket using your Millennia Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-34",
+      "paths": [
+        "insurance_and_protection.purchase_protection_inr"
+      ],
+      "topic": "insurance_and_protection.purchase_protection_inr",
+      "reported_value_json": "200000",
+      "quotation": "Fire&Burglary Protection₹2Lakhs; items purchased using Debit Card up to6months sum assured₹2Lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-35",
+      "paths": [
+        "insurance_and_protection.baggage_loss_or_delay_inr"
+      ],
+      "topic": "insurance_and_protection.baggage_loss_or_delay_inr",
+      "reported_value_json": "200000",
+      "quotation": "Checked Baggage Insurance Sum₹2lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-36",
+      "paths": [
+        "audit_and_evidence.lounge_terms_url"
+      ],
+      "topic": "audit_and_evidence.lounge_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\"",
+      "quotation": "Airport Lounge access on Debit Cards — voucher based programme10-Jan-2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-37",
+      "paths": [
+        "operational_and_friction.lounge_redemption_method"
+      ],
+      "topic": "operational_and_friction.lounge_redemption_method",
+      "reported_value_json": "\"After qualifying₹10,000 card purchases in calendar quarter, SMS/email within2–3working days; claim using registered-mobile OTP and show voucher/QR. Physical swipe not accepted exceptRuPay. Voucher expires nextquarter-end; newly onboarded customers also must meet gate.\"",
+      "quotation": "Effective10-Jan-2026 ... spends₹10,000 ... SMS/Email within2-3working days ... OTP ... physical debit ... no longer accepted(exceptRuPay). Validity generation to nextquarter-end; new customers spend mandatory.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-38",
+      "paths": [
+        "exclusions.no_lounge_spend_categories"
+      ],
+      "topic": "exclusions.no_lounge_spend_categories",
+      "reported_value_json": "[\"ATM withdrawals\",\"UPI\",\"wallet based spends\",\"Credit Card bill payment\",\"Debit Card EMI\",\"MCC6012\",\"MCC6211\",\"MCC6010\",\"MCC6011\",\"MCC7995\"]",
+      "quotation": "No ATM withdrawals; noUPI/wallet; card fullswipe/NonEMI; credit-card payments and MCC6012,6211,6010,6011,7995 notconsidered.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-millennia-debit-card-claim-39",
+      "paths": [
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "exclusions.no_reward_mccs",
+      "reported_value_json": "[\"5944\",\"5094\",\"5541\",\"5983\",\"5172\",\"5542\",\"6211\",\"6300\",\"6012\",\"4816\",\"4829\",\"7392\",\"7210\",\"4215\",\"7277\",\"7311\",\"7523\",\"7361\",\"7395\",\"7338\",\"7512\",\"4784\",\"8931\",\"1520\",\"2741\",\"7217\",\"5994\",\"4214\",\"7211\",\"8351\",\"5051\",\"7216\",\"7296\",\"8911\",\"7394\",\"7349\",\"8041\",\"7375\",\"7699\",\"7841\",\"2842\",\"5074\",\"8111\",\"9402\",\"1711\",\"4821\",\"7321\",\"4225\",\"7519\",\"4468\",\"9211\",\"7339\",\"780\",\"7251\",\"5933\",\"4457\",\"5996\",\"7276\",\"7393\",\"7513\",\"8734\",\"4119\",\"7342\",\"7549\"]",
+      "quotation": "Standard exclusion MCCs for Millennia product feature cashback accrual, pages1–2:64listed MCCs, published22/04/2024. MCC780 preserved as printed, not normalized/guessed.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/millennia-debit-card/pdfs/standard-exclusion-mccs-for-millennia-product-feature-cashback-accrual.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-millennia-debit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    }
+  ]
+}

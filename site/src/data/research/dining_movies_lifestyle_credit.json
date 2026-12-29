@@ -1,0 +1,36 @@
+{
+  "cardId": "indusind-eazydiner-signature",
+  "category": "dining_movies_lifestyle_credit",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html", "title": "EazyDiner IndusInd Bank Credit Card product page" },
+    { "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf", "title": "IndusInd Bank credit-card MITC (partially legible extraction)" }
+  ],
+  "evidence": [
+    { "path": "audit_and_evidence.official_product_url", "value": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html", "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "audit_and_evidence.mitc_kfs_pdf_url", "value": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf", "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "identity.co_brand_partner", "value": "EazyDiner Private Limited", "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "identity.is_contactless", "value": true, "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "fees_and_charges.joining_fee_inr", "value": 2999, "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "fees_and_charges.annual_fee_inr", "value": 2999, "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "fees_and_charges.renewal_benefit_description", "value": "On payment of renewal fee: 12 months EazyDiner Prime membership, 2,000 EazyPoints and a Postcard Hotel voucher with stated face amount INR7,500; usable value not established.", "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "fees_and_charges.fuel_surcharge_waiver_pct", "value": 1, "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "rewards.reward_type", "value": "Reward points", "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "rewards.base_earn_points", "value": 4, "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "rewards.base_earn_spend_unit_inr", "value": 100, "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "rewards.base_earn_raw", "value": "4 Reward Points per Rs.100 on other spends except fuel and dining. Rewards earned only on spend up to the assigned credit limit in each statement cycle; Reward Points and EazyPoints are distinct.", "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "rewards.accelerated_rules", "value": [{ "category": "Hotel and travel bookings, shopping and entertainment", "earn_rate_raw": "10 Reward Points per Rs.100", "reward_pct": null, "spend_min_inr": null, "spend_max_inr": null, "monthly_cap_inr": null, "period": "statement cycle", "conditions": "Reward Points earned only for spend up to the assigned credit limit in each statement cycle." }], "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "rewards.redemption_options", "value": [{ "method": "PayEazy restaurant bill", "value_per_point_inr": null, "min_points": null, "fee_inr": null, "notes": "Reward Points can be redeemed against restaurant bills at payment through PayEazy; other requests through the EazyDiner app catalog. The INR0.10 value in the product-page worked example is explicitly an assumption, not a verified universal rate." }], "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "lifestyle_and_perks.dining.enabled", "value": true, "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "lifestyle_and_perks.dining.program", "value": "EazyDiner / PayEazy extra discount", "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "lifestyle_and_perks.dining.discount_pct", "value": 25, "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "lifestyle_and_perks.dining.monthly_cap_inr", "value": 2000, "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" },
+    { "path": "lifestyle_and_perks.dining.notes", "value": "Extra 25% discount capped at INR1,000 per transaction and INR2,000 per month without spend criteria. INR30,000 non-dining spend in the previous calendar month unlocks INR3,000 additional discount in the current month (total maximum INR5,000). Pay through the EazyDiner app with this card; physical-card payment, other cards, UPI and wallets do not qualify. Consecutive transactions at the same restaurant within 120 minutes or less do not qualify.", "sourceUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-credit-card.html" }
+  ],
+  "notes": [
+    "Dining/movies/lifestyle is an editorial category; no movie or lounge entitlement is inferred from the page's marketing metadata.",
+    "MITC PDF was retrieved but its fee/interest tables lost amounts and column associations in text extraction. No numeric interest, annual-fee-waiver or detailed-fee claim is based on those unreadable table cells. Product-page joining and annual fees are the evidenced INR2,999 amounts; personalized application terms may differ.",
+    "The displayed INR3,550 Prime membership and INR7,500 hotel-voucher face amounts are not recorded as scenario cash values. Insurance liability limits are not monetized.",
+    "Complete reward exclusions, redemption value/fees, eligibility, tax rate, lounge spend requirements and transfer/resale rights remain unknown. Unlisted fields are not verified."
+  ]
+}

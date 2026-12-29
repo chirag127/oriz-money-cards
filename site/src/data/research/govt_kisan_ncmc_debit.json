@@ -1,0 +1,27 @@
+{
+  "cardId": "bank-of-baroda-rupay-qsparc-ncmc-debit",
+  "category": "govt_kisan_ncmc_debit",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc", "title": "Bank of Baroda — RuPay Qsparc NCMC Debit Card" }
+  ],
+  "evidence": [
+    { "path": "identity.name", "value": "RuPay Qsparc NCMC Debit Card", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc" },
+    { "path": "identity.card_type", "value": "debit", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc" },
+    { "path": "identity.sub_types", "value": ["Debit-cum-prepaid", "National Common Mobility Card"], "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc" },
+    { "path": "identity.network", "value": ["RuPay"], "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc" },
+    { "path": "identity.is_contactless", "value": true, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc" },
+    { "path": "identity.is_ncmc_enabled", "value": true, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc" },
+    { "path": "limits_and_non_credit_fields.daily_atm_limit_inr", "value": 50000, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc" },
+    { "path": "limits_and_non_credit_fields.daily_pos_limit_inr", "value": 100000, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc" },
+    { "path": "limits_and_non_credit_fields.card_load_cap_inr", "value": 2000, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc" },
+    { "path": "audit_and_evidence.official_product_url", "value": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-national-common-mobility-card-ncmc" }
+  ],
+  "notes": [
+    "This is the NCMC example within the combined government/Kisan/NCMC editorial category. It is not classified as a government-employee or Kisan card merely because Bank of Baroda is a public-sector bank.",
+    "The issuer describes a debit-cum-prepaid card for transport including metro/bus, toll, shopping, ATM and POS, supporting offline contactless and online contact/contactless transactions.",
+    "INR 2,000 is the maximum stored-value prepaid wallet balance, not the linked account's debit spending limit. Money-add limits are INR 500 per transaction, INR 2,000 per day and four money-add transactions per day.",
+    "The page states offline retail/transit per-transaction limits of INR 200/INR 2,000 and 20 offline purchase transactions per day. INR 5,000 without-PIN contactless at POS is not a verified daily contactless limit.",
+    "Card-specific issuance/annual fees, current acceptance at each transport operator, international use, UPI support, rewards, insurance, transferability, resale prices and scenario valuations remain unverified. Generic debit-card FAQs are not treated as proof of NCMC-specific insurance or international capability."
+  ]
+}

@@ -1,3 +1,5 @@
+import type { CardRecordV2 } from './research.ts';
+
 export const CARD_TYPES = ['credit', 'debit', 'prepaid', 'forex', 'corporate'] as const;
 export type CardType = (typeof CARD_TYPES)[number];
 export type Confidence = 'high' | 'medium' | 'low';
@@ -28,6 +30,8 @@ export interface RewardRate {
  * Unknown values are null, never zero. Lounge visits are per year; -1 means unlimited.
  */
 export interface CardDoc {
+  /** Complete research record; omitted from the browser's slim index. */
+  readonly detail?: CardRecordV2;
   readonly id: string;
   readonly name: string;
   readonly issuerId: string;
@@ -103,6 +107,10 @@ export interface CardDoc {
 
 /** The slim per-card row in /cards/data/index.json that the browser tools fetch. */
 export interface IndexCard {
+  readonly category21?: CardRecordV2['identity']['category_21'];
+  readonly isLtf?: boolean | null;
+  readonly valuationBase?: number | null;
+  readonly resaleBase?: number | null;
   readonly id: string;
   readonly name: string;
   readonly issuerId: string;

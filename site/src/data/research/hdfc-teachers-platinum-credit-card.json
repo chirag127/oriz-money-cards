@@ -1,0 +1,2054 @@
+{
+  "cardId": "hdfc-teachers-platinum-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "title": "Teacher's Platinum Credit Card: Exclusive Credit Card for Teachers | HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/teachers-platinum-credit-card/teacher.pdf",
+      "title": "Key Fact Statement cum MITC — version 2.3 updated 16 November 2024 (Teacher product link)"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-1",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Product page canonical URL and product heading.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.status",
+      "value": "Sourcing stopped; benefits continue for existing customers",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-2",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Sourcing of this Credit Card has been stopped. Existing customers of this card will continue to enjoy the benefits.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-3",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Fees and Charges / Renewal Charges: ₹500 plus GST annually; on annual spends of ₹50,000 or more get ₹500 renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-4",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Fees and Charges / Renewal Charges: ₹500 plus GST annually; on annual spends of ₹50,000 or more get ₹500 renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-5",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Fees and Charges / Renewal Charges: ₹500 plus GST annually; on annual spends of ₹50,000 or more get ₹500 renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "Annual spends; next renewal year",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-6",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Fees and Charges / Renewal Charges: ₹500 plus GST annually; on annual spends of ₹50,000 or more get ₹500 renewal fee waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.max_addon_cards",
+      "value": 3,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-7",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Banking Benefits: Up to 3 lifetime free Add-on Credit Cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_addon_available",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-8",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Banking Benefits: Up to 3 lifetime free Add-on Credit Cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "Product page says up to 3X Reward Points on spends of ₹200, capped at 2,400 Reward Points annually; underlying base rate/category conditions not specified.",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-9",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Reward Point Benefits: 500 Reward Points on Teacher’s Day (05 September) every year. Up to 3X Reward Points on spends of ₹200 with annual capping of 2,400 Reward Points.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Reward Points",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-10",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Reward Point Benefits: 500 Reward Points on Teacher’s Day (05 September) every year. Up to 3X Reward Points on spends of ₹200 with annual capping of 2,400 Reward Points.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-12",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Banking Benefits: 1% fuel surcharge waiver on transactions ₹400–₹5,000; maximum ₹250/cycle.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "value": 400,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-13",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Banking Benefits: 1% fuel surcharge waiver on transactions ₹400–₹5,000; maximum ₹250/cycle.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "value": 5000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-14",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "quotation": "Banking Benefits: 1% fuel surcharge waiver on transactions ₹400–₹5,000; maximum ₹250/cycle.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-15",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards; updated 21 December 2026. Applicable card named in membership-fee table.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-16",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(ii), cash advance fee: A transaction fee of 2.5% ... or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-17",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(ii), cash advance fee: A transaction fee of 2.5% ... or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-18",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550; overlimit requires explicit consent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 550,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-19",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550; overlimit requires explicit consent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-20",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "value": 450,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-21",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-22",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(e), (i): Cash Processing Fee ₹100 for card payments at branches or ATMs; duplicate physical statement ₹10.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.duplicate_statement_fee_inr",
+      "value": 10,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-23",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(e), (i): Cash Processing Fee ₹100 for card payments at branches or ATMs; duplicate physical statement ₹10.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-24",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(p): With effect from 15 May 2026, markup fee 1.75% on INR transactions at an international location or at India merchants registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_joining_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-25",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-26",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.rent_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-27",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(k): 1% fee on rental transaction amount; capped at ₹4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-28",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(t): 1% fee for education through third-party applications; cap ₹4999 per transaction; direct school/college website/POS and international education not charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_third_party_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(t): 1% fee for education through third-party applications; cap ₹4999 per transaction; direct school/college website/POS and international education not charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-30",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(r): 1% fee on entire fuel transaction exceeding ₹15,000 for consumer cards or ₹30,000 for business cards; fee capped ₹4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "value": 15000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-31",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(r): 1% fee on entire fuel transaction exceeding ₹15,000 for consumer cards or ₹30,000 for business cards; fee capped ₹4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-32",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(s): 1% fee on entire utility spends exceeding ₹50,000 per calendar month for consumer cards or ₹75,000 for business cards; fee capped ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_threshold_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-33",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(s): 1% fee on entire utility spends exceeding ₹50,000 per calendar month for consumer cards or ₹75,000 for business cards; fee capped ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-34",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-35",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-36",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-37",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-38",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iv): grace period 20–50 days; business BizBlack Metal 25–55 days. Not applicable when previous month balance not cleared in full or ATM cash availed.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-39",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iv): grace period 20–50 days; business BizBlack Metal 25–55 days. Not applicable when previous month balance not cleared in full or ATM cash availed.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 24,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-40",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "I(a): Reward Points/CashPoints valid 2 years except Diners Black Metal Edition, Diners Black, BizBlack Metal (among named exceptions) valid 3 years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-44",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(v) current finance-charge table: All other variants 3.75% monthly, 45.0% annually excluding GST. Teacher’s Platinum is named in fee table and is not a premium-rate exception.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_apr_pct",
+      "value": 45,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-45",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(v) current finance-charge table: All other variants 3.75% monthly, 45.0% annually excluding GST. Teacher’s Platinum is named in fee table and is not a premium-rate exception.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.late_payment_fee_slabs",
+      "value": [
+        {
+          "min_outstanding_inr": 0,
+          "max_outstanding_inr": 100,
+          "fee_inr": 0,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 101,
+          "max_outstanding_inr": 500,
+          "fee_inr": 100,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 501,
+          "max_outstanding_inr": 1000,
+          "fee_inr": 500,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 1001,
+          "max_outstanding_inr": 5000,
+          "fee_inr": 600,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 5001,
+          "max_outstanding_inr": 10000,
+          "fee_inr": 750,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 10001,
+          "max_outstanding_inr": 25000,
+          "fee_inr": 900,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 25001,
+          "max_outstanding_inr": 50000,
+          "fee_inr": 1100,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        },
+        {
+          "min_outstanding_inr": 50001,
+          "max_outstanding_inr": null,
+          "fee_inr": 1300,
+          "notes": "Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-48",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii) late-payment table:≤₹100Nil;₹101–500₹100;₹501–1000₹500;₹1001–5000₹600;₹5001–10000₹750;₹10001–25000₹900;₹25001–50000₹1100;>₹50000₹1300.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-49",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(o): Reissue Lost/Stolen/Damaged Card or Network Change: ₹199 for non-metal cards including virtual cards; ₹3500 for metal cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.reissue_damaged_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-teachers-platinum-credit-card-claim-50",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "quotation": "A(iii)(o): Reissue Lost/Stolen/Damaged Card or Network Change: ₹199 for non-metal cards including virtual cards; ₹3500 for metal cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "title": "Teacher's Platinum Credit Card: Exclusive Credit Card for Teachers | HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/teachers-platinum-credit-card/teacher.pdf",
+      "title": "Key Fact Statement cum MITC — version 2.3 updated 16 November 2024 (Teacher product link)",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product page and dedicated fee page show legacy rates 3.49% and 3.6%/43.2%; current MITC updated 21 December 2026 says 3.75%/45% for other variants. Current MITC preferred.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr",
+        "fees_and_charges.reissue_damaged_fee_inr",
+        "fees_and_charges.dcc_markup_pct",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product-linked teacher.pdf is an older 16 November 2024 general MITC; its historic reissue, DCC and fee caps are not current.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Page generically mentions insurance protection but supplies no coverage amounts or eligibility conditions. No insurance amount inferred.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "New application unavailable; historical teacher employment/age/income eligibility not verified.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Base earn rate, accelerated category conditions, Teacher’s Day qualifying spend, redemption conversion and specific insurance terms not established.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.fuel_surcharge_fee_pct",
+        "fees_and_charges.fuel_surcharge_threshold_inr",
+        "fees_and_charges.fuel_surcharge_waiver_pct",
+        "fees_and_charges.fuel_surcharge_min_txn_inr",
+        "fees_and_charges.fuel_surcharge_max_txn_inr",
+        "fees_and_charges.fuel_surcharge_monthly_cap_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.fuel_waiver_networks",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "₹250 fuel waiver period is described only as cycle; not silently mapped to calendar month.",
+      "document_ids": []
+    },
+    {
+      "paths": [],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No standalone market value or transfer/resale permission established.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Customer-specific credit/cash limits, offer-specific fee concessions, exact tax treatment on individual charges and unsupported fields remain unknown; public evidence is not a credit approval promise.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "Unpromoted report claim: identity.status",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"identity.status\",\"value\":\"Sourcing stopped; benefits continue for existing customers\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card\",\"quote\":\"Sourcing of this Credit Card has been stopped. Existing customers of this card will continue to enjoy the benefits.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-2"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"Product page says up to 3X Reward Points on spends of ₹200, capped at 2,400 Reward Points annually; underlying base rate/category conditions not specified.\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card\",\"quote\":\"Reward Point Benefits: 500 Reward Points on Teacher’s Day (05 September) every year. Up to 3X Reward Points on spends of ₹200 with annual capping of 2,400 Reward Points.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-9"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"Reward Points\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card\",\"quote\":\"Reward Point Benefits: 500 Reward Points on Teacher’s Day (05 September) every year. Up to 3X Reward Points on spends of ₹200 with annual capping of 2,400 Reward Points.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Teacher’s Day bonus: 500 Reward Points every 5 September. The page does not establish qualifying transaction requirements for this bonus or the precise categories/base rate behind “up to 3X”.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card\",\"quote\":\"Reward Point Benefits: 500 Reward Points on Teacher’s Day (05th September) every year; up to 3X on spends ₹200, annual cap 2,400 Reward Points.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.dcc_markup_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.dcc_markup_pct\",\"value\":1.75,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(iii)(p): With effect from 15 May 2026, markup fee 1.75% on INR transactions at an international location or at India merchants registered overseas.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-24"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.rent_fee_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.rent_fee_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(iii)(k): 1% fee on rental transaction amount; capped at ₹4999 per transaction.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":24,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"I(a): Reward Points/CashPoints valid 2 years except Diners Black Metal Edition, Diners Black, BizBlack Metal (among named exceptions) valid 3 years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-40"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Credit charges are pre-tax unless stated; GST applies to fees, interest and other charges. Grace period is lost if total amount due is not paid in full. Cash advances accrue finance charges immediately. Fee amounts may vary by cardholder offer.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(i): fees may vary for each Cardmember and from offer to offer. A(v): interest-free benefit available only when Total Amount Due paid in full. L: GST applicable on all Fees, Interest, and other Charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-41"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Rewards: no rent, wallet-loading/EasyEMI or online skill-based gaming rewards; retail rewards reversed on SmartEMI conversion. Government transactions excluded for consumer cards; BizBlack is a named exception. Third-party education payments excluded. Rewards lapse after more than 365 days of no card use.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"I(b),(f),(k),(o): SmartEMI reversal; no gaming rewards; rent payments will not earn Reward Points; government exception includes BizBlack Metal; third-party education points reversed; more than 365 days unused points nullified.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-42"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Per-calendar-month redemption caps: flight/hotel 75,000 points for Diners Black/Black Metal/BizBlack, 50,000 for other cards; cashback 50,000 points for these assigned variants. Insurance earning cap: 5,000 points/month for Black/Black Metal/BizBlack, 2,000 for other cards. Grocery cap 2,000/month for Black/Black Metal/BizBlack/Privilege, 1,000 for other cards. Utility and telecom caps each 2,000/calendar month except product-specific UPI caps.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"I(d),(g),(i),(l),(m): named monthly insurance, flight/hotel, cashback, grocery, utility and telecom caps; product-feature caps continue for UPI.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-43"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Product-linked teacher.pdf is version 2.3 dated 16 November 2024, not the current common MITC.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/teachers-platinum-credit-card/teacher.pdf\",\"quote\":\"Version 2.3 updated on 16th Nov’24.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-46"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Catalogue redemption handling₹99+GST per request; statement-cashback redemption₹50+GST per request where cashback is available. Cashback credit does not satisfy payment of the preceding statement/MAD.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(iii)(f),(g):₹99+GST catalogue,₹50+GST cashback; I: cashback credits not considered payment for last statement.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-47"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.card_replacement_fee_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.card_replacement_fee_inr\",\"value\":199,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(iii)(o): Reissue Lost/Stolen/Damaged Card or Network Change: ₹199 for non-metal cards including virtual cards; ₹3500 for metal cards.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-49"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.reissue_damaged_fee_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.reissue_damaged_fee_inr\",\"value\":199,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(iii)(o): Reissue Lost/Stolen/Damaged Card or Network Change: ₹199 for non-metal cards including virtual cards; ₹3500 for metal cards.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-teachers-platinum-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-teachers-platinum-credit-card-claim-50"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card\"",
+      "quotation": "Product page canonical URL and product heading.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-2",
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "identity.status",
+      "reported_value_json": "\"Sourcing stopped; benefits continue for existing customers\"",
+      "quotation": "Sourcing of this Credit Card has been stopped. Existing customers of this card will continue to enjoy the benefits.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-3",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Fees and Charges / Renewal Charges: ₹500 plus GST annually; on annual spends of ₹50,000 or more get ₹500 renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-4",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Fees and Charges / Renewal Charges: ₹500 plus GST annually; on annual spends of ₹50,000 or more get ₹500 renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-5",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "reported_value_json": "50000",
+      "quotation": "Fees and Charges / Renewal Charges: ₹500 plus GST annually; on annual spends of ₹50,000 or more get ₹500 renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-6",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_period",
+      "reported_value_json": "\"Annual spends; next renewal year\"",
+      "quotation": "Fees and Charges / Renewal Charges: ₹500 plus GST annually; on annual spends of ₹50,000 or more get ₹500 renewal fee waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-7",
+      "paths": [
+        "identity.max_addon_cards"
+      ],
+      "topic": "identity.max_addon_cards",
+      "reported_value_json": "3",
+      "quotation": "Banking Benefits: Up to 3 lifetime free Add-on Credit Cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-8",
+      "paths": [
+        "identity.is_addon_available"
+      ],
+      "topic": "identity.is_addon_available",
+      "reported_value_json": "true",
+      "quotation": "Banking Benefits: Up to 3 lifetime free Add-on Credit Cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-9",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"Product page says up to 3X Reward Points on spends of ₹200, capped at 2,400 Reward Points annually; underlying base rate/category conditions not specified.\"",
+      "quotation": "Reward Point Benefits: 500 Reward Points on Teacher’s Day (05 September) every year. Up to 3X Reward Points on spends of ₹200 with annual capping of 2,400 Reward Points.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-10",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"Reward Points\"",
+      "quotation": "Reward Point Benefits: 500 Reward Points on Teacher’s Day (05 September) every year. Up to 3X Reward Points on spends of ₹200 with annual capping of 2,400 Reward Points.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-11",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Teacher’s Day bonus: 500 Reward Points every 5 September. The page does not establish qualifying transaction requirements for this bonus or the precise categories/base rate behind “up to 3X”.\"]",
+      "quotation": "Reward Point Benefits: 500 Reward Points on Teacher’s Day (05th September) every year; up to 3X on spends ₹200, annual cap 2,400 Reward Points.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-12",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_waiver_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "reported_value_json": "1",
+      "quotation": "Banking Benefits: 1% fuel surcharge waiver on transactions ₹400–₹5,000; maximum ₹250/cycle.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-13",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_min_txn_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "reported_value_json": "400",
+      "quotation": "Banking Benefits: 1% fuel surcharge waiver on transactions ₹400–₹5,000; maximum ₹250/cycle.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-14",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_max_txn_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "reported_value_json": "5000",
+      "quotation": "Banking Benefits: 1% fuel surcharge waiver on transactions ₹400–₹5,000; maximum ₹250/cycle.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-15",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards; updated 21 December 2026. Applicable card named in membership-fee table.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-16",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A(ii), cash advance fee: A transaction fee of 2.5% ... or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-17",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "A(ii), cash advance fee: A transaction fee of 2.5% ... or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-18",
+      "paths": [
+        "fees_and_charges.overlimit_fee_pct"
+      ],
+      "topic": "fees_and_charges.overlimit_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550; overlimit requires explicit consent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-19",
+      "paths": [
+        "fees_and_charges.overlimit_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.overlimit_min_fee_inr",
+      "reported_value_json": "550",
+      "quotation": "A(iii)(b): 2.5% of overlimit amount, subject to a minimum of ₹550; overlimit requires explicit consent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-20",
+      "paths": [
+        "fees_and_charges.cheque_bounce_or_autodebit_fee_pct"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "reported_value_json": "2",
+      "quotation": "A(iii)(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-21",
+      "paths": [
+        "fees_and_charges.cheque_bounce_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "reported_value_json": "450",
+      "quotation": "A(iii)(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-22",
+      "paths": [
+        "fees_and_charges.cash_payment_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_payment_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "A(iii)(e), (i): Cash Processing Fee ₹100 for card payments at branches or ATMs; duplicate physical statement ₹10.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-23",
+      "paths": [
+        "fees_and_charges.duplicate_statement_fee_inr"
+      ],
+      "topic": "fees_and_charges.duplicate_statement_fee_inr",
+      "reported_value_json": "10",
+      "quotation": "A(iii)(e), (i): Cash Processing Fee ₹100 for card payments at branches or ATMs; duplicate physical statement ₹10.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-24",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1.75",
+      "quotation": "A(iii)(p): With effect from 15 May 2026, markup fee 1.75% on INR transactions at an international location or at India merchants registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-25",
+      "paths": [
+        "fees_and_charges.addon_joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_joining_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-26",
+      "paths": [
+        "fees_and_charges.addon_annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_annual_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "A(iii)(q): Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-27",
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "fees_and_charges.rent_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(k): 1% fee on rental transaction amount; capped at ₹4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-28",
+      "paths": [
+        "fees_and_charges.education_fee_pct"
+      ],
+      "topic": "fees_and_charges.education_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(t): 1% fee for education through third-party applications; cap ₹4999 per transaction; direct school/college website/POS and international education not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-29",
+      "paths": [
+        "fees_and_charges.education_fee_third_party_only"
+      ],
+      "topic": "fees_and_charges.education_fee_third_party_only",
+      "reported_value_json": "true",
+      "quotation": "A(iii)(t): 1% fee for education through third-party applications; cap ₹4999 per transaction; direct school/college website/POS and international education not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-30",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(r): 1% fee on entire fuel transaction exceeding ₹15,000 for consumer cards or ₹30,000 for business cards; fee capped ₹4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-31",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "reported_value_json": "15000",
+      "quotation": "A(iii)(r): 1% fee on entire fuel transaction exceeding ₹15,000 for consumer cards or ₹30,000 for business cards; fee capped ₹4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-32",
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(s): 1% fee on entire utility spends exceeding ₹50,000 per calendar month for consumer cards or ₹75,000 for business cards; fee capped ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-33",
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_threshold_inr",
+      "reported_value_json": "50000",
+      "quotation": "A(iii)(s): 1% fee on entire utility spends exceeding ₹50,000 per calendar month for consumer cards or ₹75,000 for business cards; fee capped ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-34",
+      "paths": [
+        "fees_and_charges.gaming_fee_pct"
+      ],
+      "topic": "fees_and_charges.gaming_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-35",
+      "paths": [
+        "fees_and_charges.gaming_threshold_inr"
+      ],
+      "topic": "fees_and_charges.gaming_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-36",
+      "paths": [
+        "fees_and_charges.wallet_load_fee_pct"
+      ],
+      "topic": "fees_and_charges.wallet_load_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-37",
+      "paths": [
+        "fees_and_charges.wallet_load_threshold_inr"
+      ],
+      "topic": "fees_and_charges.wallet_load_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "A(iii)(v),(w): Online skill based gaming and wallet loading (excluding PayZapp), each exceeding ₹10,000 in a calendar month: 1% on entire category monthly spends; cap ₹4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-38",
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_min_days",
+      "reported_value_json": "20",
+      "quotation": "A(iv): grace period 20–50 days; business BizBlack Metal 25–55 days. Not applicable when previous month balance not cleared in full or ATM cash availed.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-39",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "A(iv): grace period 20–50 days; business BizBlack Metal 25–55 days. Not applicable when previous month balance not cleared in full or ATM cash availed.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-40",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "24",
+      "quotation": "I(a): Reward Points/CashPoints valid 2 years except Diners Black Metal Edition, Diners Black, BizBlack Metal (among named exceptions) valid 3 years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-41",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Credit charges are pre-tax unless stated; GST applies to fees, interest and other charges. Grace period is lost if total amount due is not paid in full. Cash advances accrue finance charges immediately. Fee amounts may vary by cardholder offer.\"]",
+      "quotation": "A(i): fees may vary for each Cardmember and from offer to offer. A(v): interest-free benefit available only when Total Amount Due paid in full. L: GST applicable on all Fees, Interest, and other Charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-42",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Rewards: no rent, wallet-loading/EasyEMI or online skill-based gaming rewards; retail rewards reversed on SmartEMI conversion. Government transactions excluded for consumer cards; BizBlack is a named exception. Third-party education payments excluded. Rewards lapse after more than 365 days of no card use.\"]",
+      "quotation": "I(b),(f),(k),(o): SmartEMI reversal; no gaming rewards; rent payments will not earn Reward Points; government exception includes BizBlack Metal; third-party education points reversed; more than 365 days unused points nullified.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-43",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Per-calendar-month redemption caps: flight/hotel 75,000 points for Diners Black/Black Metal/BizBlack, 50,000 for other cards; cashback 50,000 points for these assigned variants. Insurance earning cap: 5,000 points/month for Black/Black Metal/BizBlack, 2,000 for other cards. Grocery cap 2,000/month for Black/Black Metal/BizBlack/Privilege, 1,000 for other cards. Utility and telecom caps each 2,000/calendar month except product-specific UPI caps.\"]",
+      "quotation": "I(d),(g),(i),(l),(m): named monthly insurance, flight/hotel, cashback, grocery, utility and telecom caps; product-feature caps continue for UPI.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-44",
+      "paths": [
+        "fees_and_charges.interest_rate_monthly_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "A(v) current finance-charge table: All other variants 3.75% monthly, 45.0% annually excluding GST. Teacher’s Platinum is named in fee table and is not a premium-rate exception.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-45",
+      "paths": [
+        "fees_and_charges.interest_rate_apr_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_apr_pct",
+      "reported_value_json": "45",
+      "quotation": "A(v) current finance-charge table: All other variants 3.75% monthly, 45.0% annually excluding GST. Teacher’s Platinum is named in fee table and is not a premium-rate exception.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-46",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Product-linked teacher.pdf is version 2.3 dated 16 November 2024, not the current common MITC.\"]",
+      "quotation": "Version 2.3 updated on 16th Nov’24.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/teachers-platinum-credit-card/teacher.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-47",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Catalogue redemption handling₹99+GST per request; statement-cashback redemption₹50+GST per request where cashback is available. Cashback credit does not satisfy payment of the preceding statement/MAD.\"]",
+      "quotation": "A(iii)(f),(g):₹99+GST catalogue,₹50+GST cashback; I: cashback credits not considered payment for last statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-48",
+      "paths": [
+        "fees_and_charges.late_payment_fee_slabs"
+      ],
+      "topic": "fees_and_charges.late_payment_fee_slabs",
+      "reported_value_json": "[{\"min_outstanding_inr\":0,\"max_outstanding_inr\":100,\"fee_inr\":0,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":101,\"max_outstanding_inr\":500,\"fee_inr\":100,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":501,\"max_outstanding_inr\":1000,\"fee_inr\":500,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":1001,\"max_outstanding_inr\":5000,\"fee_inr\":600,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":5001,\"max_outstanding_inr\":10000,\"fee_inr\":750,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":10001,\"max_outstanding_inr\":25000,\"fee_inr\":900,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":25001,\"max_outstanding_inr\":50000,\"fee_inr\":1100,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"},{\"min_outstanding_inr\":50001,\"max_outstanding_inr\":null,\"fee_inr\":1300,\"notes\":\"Excludes GST; late-payment rules apply if minimum due not paid; ranges as published in rupees.\"}]",
+      "quotation": "A(iii) late-payment table:≤₹100Nil;₹101–500₹100;₹501–1000₹500;₹1001–5000₹600;₹5001–10000₹750;₹10001–25000₹900;₹25001–50000₹1100;>₹50000₹1300.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-49",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "199",
+      "quotation": "A(iii)(o): Reissue Lost/Stolen/Damaged Card or Network Change: ₹199 for non-metal cards including virtual cards; ₹3500 for metal cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-teachers-platinum-credit-card-claim-50",
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "fees_and_charges.reissue_damaged_fee_inr",
+      "reported_value_json": "199",
+      "quotation": "A(iii)(o): Reissue Lost/Stolen/Damaged Card or Network Change: ₹199 for non-metal cards including virtual cards; ₹3500 for metal cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-teachers-platinum-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    }
+  ]
+}

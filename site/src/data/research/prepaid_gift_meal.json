@@ -1,0 +1,28 @@
+{
+  "cardId": "bank-of-baroda-baroda-gift-card-physical",
+  "category": "prepaid_gift_meal",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://bankofbaroda.bank.in/digital-products/cards/prepaid-cards/gift-card-physical-variant", "title": "Bank of Baroda — Gift Card (Physical Variant)" },
+    { "url": "https://bankofbaroda.bank.in/terms-and-conditions/baroda-gift-card-terms-and-conditions", "title": "Bank of Baroda — Baroda Gift Card Terms and Conditions" }
+  ],
+  "evidence": [
+    { "path": "identity.name", "value": "Baroda Gift Card (Physical Variant)", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/prepaid-cards/gift-card-physical-variant" },
+    { "path": "identity.card_type", "value": "prepaid", "sourceUrl": "https://bankofbaroda.bank.in/terms-and-conditions/baroda-gift-card-terms-and-conditions" },
+    { "path": "identity.sub_types", "value": ["Physical gift card", "Single-load prepaid card"], "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/prepaid-cards/gift-card-physical-variant" },
+    { "path": "identity.network", "value": ["RuPay"], "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/prepaid-cards/gift-card-physical-variant" },
+    { "path": "identity.linked_account_required", "value": false, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/prepaid-cards/gift-card-physical-variant" },
+    { "path": "fees_and_charges.card_replacement_fee_inr", "value": 100, "sourceUrl": "https://bankofbaroda.bank.in/terms-and-conditions/baroda-gift-card-terms-and-conditions" },
+    { "path": "fees_and_charges.reissue_damaged_fee_inr", "value": 100, "sourceUrl": "https://bankofbaroda.bank.in/terms-and-conditions/baroda-gift-card-terms-and-conditions" },
+    { "path": "limits_and_non_credit_fields.card_load_cap_inr", "value": 10000, "sourceUrl": "https://bankofbaroda.bank.in/terms-and-conditions/baroda-gift-card-terms-and-conditions" },
+    { "path": "audit_and_evidence.official_product_url", "value": "https://bankofbaroda.bank.in/digital-products/cards/prepaid-cards/gift-card-physical-variant", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/prepaid-cards/gift-card-physical-variant" }
+  ],
+  "notes": [
+    "This is the physical gift-card example within the prepaid/gift/meal category, not a meal card. The existing physical-card catalog ID is preserved.",
+    "The official schedule lists load slabs of INR 500–2,000 with an INR 50 issuance fee and INR 2,001–10,000 with an INR 100 issuance fee, both excluding GST. A single unconditional joining fee would be misleading, so it remains unknown.",
+    "Lost/physically damaged replacement and revalidation each cost INR 100 plus GST. The GST rate, annual fee and complete expiry/revalidation implications were not independently established.",
+    "The card is single-load: no top-up is permitted. ATM cash withdrawal and transfers of funds from one gift card to another are not permitted. A prohibited service is not represented as a zero-priced reload or ATM benefit.",
+    "The purchaser need not hold a Bank of Baroda account. The terms define a recipient to whom the purchaser delivers the card as a gift/for use; this does not establish permission to resell the card or a resale price.",
+    "The INR 10,000 amount is the upper load in the issuer's published slabs, not an earned reward or free benefit. Rewards, international acceptance, contactless capability, benefit transferability, resale prices and scenario valuations remain unverified."
+  ]
+}

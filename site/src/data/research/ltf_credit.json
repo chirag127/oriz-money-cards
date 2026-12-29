@@ -1,0 +1,233 @@
+{
+  "cardId": "idfc-first-bank-first-classic",
+  "category": "ltf_credit",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.idfcfirst.bank.in/credit-card/classic",
+      "title": "IDFC FIRST Bank FIRST Classic product page and FAQs"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "identity.is_ltf",
+      "value": true,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "fees_and_charges.redemption_fee_inr",
+      "value": 99,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "value": 1,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "value": 200,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "value": 5000,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "points",
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Reward Points",
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "3X on eligible regular spends; 1X equals 1 Reward Point per Rs.200. Insurance, utilities, railways and FASTag earn 1X; dining, travel, international and birthday spends have separate 10X terms.",
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "rewards.base_earn_points",
+      "value": 3,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "rewards.base_earn_spend_unit_inr",
+      "value": 200,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 24,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "method": "Products, vouchers and gift cards through the bank app or website",
+          "value_per_point_inr": 0.25,
+          "min_points": null,
+          "fee_inr": 99,
+          "notes": "Issuer states 1 Reward Point = Rs.0.25; Rs.99 plus GST convenience fee per redemption. Specific redemption availability remains subject to issuer terms."
+        }
+      ],
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Fuel",
+        "EMI transactions",
+        "Cash withdrawals"
+      ],
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "eligibility_and_application.min_income_salaried_annual_inr",
+      "value": 300000,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "eligibility_and_application.income_disclosed",
+      "value": true,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "eligibility_and_application.employment_types",
+      "value": [
+        "salaried",
+        "self-employed"
+      ],
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    },
+    {
+      "path": "benefits_catalog",
+      "value": [
+        {
+          "benefit_id": "classic-welcome-voucher",
+          "benefit_name": "Rs.500 gift voucher from top brands after spending Rs.5,000 within 30 days of card generation",
+          "category": "welcome",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "classic-first-emi-cashback",
+          "benefit_name": "5% cashback up to Rs.1,000 on the first EMI transaction within 30 days of card generation",
+          "category": "welcome",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "classic-monthly-movies",
+          "benefit_name": "25% discount up to Rs.100 on movie tickets each month, requiring at least one transaction in the previous calendar month",
+          "category": "movies",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "classic-fuel-waiver",
+          "benefit_name": "1% fuel surcharge waiver on Rs.200–5,000 transactions, capped at Rs.200 per billing cycle",
+          "category": "fuel",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        }
+      ],
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/classic"
+    }
+  ],
+  "notes": [
+    "Category assignment is editorial, not an issuer statement or eligibility tier. Only the cited evidence fields were checked; all other fields remain unknown. No whole-card verification, confidence upgrade or valuation is claimed.",
+    "Only the FIRST Classic base card is lifetime free. The separately issued Digital RuPay card has different fees and is not treated as the same fee-free product.",
+    "The current product page says Reward Points expire after 24 months. An older issuer eligibility blog linked from the page says points never expire; that blog was not used to override the current product page.",
+    "The salary minimum is Rs.3 lakh annually, subject to internal credit assessment; the page says criteria may differ for self-employed applicants. No self-employed ITR threshold, age bound, CIBIL minimum or approval guarantee was verified.",
+    "3X applies to eligible regular spends; insurance, utilities, railways and FASTag earn 1X, while dining, travel, international and birthday spends have separate 10X terms. Fuel, EMI and cash withdrawals are excluded. Rewards are earned only up to the credit limit per billing cycle and redemption costs Rs.99 plus GST. No uniform reward percentage or GST percentage is assumed.",
+    "The joining vouchers, cashback and movie discount below are conditional offer descriptions, not cash valuations. All benefit pricing and resale fields remain unknown."
+  ]
+}

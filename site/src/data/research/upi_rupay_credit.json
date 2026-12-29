@@ -1,0 +1,164 @@
+{
+  "cardId": "idfc-first-bank-first-digital-rupay",
+  "category": "upi_rupay_credit",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card",
+      "title": "IDFC FIRST Bank FIRST Digital RuPay product page and FAQs"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "identity.network",
+      "value": [
+        "RuPay"
+      ],
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "identity.is_upi_enabled",
+      "value": true,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "identity.is_virtual_issued",
+      "value": true,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 0,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "points",
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Reward Points",
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "rewards.upi_earn_rate_raw",
+      "value": "Linked-card-dependent: generally 3X on UPI purchases above Rs.2,000 and 1X at or below Rs.2,000; 1X on insurance, utilities, FASTag and railway. FIRST SWYP and Gaj have distinct structures. Redemption only through the primary card account.",
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Fuel",
+        "Cash",
+        "EMI transactions"
+      ],
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "exclusions.no_reward_mccs",
+      "value": [
+        "5172",
+        "5541",
+        "5542",
+        "5983",
+        "6010",
+        "6011",
+        "7280"
+      ],
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "operational_and_friction.virtual_card_supported",
+      "value": true,
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "eligibility_and_application.existing_card_rules",
+      "value": "Issued against an existing eligible IDFC FIRST Bank credit card; credit limit is shared. The product FAQ lists FIRST Classic, FIRST Millennia, FIRST WOW!, FIRST Select, FIRST Wealth, FIRST Private, FIRST SWYP, Ashva, Mayura, FIRST Business, Diamond Reserve and Gaj:. Fee-exempt WOW! Black and Business Multiplier variants are also referenced in the fee FAQ; eligibility must be confirmed by the bank.",
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    },
+    {
+      "path": "benefits_catalog",
+      "value": [
+        {
+          "benefit_id": "digital-rupay-upi",
+          "benefit_name": "Digital-only RuPay card enabling merchant UPI payments, issued against an eligible existing primary credit card with shared credit limit",
+          "category": "payments",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "digital-rupay-welcome",
+          "benefit_name": "Limited-period offer: 100% cashback up to Rs.200, up to Rs.50 on each of the first four UPI transactions within 15 days; only joining-fee-paid cards; credit within 60 days of card generation",
+          "category": "welcome",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        }
+      ],
+      "sourceUrl": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card"
+    }
+  ],
+  "notes": [
+    "Category assignment is editorial, not an issuer statement or eligibility tier. Only the cited evidence fields were checked; all other fields remain unknown. No whole-card verification, confidence upgrade or valuation is claimed.",
+    "Rs.199 plus GST is the standard joining and second-year-onward annual fee. The issuer expressly excludes FIRST Digital RuPay cards issued with FIRST WOW! Black, Gaj: and Business Multiplier from those fees. The overlay does not assert that all linked-card variants pay the standard fee.",
+    "The card is digital-only and shares credit limit with an existing eligible primary credit card. Reward rate and spend unit depend on the linked primary card; no uniform UPI reward percentage or base earn unit is assigned.",
+    "For listed primary cards, 3X applies above Rs.2,000 per UPI purchase and 1X at or below Rs.2,000; utilities, insurance, FASTag and railway spends earn 1X. One point per spend unit uses Rs.200 for Classic/Millennia/Select/Wealth/Family/WOW!/Business Multiplier and Rs.150 for specified premium/business variants. SWYP and Gaj have distinct structures. Reward redemption is through the linked primary account.",
+    "The page also advertises a separate Rs.250 promotion limited to 7 January–31 March 2026. It is expired on CheckedAt and is not included as a current benefit. The Rs.200 welcome offer is labeled limited-period, requires a joining-fee-paid card and remains subject to issuer availability.",
+    "No standalone income, age, credit-score threshold, GST percentage, fee-waiver-spend rule or resale entitlement was established. Benefits and privileges of the primary card do not automatically apply to Digital RuPay UPI transactions. Benefit pricing is entirely null."
+  ]
+}

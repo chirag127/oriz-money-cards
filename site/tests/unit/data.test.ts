@@ -213,10 +213,36 @@ describe('committed catalog', () => {
     );
   });
 
-  it('builds popular pair summaries from the catalog', () => {
+  it('builds popular pairs from exact catalog identities rather than similar product names', () => {
     const pairs = getPopularPairs();
-    expect(pairs.length).toBeGreaterThan(0);
-    for (const p of pairs) expect(p.summary).toMatch(/is ahead on/);
+    expect(pairs.map((p) => ({ title: p.title, ids: p.ids }))).toEqual([
+      { title: 'HDFC Millennia vs SBI Cashback', ids: ['hdfc-millennia-credit-card', 'sbi-card-cashback'] },
+      { title: 'HDFC Regalia Gold vs Axis Atlas', ids: ['hdfc-regalia-gold-credit-card', 'axis-atlas-credit-card'] },
+      { title: 'Amazon Pay ICICI vs Flipkart Axis', ids: ['icici-amazon-pay-credit-card', 'axis-flipkart-credit-card'] },
+      { title: 'HDFC Infinia vs ICICI Emeralde Private', ids: ['hdfc-infinia-credit-card', 'icici-emeralde-private-metal-credit-card'] },
+      { title: 'SBI SimplyCLICK vs SBI SimplySAVE', ids: ['sbi-card-simplyclick', 'sbi-card-simply-save'] },
+      { title: 'Amex Membership Rewards vs Amex Platinum Travel', ids: ['american-express-membership-rewards-credit-card', 'american-express-platinum-travel-credit-card'] },
+      { title: 'HDFC Swiggy vs Axis Airtel', ids: ['hdfc-swiggy-credit-card', 'axis-airtel-credit-card'] },
+      { title: 'IDFC First Millennia vs Kotak 811', ids: ['idfc-first-bank-first-millennia', 'kotak-kotak-811-credit-card'] },
+    ]);
+    for (const p of pairs) {
+      expect(p.ids.every((id) => all.some((c) => c.id === id && c.type === 'credit'))).toBe(true);
+      expect(p.summary).toMatch(/known (values|comparable values)/);
+      expect(p.summary).not.toMatch(/is ahead|wins/);
+    }
+  });
+
+  it('omits the private Emeralde pair when that variant is unavailable instead of substituting Emirates', () => {
+    const index = all.findIndex((c) => c.id === 'icici-emeralde-private-metal-credit-card');
+    expect(index).toBeGreaterThanOrEqual(0);
+    expect(all.some((c) => c.id === 'icici-emirates-emeralde-credit-card')).toBe(true);
+    const removed = all.splice(index, 1);
+    try {
+      expect(getPopularPairs().some((p) => p.title === 'HDFC Infinia vs ICICI Emeralde Private')).toBe(false);
+      expect(getPopularPairs().some((p) => p.title === 'HDFC Millennia vs SBI Cashback')).toBe(true);
+    } finally {
+      all.splice(index, 0, ...removed);
+    }
   });
 });
 

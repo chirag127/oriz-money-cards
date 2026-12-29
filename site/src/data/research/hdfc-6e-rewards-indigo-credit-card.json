@@ -1,0 +1,561 @@
+{
+  "cardId": "hdfc-6e-rewards-indigo-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card",
+      "title": "6E Indigo HDFC Bank Credit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Part I Key Fact Statement cum MITC — updated 21 December 2026"
+    },
+    {
+      "url": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/htdocs/common/pdf/Migration_FAQ_08_08_25.pdf",
+      "title": "IndiGo HDFC Bank card and 6E Rewards to BluChip Program Migration FAQs"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card",
+      "evidence_id": "hdfc-6e-rewards-indigo-credit-card-claim-1",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-1",
+      "quotation": "Product title and Important Information notice.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.status",
+      "value": "discontinued",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-6e-rewards-indigo-credit-card-claim-2",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-2",
+      "quotation": "Section A(i), p7: Indigo HDFC Bank 6E Rewards/6E Rewards XL Credit Card is discontinued. Bank is not accepting any new applications ... Existing active cardholders have already been migrated to another HDFC Bank Credit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.co_brand_partner",
+      "value": "IndiGo",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-6e-rewards-indigo-credit-card-claim-3",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-2",
+      "quotation": "Section A(i), p7: Indigo HDFC Bank 6E Rewards/6E Rewards XL Credit Card is discontinued. Bank is not accepting any new applications ... Existing active cardholders have already been migrated to another HDFC Bank Credit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-6e-rewards-indigo-credit-card-claim-4",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-2",
+      "quotation": "Section A(i), p7: Indigo HDFC Bank 6E Rewards/6E Rewards XL Credit Card is discontinued. Bank is not accepting any new applications ... Existing active cardholders have already been migrated to another HDFC Bank Credit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.co_brand_lock_in_risk",
+      "value": "Migrated 6E balances remain in IndiGo BluChip account; cannot move to replacement HDFC card. BluChip value is dynamic, not ₹1.",
+      "sourceUrl": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/htdocs/common/pdf/Migration_FAQ_08_08_25.pdf",
+      "evidence_id": "hdfc-6e-rewards-indigo-credit-card-claim-6",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-3",
+      "quotation": "FAQs 13–17: redeem only at IndiGo website/app for 6E flight fare excluding add-ons, redemption/convenience fees, taxes; cannot transfer to new migrated card; value dynamic; first redemption minimum 500 BluChips.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card",
+      "title": "6E Indigo HDFC Bank Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Part I Key Fact Statement cum MITC — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-3",
+      "url": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/htdocs/common/pdf/Migration_FAQ_08_08_25.pdf",
+      "title": "IndiGo HDFC Bank card and 6E Rewards to BluChip Program Migration FAQs",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [],
+      "topic": "Benefit cessation date",
+      "status": "conflicting",
+      "reason": "{\"topic\":\"Benefit cessation date\",\"detail\":\"Product notice and migration FAQ state 1 November 2025 cessation; newest MITC states 1 December 2025 cessation and later February 2026 migration communication. All agree program is now discontinued; exact end date kept unresolved rather than silently harmonized.\",\"sources\":[\"https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card\",\"https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/htdocs/common/pdf/Migration_FAQ_08_08_25.pdf\",\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"]}",
+      "document_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-doc-1",
+        "hdfc-6e-rewards-indigo-credit-card-doc-2",
+        "hdfc-6e-rewards-indigo-credit-card-doc-3"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No supported current lounge benefit for the base card. Legacy starter-lounge claim is not evidence.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Original bbp/repositories application candidate timed out; sitemap-linked canonical product page and newer MITC obtained instead.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No active application, current benefit valuation, current fee payable after migration, current BluChip partner terms or universal successor card determined.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Historical or expired wording is retained as provenance, not a current field. Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Historical-reference card only. Existing 6E balances converted 1:1 to IndiGo BluChips on 1 November 2025, not to bank reward points on the replacement card. No currently accruing 6E rewards or benefits are represented here.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(i), p7: 6E Rewards program ... phased out from 1st Nov’25 ... unutilised 6E Rewards ... auto-converted to IndiGo BluChip in 1:1 ratio on 1st Nov’25 ... Effective 1st Dec’25, all ... features and associated benefits ... discontinued.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Replacement variant is customer-specific and is not assigned a catalog successor. Migration FAQ states first BluChip redemption requires 500; validity 24 months with activity extension; flight fare only, excluding taxes, fees and add-ons. These are migration FAQ terms, not a verified current BluChip valuation.\"],\"sourceUrl\":\"https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/htdocs/common/pdf/Migration_FAQ_08_08_25.pdf\",\"quote\":\"FAQ 3: refer to the SMS and email ... to know the card variant that you’ll receive ... migrated only if ... active. FAQs 13–17: BluChips ... 24 months ... extended for another calendar month if ... eligible Accrual or Redemption ... minimum 500 ... first redemption.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-claim-7"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Historical or expired wording is retained as provenance, not a current field. Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Historical redemption before sunset: 1 6E Reward = ₹1 via IndiGo flight/add-on redemption, end-of-month transfer, two-year expiry. Do not use that value for migrated BluChips.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card\",\"quote\":\"Card Reward & Redemption Program: 1 6E Reward = 1 Rupee; transferred ... at the end of the month ... only ... flight bookings and 6E Add-ons & services; Reward Points ... valid for 2 years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-claim-8"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Historical or expired wording is retained as provenance, not a current field. Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Historical eligibility page remains visible despite discontinuation; no live application eligibility is inferred.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card\",\"quote\":\"Wondering if you are eligible? Indian; salaried age 21–60, monthly income ₹50,000; self-employed age 21–65, annual ITR >₹7,20,000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-claim-9"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Historical or expired wording is retained as provenance, not a current field. Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Historical displayed benefits: 2.5/₹100 IndiGo; 2/₹100 grocery/dining/entertainment capped 100 RP monthly; 1/₹100 other spend; ₹1,500 flight ticket and one 6E Prime add-on; ₹150/person booking convenience discount. Detailed historical qualification conditions not verified.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card\",\"quote\":\"CashBack Benefits: 2.5 6E Rewards per ₹100 ... IndiGo App/Website; 2 ... Grocery, Dining & Entertainment capped at 100 RP monthly; 1 ... all other spends. Travel Benefits: Complimentary flight ticket worth ₹1500 ... 1 ... 6E Prime Add-On ... Convenience Fee Discount ... ₹150 per person.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Historical or expired wording is retained as provenance, not a current field. Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Historicalforeigncurrencymarkup3.5%; not a current migrated-cardfee.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card\",\"quote\":\"BankingBenefits:Markupfee3.5%onallforeigncurrencytransactions.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Historical or expired wording is retained as provenance, not a current field. Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"MITC retains a historical₹500joining/annualfee row; do not treat as an active product offer or current migrated-cardprice.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"SectionA(i)6ERewardsIndigo row₹500joining/annualmembershipfee; SectionA(i)footnote discontinued.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-6e-rewards-indigo-credit-card-claim-12"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card\"",
+      "quotation": "Product title and Important Information notice.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-2",
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "identity.status",
+      "reported_value_json": "\"discontinued\"",
+      "quotation": "Section A(i), p7: Indigo HDFC Bank 6E Rewards/6E Rewards XL Credit Card is discontinued. Bank is not accepting any new applications ... Existing active cardholders have already been migrated to another HDFC Bank Credit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-3",
+      "paths": [
+        "identity.co_brand_partner"
+      ],
+      "topic": "identity.co_brand_partner",
+      "reported_value_json": "\"IndiGo\"",
+      "quotation": "Section A(i), p7: Indigo HDFC Bank 6E Rewards/6E Rewards XL Credit Card is discontinued. Bank is not accepting any new applications ... Existing active cardholders have already been migrated to another HDFC Bank Credit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-4",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "Section A(i), p7: Indigo HDFC Bank 6E Rewards/6E Rewards XL Credit Card is discontinued. Bank is not accepting any new applications ... Existing active cardholders have already been migrated to another HDFC Bank Credit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-5",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Historical-reference card only. Existing 6E balances converted 1:1 to IndiGo BluChips on 1 November 2025, not to bank reward points on the replacement card. No currently accruing 6E rewards or benefits are represented here.\"]",
+      "quotation": "Section A(i), p7: 6E Rewards program ... phased out from 1st Nov’25 ... unutilised 6E Rewards ... auto-converted to IndiGo BluChip in 1:1 ratio on 1st Nov’25 ... Effective 1st Dec’25, all ... features and associated benefits ... discontinued.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-2",
+      "status": "superseded",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Historical or expired wording is retained as provenance, not a current field."
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-6",
+      "paths": [
+        "operational_and_friction.co_brand_lock_in_risk"
+      ],
+      "topic": "operational_and_friction.co_brand_lock_in_risk",
+      "reported_value_json": "\"Migrated 6E balances remain in IndiGo BluChip account; cannot move to replacement HDFC card. BluChip value is dynamic, not ₹1.\"",
+      "quotation": "FAQs 13–17: redeem only at IndiGo website/app for 6E flight fare excluding add-ons, redemption/convenience fees, taxes; cannot transfer to new migrated card; value dynamic; first redemption minimum 500 BluChips.",
+      "locator": null,
+      "source_url": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/htdocs/common/pdf/Migration_FAQ_08_08_25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-7",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Replacement variant is customer-specific and is not assigned a catalog successor. Migration FAQ states first BluChip redemption requires 500; validity 24 months with activity extension; flight fare only, excluding taxes, fees and add-ons. These are migration FAQ terms, not a verified current BluChip valuation.\"]",
+      "quotation": "FAQ 3: refer to the SMS and email ... to know the card variant that you’ll receive ... migrated only if ... active. FAQs 13–17: BluChips ... 24 months ... extended for another calendar month if ... eligible Accrual or Redemption ... minimum 500 ... first redemption.",
+      "locator": null,
+      "source_url": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/htdocs/common/pdf/Migration_FAQ_08_08_25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-8",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Historical redemption before sunset: 1 6E Reward = ₹1 via IndiGo flight/add-on redemption, end-of-month transfer, two-year expiry. Do not use that value for migrated BluChips.\"]",
+      "quotation": "Card Reward & Redemption Program: 1 6E Reward = 1 Rupee; transferred ... at the end of the month ... only ... flight bookings and 6E Add-ons & services; Reward Points ... valid for 2 years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-1",
+      "status": "superseded",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Historical or expired wording is retained as provenance, not a current field."
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-9",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Historical eligibility page remains visible despite discontinuation; no live application eligibility is inferred.\"]",
+      "quotation": "Wondering if you are eligible? Indian; salaried age 21–60, monthly income ₹50,000; self-employed age 21–65, annual ITR >₹7,20,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-1",
+      "status": "superseded",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Historical or expired wording is retained as provenance, not a current field."
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-10",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Historical displayed benefits: 2.5/₹100 IndiGo; 2/₹100 grocery/dining/entertainment capped 100 RP monthly; 1/₹100 other spend; ₹1,500 flight ticket and one 6E Prime add-on; ₹150/person booking convenience discount. Detailed historical qualification conditions not verified.\"]",
+      "quotation": "CashBack Benefits: 2.5 6E Rewards per ₹100 ... IndiGo App/Website; 2 ... Grocery, Dining & Entertainment capped at 100 RP monthly; 1 ... all other spends. Travel Benefits: Complimentary flight ticket worth ₹1500 ... 1 ... 6E Prime Add-On ... Convenience Fee Discount ... ₹150 per person.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-1",
+      "status": "superseded",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Historical or expired wording is retained as provenance, not a current field."
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-11",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Historicalforeigncurrencymarkup3.5%; not a current migrated-cardfee.\"]",
+      "quotation": "BankingBenefits:Markupfee3.5%onallforeigncurrencytransactions.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-1",
+      "status": "superseded",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Historical or expired wording is retained as provenance, not a current field."
+    },
+    {
+      "claim_id": "hdfc-6e-rewards-indigo-credit-card-claim-12",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"MITC retains a historical₹500joining/annualfee row; do not treat as an active product offer or current migrated-cardprice.\"]",
+      "quotation": "SectionA(i)6ERewardsIndigo row₹500joining/annualmembershipfee; SectionA(i)footnote discontinued.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-6e-rewards-indigo-credit-card-doc-2",
+      "status": "superseded",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Historical or expired wording is retained as provenance, not a current field."
+    }
+  ]
+}

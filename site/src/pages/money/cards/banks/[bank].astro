@@ -1,0 +1,24 @@
+---
+import CatalogCard from '@/components/cards/CatalogCard.astro';
+import Crumbs from '@/components/Crumbs.astro';
+import CardsLayout from '@/layouts/CardsLayout.astro';
+import { TYPE_LABEL } from '@/lib/cards/format';
+import { getCardsByIssuer, getIssuers } from '@/lib/cards/loader';
+import { issuerHref } from '@/lib/cards/paths';
+import { CARD_TYPES } from '@/lib/cards/types';
+import { withBase, YMYL_DISCLAIMER } from '@/lib/site';
+export function getStaticPaths() {
+  return getIssuers().map((issuer) => ({ params: { bank: issuer.id }, props: { issuer } }));
+}
+const { issuer } = Astro.props as { issuer: ReturnType<typeof getIssuers>[number] };
+const cards = getCardsByIssuer(issuer.id);
+const types = CARD_TYPES.filter((type) => issuer.byType[type] > 0);
+const tones = ['violet', 'blue', 'emerald'] as const;
+---
+<CardsLayout title={`${issuer.name}: cards, fees & conditions | Oriz Cards`} description={`Explore ${issuer.total} catalog entries from ${issuer.name}, with card fees, rewards and full research records where available.`}>
+  <Crumbs items={[{ label: 'Cards', href: '/' }, { label: 'Banks & issuers', href: '/banks/' }, { label: issuer.name, href: `/banks/${issuer.id}/` }]} />
+  <header class="cards-page-header"><p class="cards-eyebrow">Issuer profile</p><h1>{issuer.name}</h1><p>{issuer.total.toLocaleString('en-IN')} catalog entries across {types.length} card {types.length === 1 ? 'type' : 'types'}. Availability and eligibility need confirmation with the issuer; a catalog listing is not an offer.</p><div class="cards-actions"><a class="cards-button cards-button-primary" href={withBase('/compare/')}>Compare cards</a><a class="cards-button" href={withBase(issuerHref(issuer.id))}>Original issuer page</a></div></header>
+  <nav class="cards-section-nav" aria-label="Card types from this issuer">{types.map((type) => <a href={`#bank-${type}`}>{TYPE_LABEL[type]} ({issuer.byType[type]})</a>)}</nav>
+  {types.map((type) => <section class="cards-section" aria-labelledby={`bank-${type}`}><div class="cards-section-head"><div><h2 id={`bank-${type}`}>{TYPE_LABEL[type]}</h2><p>Catalog order, not a ranking.</p></div></div><ul class="cards-grid cards-grid-three">{cards.filter((card) => card.type === type).map((card, index) => <li><CatalogCard card={card} tone={tones[index % tones.length]} /></li>)}</ul></section>)}
+  <p role="note" class="cards-note mt-10">{YMYL_DISCLAIMER}</p>
+</CardsLayout>

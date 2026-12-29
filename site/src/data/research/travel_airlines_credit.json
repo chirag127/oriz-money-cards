@@ -1,0 +1,38 @@
+{
+  "cardId": "sbi-card-air-india-sbi-platinum-card",
+  "category": "travel_airlines_credit",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-platinum-card.html", "title": "Air India SBI Platinum Card product page" },
+    { "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json", "title": "SBI Card official Air India Platinum product content" }
+  ],
+  "evidence": [
+    { "path": "audit_and_evidence.official_product_url", "value": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-platinum-card.html", "sourceUrl": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-platinum-card.html" },
+    { "path": "identity.status", "value": "New issuance discontinued effective 2024-10-10", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "fees_and_charges.joining_fee_inr", "value": 1499, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "fees_and_charges.annual_fee_inr", "value": 1499, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "fees_and_charges.addon_annual_fee_inr", "value": 0, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "fees_and_charges.renewal_benefit_description", "value": "Anniversary gift of 2,000 Reward Points every year.", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "fees_and_charges.fuel_surcharge_waiver_pct", "value": 1, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "fees_and_charges.fuel_surcharge_min_txn_inr", "value": 500, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "fees_and_charges.fuel_surcharge_max_txn_inr", "value": 4000, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "rewards.reward_type", "value": "Reward points", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "rewards.unit_name", "value": "Reward Point", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "rewards.base_earn_points", "value": 2, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "rewards.base_earn_spend_unit_inr", "value": 100, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "rewards.base_earn_raw", "value": "2 Reward Points for every Rs.100 spent; no INR value of Maharaja Points established by this source.", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "rewards.accelerated_rules", "value": [{ "category": "Air India tickets", "earn_rate_raw": "5 Reward Points per Rs.100", "reward_pct": null, "spend_min_inr": null, "spend_max_inr": null, "monthly_cap_inr": null, "period": null, "conditions": "Booked through Air India website, app, booking offices or call centers, including Super Saver tickets for self and others; points credited within 60 days of transaction posting." }], "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "rewards.transfer_partners", "value": [{ "partner": "Air India Maharaja Club", "points_from": 1, "points_to": 1, "ratio_raw": "1 Reward Point = 1 Air India Maharaja Point", "fee_inr": null, "notes": "Minimum 5,000 points, in multiples of 5,000; conversion within 7 working days of request and cannot be reversed. At least one flight-accrual activity after enrolment for self redemption; at least five for family or friends. This is a loyalty conversion ratio, not a cash valuation or resale permission." }], "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "lounge_access.domestic_airport.enabled", "value": true, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "lounge_access.domestic_airport.visits_count", "value": 1, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" },
+    { "path": "lounge_access.domestic_airport.period", "value": "quarter; maximum 4 visits annually", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/air-india-sbi-platinum-card.json" }
+  ],
+  "notes": [
+    "Travel/airline is an editorial category, not an issuer classification or active-issuance claim. The issuer explicitly says new issuance was discontinued on 2024-10-10; retained as an airline-card reference for existing cardholders.",
+    "The official HTML page exposes a navigation shell; financial evidence comes from SBI Card's official product JSON, not the legacy catalog or a third-party summary.",
+    "Joining/annual and renewal fees are Rs.1,499 plus taxes. Tax type and rate were not independently established here; GST flags and rate remain unknown.",
+    "Fuel surcharge waiver is capped at Rs.250 per statement cycle per account; not converted into a calendar-month cap.",
+    "Welcome benefit is 5,000 Reward Points after joining-fee payment; annual milestones are 5,000 points at Rs.200,000 and 10,000 at Rs.300,000, measured from account creation. These are not INR cash benefits.",
+    "Lounge spend gates, current detailed reward exclusions, fee waivers, interest charges and benefit resale rights were not verified. Unlisted fields remain unknown; this is not whole-card verification."
+  ]
+}

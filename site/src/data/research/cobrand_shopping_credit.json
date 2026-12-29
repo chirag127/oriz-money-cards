@@ -1,0 +1,56 @@
+{
+  "cardId": "axis-flipkart-credit-card",
+  "category": "cobrand_shopping_credit",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card", "title": "Flipkart Axis Bank Credit Card product, fees and charges" },
+    { "url": "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf?sfvrsn=b55a0e1a_5", "title": "Flipkart Axis Bank Credit Card cashback terms and conditions" }
+  ],
+  "evidence": [
+    { "path": "audit_and_evidence.official_product_url", "value": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card", "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "audit_and_evidence.reward_terms_url", "value": "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf?sfvrsn=b55a0e1a_5", "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "identity.co_brand_partner", "value": "Flipkart, Myntra and Cleartrip", "sourceUrl": "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf?sfvrsn=b55a0e1a_5" },
+    { "path": "fees_and_charges.joining_fee_inr", "value": 500, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.annual_fee_inr", "value": 500, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.annual_fee_waiver_spend_inr", "value": 350000, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.annual_fee_waiver_period", "value": "Annual spends strictly greater than INR350,000, using transaction posting dates; meet the criterion 3 working days before card anniversary. Rent (MCC6513) and wallet loads (MCC6540) excluded.", "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.addon_joining_fee_inr", "value": 0, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.addon_annual_fee_inr", "value": 0, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.card_replacement_fee_inr", "value": 0, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.hotlisting_fee_inr", "value": 0, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.cash_payment_fee_inr", "value": 175, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.interest_rate_monthly_pct", "value": 3.75, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.interest_rate_apr_pct", "value": 55.55, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.cash_advance_fee_pct", "value": 2.5, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.cash_advance_min_fee_inr", "value": 500, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.forex_markup_pct", "value": 3.5, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.dcc_markup_pct", "value": 3.5, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.redemption_fee_inr", "value": 0, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.fuel_surcharge_waiver_pct", "value": 1, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.fuel_surcharge_min_txn_inr", "value": 400, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "fees_and_charges.fuel_surcharge_max_txn_inr", "value": 4000, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "rewards.reward_type", "value": "Cashback", "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "rewards.base_reward_pct", "value": 1, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "rewards.auto_credit_to_statement", "value": true, "sourceUrl": "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf?sfvrsn=b55a0e1a_5" },
+    { "path": "rewards.base_earn_raw", "value": "1% unlimited cashback on other eligible merchants. No cashback on transactions below INR100; cashback rounded down for each transaction. Exclusions, refunds and EMI conversions apply; this is not an all-spend rate.", "sourceUrl": "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf?sfvrsn=b55a0e1a_5" },
+    { "path": "rewards.accelerated_rules", "value": [
+      { "category": "Myntra", "earn_rate_raw": "7.5% cashback", "reward_pct": 7.5, "spend_min_inr": 100, "spend_max_inr": null, "monthly_cap_inr": null, "period": "statement quarter", "conditions": "INR4,000 cashback cap per statement quarter for Myntra; gift cards, gold, EMI and excluded categories ineligible. Cashback rounded down per transaction; merchant-ID matching required." },
+      { "category": "Flipkart and Cleartrip", "earn_rate_raw": "5% cashback", "reward_pct": 5, "spend_min_inr": 100, "spend_max_inr": null, "monthly_cap_inr": null, "period": "statement quarter", "conditions": "Separate INR4,000 cap per merchant per statement quarter. Flipkart website/app excluding Flipkart Health; gift cards, gold, EMI and excluded categories ineligible. Merchant-ID matching required." },
+      { "category": "Preferred merchants", "earn_rate_raw": "4% unlimited cashback", "reward_pct": 4, "spend_min_inr": 100, "spend_max_inr": null, "monthly_cap_inr": null, "period": "statement cycle", "conditions": "Only issuer-designated preferred merchants; list may change. Swiggy food delivery only, not Instamart or Genie. Merchant-ID matching, exclusions and rounding apply." }
+    ], "sourceUrl": "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf?sfvrsn=b55a0e1a_5" },
+    { "path": "exclusions.no_reward_categories", "value": ["Flipkart and Myntra gift cards", "Gold in any form", "EMI transactions and post-purchase EMI conversions", "Cash advances", "Outstanding-balance payments", "Card fees and charges", "Utility services", "Telecom", "Fuel", "Clock, jewelry, watch and silverware stores", "Insurance services", "Financial institutions", "Rent", "Wallet loads", "Education", "Government services"], "sourceUrl": "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf?sfvrsn=b55a0e1a_5" },
+    { "path": "exclusions.no_fee_waiver_categories", "value": ["Rent (MCC6513)", "Wallet loads (MCC6540)"], "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "eligibility_and_application.min_age_salaried", "value": 18, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "eligibility_and_application.max_age_salaried", "value": 70, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "eligibility_and_application.min_age_self_employed", "value": 18, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" },
+    { "path": "eligibility_and_application.max_age_self_employed", "value": 70, "sourceUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card" }
+  ],
+  "notes": [
+    "Shopping co-brand is an editorial category. Current issuer product and cashback terms supersede the legacy catalog's unlimited Flipkart/1.5%-base claims for this overlay only; original records and IDs are preserved.",
+    "Fee waiver requires spends GREATER THAN INR350,000, not equal to the threshold. The scalar threshold must be read with the period/condition text; excluded categories and posting dates matter.",
+    "Quarterly cashback caps were not divided into monthly caps. Statement quarters depend on statement date. Cashback is credited in the next billing cycle three days before statement generation, net of returns/refunds/EMI conversions; cashback is not a payment toward current dues.",
+    "Fuel waiver maximum is INR400 per statement cycle; GST on the surcharge is not refundable. No monthly cap is inferred.",
+    "Product page says taxes apply to fees but supplies no tax rate. GST rate/flags, current lounge rights, income requirements and benefit resale permissions remain unknown.",
+    "Terms restrict card use to lawful personal expenses, not resale/commercial/business use. No permission to sell rewards is inferred. Unlisted fields are not verified."
+  ]
+}

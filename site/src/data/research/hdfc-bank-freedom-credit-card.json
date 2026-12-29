@@ -1,0 +1,3199 @@
+{
+  "cardId": "hdfc-bank-freedom-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "title": "Freedom Credit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "title": "Terms & Conditions — HDFC Bank Freedom Credit Card — 15 May2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition",
+      "title": "Card Membership Fee Waiver Condition — Pricing MIDDecember2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-1",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge equal to charges on revolving credit ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-2",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge equal to charges on revolving credit ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-3",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_apr_pct",
+      "value": 45,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-4",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-5",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-6",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iv): interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-7",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iv): interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-8",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 550,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-9",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-10",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "value": 450,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-11",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-12",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.duplicate_statement_fee_inr",
+      "value": 10,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-13",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.balance_transfer_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-14",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-15",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_joining_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-16",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-17",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.railway_ticket_surcharge_rule",
+      "value": "1% of ticket transaction amount plus GST; refer IRCTC detailed fee structure.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-18",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii): Railway Ticket Purchase Fee: 1% of the transaction amount + GST ... Applicable for all cards other than IRCTC.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.rent_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-19",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-20",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "value": 15000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-21",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-22",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_threshold_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-23",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-24",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_third_party_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-25",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-26",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-27",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-28",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.late_payment_fee_slabs",
+      "value": [
+        {
+          "min_outstanding_inr": 0,
+          "max_outstanding_inr": 100,
+          "fee_inr": 0,
+          "notes": "Excludes GST; outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 101,
+          "max_outstanding_inr": 500,
+          "fee_inr": 100,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 501,
+          "max_outstanding_inr": 1000,
+          "fee_inr": 500,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 1001,
+          "max_outstanding_inr": 5000,
+          "fee_inr": 600,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 5001,
+          "max_outstanding_inr": 10000,
+          "fee_inr": 750,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 10001,
+          "max_outstanding_inr": 25000,
+          "fee_inr": 900,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 25001,
+          "max_outstanding_inr": 50000,
+          "fee_inr": 1100,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 50000,
+          "max_outstanding_inr": null,
+          "fee_inr": 1300,
+          "notes": "Strictly more than ₹50,000; excludes GST."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-31",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(iii) late payment table: ≤₹100 Nil; ₹101–500 ₹100; ₹501–1,000 ₹500; ₹1,001–5,000 ₹600; ₹5,001–10,000 ₹750; ₹10,001–25,000 ₹900; ₹25,001–50,000 ₹1100; more than ₹50,000 ₹1300.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-33",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Document heading: Part I Key Fact Statement cum Most Important Terms & Conditions; updated 21 December 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_fee_waiver_categories",
+      "value": [
+        "Cash on Call",
+        "Balance Transfer",
+        "Cash Withdrawal"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-34",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "quotation": "Section A(i) footnote: Exclude transactions-Cash on Call, Balance Transfer, Cash Withdrawal.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "NetBanking",
+        "HDFC Bank MobileBanking",
+        "MyCards",
+        "PayZapp via MyCards",
+        "WhatsApp Banking",
+        "IVR"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-35",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Credit Card Management & Controls: enable/disable Online, Contactless, International usage and set limits via NetBanking, Mobile Banking, MyCards, PayZapp, WhatsApp Banking or IVR; toll-free numbers 1800 1600 / 1800 2600, overseas 022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.customer_care_phone",
+      "value": "1800 1600 / 1800 2600; overseas +91 22 61606160",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-36",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Credit Card Management & Controls: enable/disable Online, Contactless, International usage and set limits via NetBanking, Mobile Banking, MyCards, PayZapp, WhatsApp Banking or IVR; toll-free numbers 1800 1600 / 1800 2600, overseas 022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.status",
+      "value": "open_to_applications",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-37",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-38",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-39",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-40",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-41",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-42",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-43",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "retail spends in preceding12months",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-44",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-3",
+      "quotation": "PricingMIDDec2026:RenewalFeeWaiver(Retailspendsinpreceding12months);Freedom₹500annualfeeexclGST;spend₹50000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_points",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-45",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_spend_unit_inr",
+      "value": 200,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-46",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "1 CashPoint per ₹200 eligible other spend; ₹200 multiples",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-47",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "CashPoints",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-48",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "CashPoints",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-49",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 24,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-50",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.reward_terms_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-51",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.accelerated_rules",
+      "value": [
+        {
+          "reward_pct": null,
+          "spend_min_inr": 200,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "BigBasket, BookMyShow, OYO, Swiggy, Uber",
+          "earn_rate_raw": "10 CashPoints per ₹200 non-EMI spend",
+          "period": "calendar month",
+          "conditions": "Maximum2,500CashPoints/calendar month; merchantTID/MID matching required; SmartBuy/PayZapp routed purchases earn base1/₹200 rather than10X."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-52",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "10XfiveMerchants:10CashPointsper₹200BigBasket,BookMyShow,OYO,Swiggy,Uber;nonEMI;cap2500/calendar month;SmartBuy/PayZapp1CashPointper₹200;TID/MIDmustmatch.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.best_redemption_value_inr",
+      "value": 0.15,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-53",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.statement_credit_value_inr",
+      "value": 0.15,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-54",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.auto_credit_to_statement",
+      "value": false,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-55",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "value_per_point_inr": 0.15,
+          "min_points": 3334,
+          "fee_inr": 50,
+          "method": "Statement cashback",
+          "notes": "Fee₹50plusGST; redeem NetBanking,PhoneBanking or physical form; maximum50,000RP/calendar month."
+        },
+        {
+          "value_per_point_inr": 0.15,
+          "min_points": null,
+          "fee_inr": null,
+          "method": "SmartBuy flights/hotels",
+          "notes": "Maximum50%booking funded withCashPoints; restpaidHDFCCard; maximum50,000RP/calendar month."
+        },
+        {
+          "value_per_point_inr": 0.15,
+          "min_points": null,
+          "fee_inr": 99,
+          "method": "Reward catalogue",
+          "notes": "Up to₹0.15;₹99plusGST/request; selectvoucher/product maximum70%valuepoints."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-56",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.upi_earn_rate_raw",
+      "value": "For RuPay variant only:1RP per₹200 eligible UPIspend; maximum500RP/calendar month",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-57",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "RuPaycardholdersUPIspends excludingfuel,wallet/prepaidloads,voucherpurchase earn1RP₹200,cap500RP/calendar month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Fuel",
+        "Rent",
+        "Government-related transactions",
+        "Wallet loads",
+        "Gift/prepaid card loads",
+        "Voucher purchases",
+        "Cash advances",
+        "Payment of outstanding balances",
+        "Card fees and other charges",
+        "EMI transactions",
+        "Third-party education payments"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-58",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "NoCashPoints:fuel,rent,government,wallet/gift/prepaid/vouchers,cashadvances,balances,fees,EMI;MCC6540excluded. Educationthirdparty excludedSeptember2024,directschoolcollegeeligible.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_mccs",
+      "value": [
+        "6540"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-59",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "NoCashPoints:fuel,rent,government,wallet/gift/prepaid/vouchers,cashadvances,balances,fees,EMI;MCC6540excluded. Educationthirdparty excludedSeptember2024,directschoolcollegeeligible.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.renewal_benefit_description",
+      "value": "500 CashPoints only when renewal membership fee paid",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-62",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "OtherBenefits:welcome500CashPointsifjoiningfee paid;renewal500ifrenewalfee paid;1%fuel₹400–₹5000max₹250statement.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-63",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "OtherBenefits:welcome500CashPointsifjoiningfee paid;renewal500ifrenewalfee paid;1%fuel₹400–₹5000max₹250statement.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "value": 400,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-64",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "OtherBenefits:welcome500CashPointsifjoiningfee paid;renewal500ifrenewalfee paid;1%fuel₹400–₹5000max₹250statement.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "value": 5000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-65",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "OtherBenefits:welcome500CashPointsifjoiningfee paid;renewal500ifrenewalfee paid;1%fuel₹400–₹5000max₹250statement.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_salaried",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-67",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_salaried",
+      "value": 60,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-68",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_self_employed",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-69",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_self_employed",
+      "value": 65,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-70",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.indian_citizen_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-73",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.income_disclosed",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-74",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.employment_types",
+      "value": [
+        "Salaried",
+        "Self-employed"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-75",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.required_documents",
+      "value": [
+        "Identityproof: passport/Aadhaar/voterID/drivinglicence/PAN and photographs",
+        "Addressproof:utilitybill/rentalagreement/passport/Aadhaar/voterID",
+        "Incomeproof:salaryslips/ITR/Form16/bankstatements"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-77",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Documents:identitypassport,Aadhaar,voterID,licence,PAN,photos;addressutility,rental,passport,Aadhaar,voter;income salaryslips,ITR,Form16,bankstatements.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-79",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "quotation": "Documents:identitypassport,Aadhaar,voterID,licence,PAN,photos;addressutility,rental,passport,Aadhaar,voter;income salaryslips,ITR,Form16,bankstatements.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "evidence_id": "hdfc-bank-freedom-credit-card-claim-80",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "quotation": "ImportantChanges:international/crosscurrencytransaction3.5%markup;FinanceCharges3.75%permonth.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "title": "Freedom Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "title": "Terms & Conditions — HDFC Bank Freedom Credit Card — 15 May2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-bank-freedom-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition",
+      "title": "Card Membership Fee Waiver Condition — Pricing MIDDecember2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.interest_rate_monthly_pct",
+        "fees_and_charges.interest_rate_apr_pct",
+        "fees_and_charges.interest_free_period_min_days",
+        "fees_and_charges.interest_free_period_max_days",
+        "fees_and_charges.cash_advance_interest_monthly_pct",
+        "fees_and_charges.utility_surcharge_pct",
+        "fees_and_charges.utility_surcharge_threshold_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "Product and older Freedom terms",
+      "status": "conflicting",
+      "reason": "{\"topic\":\"Product and older Freedom terms\",\"detail\":\"FAQadvertiseslowerfirst90dayinterest althoughdatedterms exclude newcardsfromFeb2024; legacycatalogclaimsEMIrewards althoughremovedSep2024. May2026FreedomPDF retainsAug2024utilitypertransaction/₹3000caps whileDec2026MITC uses calendarmonthutilities/₹4999caps. LatestMITCused. Annualwaiverproduct saysboth≥₹50000andover₹50000;DecMIDstates₹50000.\",\"sources\":[\"https://www.hdfc.bank.in/credit-cards/freedom-credit-card\",\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition\"]}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-1",
+        "hdfc-bank-freedom-credit-card-doc-2",
+        "hdfc-bank-freedom-credit-card-doc-3",
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ]
+    },
+    {
+      "paths": [
+        "identity.network_tier",
+        "identity.network",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No verified lounge benefit/list, insuredsum, creditlimit, universalnetworklist,UPIeligibilityfornonRuPay,resalepermission or perkprice.",
+      "document_ids": []
+    },
+    {
+      "paths": [],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Dineout10%headline exists but partnercap/minbill/frequency notestablished; no uncappeddiscount claim. OptionalGVP/PayZappheadlinebenefits notvalued.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.interest_rate_monthly_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.interest_rate_monthly_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.interest_rate_monthly_pct\",\"value\":3.75,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-3"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.interest_rate_apr_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.interest_rate_apr_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.interest_rate_apr_pct\",\"value\":45,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-4"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.cash_advance_interest_monthly_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.cash_advance_interest_monthly_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.cash_advance_interest_monthly_pct\",\"value\":3.75,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.interest_free_period_min_days",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.interest_free_period_min_days\",\"value\":20,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(iv): interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-6"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.interest_free_period_max_days",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.interest_free_period_max_days\",\"value\":50,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(iv): interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-7"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.utility_surcharge_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.utility_surcharge_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.utility_surcharge_threshold_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.utility_surcharge_threshold_inr\",\"value\":50000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fee periods are not interchangeable: rent/education/fuel caps ₹4,999 per transaction; utility/gaming/wallet caps ₹4,999 per calendar month. Utility thresholds apply to aggregate monthly spend, fuel threshold per transaction. Wallet fee excludes PayZapp. Direct school/college and international education payments are exempt from education fee.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(iii)(k),(r)-(t),(v)-(w), as quoted in fee evidence; education directly via school/college website/POS and international education not charged.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-30"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Catalogue redemption costs ₹99 plus GST per request (one or multiple products); cashback redemption costs ₹50 plus GST per request. Cashback credits do not substitute for minimum due payment. GST on fuel surcharge is not reversed.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Sections A(iii)(f)-(g), L: ₹99 + GST per catalogue redemption request; ₹50 + GST per cashback redemption request; GST applicable on all fees, interest and other charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-32"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_fee_waiver_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_fee_waiver_categories\",\"value\":[\"Cash on Call\",\"Balance Transfer\",\"Cash Withdrawal\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(i) footnote: Exclude transactions-Cash on Call, Balance Transfer, Cash Withdrawal.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-34"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.annual_fee_waiver_spend_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.annual_fee_waiver_spend_inr\",\"value\":50000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/freedom-credit-card\",\"quote\":\"FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-43"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.annual_fee_waiver_period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.annual_fee_waiver_period\",\"value\":\"retail spends in preceding12months\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition\",\"quote\":\"PricingMIDDec2026:RenewalFeeWaiver(Retailspendsinpreceding12months);Freedom₹500annualfeeexclGST;spend₹50000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-44"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_points",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_points\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-45"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_spend_unit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_spend_unit_inr\",\"value\":200,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-46"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"1 CashPoint per ₹200 eligible other spend; ₹200 multiples\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-47"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"CashPoints\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-48"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"CashPoints\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-49"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":24,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-50"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "Unpromoted report claim: rewards.accelerated_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.accelerated_rules\",\"value\":[{\"reward_pct\":null,\"spend_min_inr\":200,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"BigBasket, BookMyShow, OYO, Swiggy, Uber\",\"earn_rate_raw\":\"10 CashPoints per ₹200 non-EMI spend\",\"period\":\"calendar month\",\"conditions\":\"Maximum2,500CashPoints/calendar month; merchantTID/MID matching required; SmartBuy/PayZapp routed purchases earn base1/₹200 rather than10X.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"10XfiveMerchants:10CashPointsper₹200BigBasket,BookMyShow,OYO,Swiggy,Uber;nonEMI;cap2500/calendar month;SmartBuy/PayZapp1CashPointper₹200;TID/MIDmustmatch.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-52"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.best_redemption_value_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.best_redemption_value_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.best_redemption_value_inr\",\"value\":0.15,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-53"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.statement_credit_value_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.statement_credit_value_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.statement_credit_value_inr\",\"value\":0.15,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-54"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.auto_credit_to_statement"
+      ],
+      "topic": "Unpromoted report claim: rewards.auto_credit_to_statement",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.auto_credit_to_statement\",\"value\":false,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-55"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "Unpromoted report claim: rewards.redemption_options",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.redemption_options\",\"value\":[{\"value_per_point_inr\":0.15,\"min_points\":3334,\"fee_inr\":50,\"method\":\"Statement cashback\",\"notes\":\"Fee₹50plusGST; redeem NetBanking,PhoneBanking or physical form; maximum50,000RP/calendar month.\"},{\"value_per_point_inr\":0.15,\"min_points\":null,\"fee_inr\":null,\"method\":\"SmartBuy flights/hotels\",\"notes\":\"Maximum50%booking funded withCashPoints; restpaidHDFCCard; maximum50,000RP/calendar month.\"},{\"value_per_point_inr\":0.15,\"min_points\":null,\"fee_inr\":99,\"method\":\"Reward catalogue\",\"notes\":\"Up to₹0.15;₹99plusGST/request; selectvoucher/product maximum70%valuepoints.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-56"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.upi_earn_rate_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.upi_earn_rate_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.upi_earn_rate_raw\",\"value\":\"For RuPay variant only:1RP per₹200 eligible UPIspend; maximum500RP/calendar month\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"RuPaycardholdersUPIspends excludingfuel,wallet/prepaidloads,voucherpurchase earn1RP₹200,cap500RP/calendar month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-57"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"Fuel\",\"Rent\",\"Government-related transactions\",\"Wallet loads\",\"Gift/prepaid card loads\",\"Voucher purchases\",\"Cash advances\",\"Payment of outstanding balances\",\"Card fees and other charges\",\"EMI transactions\",\"Third-party education payments\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"NoCashPoints:fuel,rent,government,wallet/gift/prepaid/vouchers,cashadvances,balances,fees,EMI;MCC6540excluded. Educationthirdparty excludedSeptember2024,directschoolcollegeeligible.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-58"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_mccs",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_mccs\",\"value\":[\"6540\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"NoCashPoints:fuel,rent,government,wallet/gift/prepaid/vouchers,cashadvances,balances,fees,EMI;MCC6540excluded. Educationthirdparty excludedSeptember2024,directschoolcollegeeligible.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-59"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Earningcaps:15,000RP/statementcycle;10X2,500CP/calendar month;utility2,000/calendar month;telecom/cable2,000/calendar month;grocery1,000/month. Posting/settlement date controls; credited firstweeknextmonth and redeemable after subsequentstatement; refunds/reversals clawbackpoints.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"Notes:maximum15000RPstatement;utilityMCC4900cap2000/calendar;telecom/cable4812,4814,4899cap2000/calendar;grocery1000/month;cashpointsfirstweeknextmonth;postingdatebasis.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-60"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Current general MITC additionally capsinsuranceat2,000RP/month and excludesonline skill-based gaming rewards.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"SectionI(d),(f):insurance2000/monthfromJuly2025;onlinegamingnoRPfromJuly2025.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-61"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Welcomebenefit500CashPointsonpaidjoiningfee;fuelwaivercap₹250perstatementcycle,notcalendarmonth. No benefit value/resale assigned.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"OtherBenefits:500CashPointsjoiningfee paid;maximumfuelwaiver₹250perstatementcycle;taxesapply.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-66"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_income_salaried_monthly_inr",
+      "status": "calculation_unsupported",
+      "reason": "Strict greater-than income wording cannot be represented by an inclusive numeric minimum. Original claim: {\"path\":\"eligibility_and_application.min_income_salaried_monthly_inr\",\"value\":12000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/freedom-credit-card\",\"quote\":\"Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-71"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_income_self_employed_itr_inr"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_income_self_employed_itr_inr",
+      "status": "calculation_unsupported",
+      "reason": "Strict greater-than income wording cannot be represented by an inclusive numeric minimum. Original claim: {\"path\":\"eligibility_and_application.min_income_self_employed_itr_inr\",\"value\":600000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/freedom-credit-card\",\"quote\":\"Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-72"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Income thresholds are strict greater-than, not greater-than-or-equal. No CIBILthresholdpublished.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/freedom-credit-card\",\"quote\":\"Eligibility income uses >₹12000netmonthly andITR>₹6lakhsperannum.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-76"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.official_apply_url"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.official_apply_url",
+      "status": "unavailable",
+      "reason": "Untrusted source or URL target: not independently approved for this issuer/card. Retained as unmapped provenance only. Original claim: {\"path\":\"eligibility_and_application.official_apply_url\",\"value\":\"https://applyonline.hdfc.bank.in/cards/credit-cards.html?LGCode=MKTG&utm_content=MKTG&mc_id=website_organic_freedom_CC_Cat_pg_apply_online&icid=website_organic_freedom_CC_Cat_pg_apply_online#nbb\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/freedom-credit-card\",\"quote\":\"Documents:identitypassport,Aadhaar,voterID,licence,PAN,photos;addressutility,rental,passport,Aadhaar,voter;income salaryslips,ITR,Form16,bankstatements.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-78"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Historical or expired wording is retained as provenance, not a current field. Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Do not describe EMI reward acceleration or0.99%introinterest as current:5XEMIremoved1September2024;0.99%onlylimitedhistoricalissuancecohort,unavailablefrom1February2024.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\",\"quote\":\"5XEMIfeature removed1September2024;0.99%interestnotapplicablecards sourcedfrom1February2024onwards.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-81"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Optional GlobalValueProgram is paid₹199+GST/year and auto-renews; headlineinternationalcashback/vouchers not unconditional base-card perks. Exact currentpartnerofferterms notchecked; no valuation.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"SectionA(iii)(u):GlobalValueProgramannual₹199+GST;auto-renewseveryyear.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-bank-freedom-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-bank-freedom-credit-card-claim-82"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-1",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Section A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge equal to charges on revolving credit ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-2",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Section A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge equal to charges on revolving credit ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-3",
+      "paths": [
+        "fees_and_charges.interest_rate_monthly_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-4",
+      "paths": [
+        "fees_and_charges.interest_rate_apr_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_apr_pct",
+      "reported_value_json": "45",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-5",
+      "paths": [
+        "fees_and_charges.cash_advance_interest_monthly_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-6",
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_min_days",
+      "reported_value_json": "20",
+      "quotation": "Section A(iv): interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-7",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "Section A(iv): interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-8",
+      "paths": [
+        "fees_and_charges.overlimit_fee_pct"
+      ],
+      "topic": "fees_and_charges.overlimit_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-9",
+      "paths": [
+        "fees_and_charges.overlimit_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.overlimit_min_fee_inr",
+      "reported_value_json": "550",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-10",
+      "paths": [
+        "fees_and_charges.cheque_bounce_or_autodebit_fee_pct"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "reported_value_json": "2",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-11",
+      "paths": [
+        "fees_and_charges.cheque_bounce_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "reported_value_json": "450",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-12",
+      "paths": [
+        "fees_and_charges.cash_payment_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_payment_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-13",
+      "paths": [
+        "fees_and_charges.duplicate_statement_fee_inr"
+      ],
+      "topic": "fees_and_charges.duplicate_statement_fee_inr",
+      "reported_value_json": "10",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-14",
+      "paths": [
+        "fees_and_charges.balance_transfer_fee_pct"
+      ],
+      "topic": "fees_and_charges.balance_transfer_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-15",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1.75",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-16",
+      "paths": [
+        "fees_and_charges.addon_joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_joining_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-17",
+      "paths": [
+        "fees_and_charges.addon_annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_annual_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-18",
+      "paths": [
+        "fees_and_charges.railway_ticket_surcharge_rule"
+      ],
+      "topic": "fees_and_charges.railway_ticket_surcharge_rule",
+      "reported_value_json": "\"1% of ticket transaction amount plus GST; refer IRCTC detailed fee structure.\"",
+      "quotation": "Section A(iii): Railway Ticket Purchase Fee: 1% of the transaction amount + GST ... Applicable for all cards other than IRCTC.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-19",
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "fees_and_charges.rent_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-20",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-21",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "reported_value_json": "15000",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-22",
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-23",
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_threshold_inr",
+      "reported_value_json": "50000",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-24",
+      "paths": [
+        "fees_and_charges.education_fee_pct"
+      ],
+      "topic": "fees_and_charges.education_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-25",
+      "paths": [
+        "fees_and_charges.education_fee_third_party_only"
+      ],
+      "topic": "fees_and_charges.education_fee_third_party_only",
+      "reported_value_json": "true",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-26",
+      "paths": [
+        "fees_and_charges.wallet_load_fee_pct"
+      ],
+      "topic": "fees_and_charges.wallet_load_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-27",
+      "paths": [
+        "fees_and_charges.wallet_load_threshold_inr"
+      ],
+      "topic": "fees_and_charges.wallet_load_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-28",
+      "paths": [
+        "fees_and_charges.gaming_fee_pct"
+      ],
+      "topic": "fees_and_charges.gaming_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-29",
+      "paths": [
+        "fees_and_charges.gaming_threshold_inr"
+      ],
+      "topic": "fees_and_charges.gaming_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-30",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fee periods are not interchangeable: rent/education/fuel caps ₹4,999 per transaction; utility/gaming/wallet caps ₹4,999 per calendar month. Utility thresholds apply to aggregate monthly spend, fuel threshold per transaction. Wallet fee excludes PayZapp. Direct school/college and international education payments are exempt from education fee.\"]",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w), as quoted in fee evidence; education directly via school/college website/POS and international education not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-31",
+      "paths": [
+        "fees_and_charges.late_payment_fee_slabs"
+      ],
+      "topic": "fees_and_charges.late_payment_fee_slabs",
+      "reported_value_json": "[{\"min_outstanding_inr\":0,\"max_outstanding_inr\":100,\"fee_inr\":0,\"notes\":\"Excludes GST; outstanding amount (TAD).\"},{\"min_outstanding_inr\":101,\"max_outstanding_inr\":500,\"fee_inr\":100,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":501,\"max_outstanding_inr\":1000,\"fee_inr\":500,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":1001,\"max_outstanding_inr\":5000,\"fee_inr\":600,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":5001,\"max_outstanding_inr\":10000,\"fee_inr\":750,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":10001,\"max_outstanding_inr\":25000,\"fee_inr\":900,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":25001,\"max_outstanding_inr\":50000,\"fee_inr\":1100,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":50000,\"max_outstanding_inr\":null,\"fee_inr\":1300,\"notes\":\"Strictly more than ₹50,000; excludes GST.\"}]",
+      "quotation": "Section A(iii) late payment table: ≤₹100 Nil; ₹101–500 ₹100; ₹501–1,000 ₹500; ₹1,001–5,000 ₹600; ₹5,001–10,000 ₹750; ₹10,001–25,000 ₹900; ₹25,001–50,000 ₹1100; more than ₹50,000 ₹1300.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-32",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Catalogue redemption costs ₹99 plus GST per request (one or multiple products); cashback redemption costs ₹50 plus GST per request. Cashback credits do not substitute for minimum due payment. GST on fuel surcharge is not reversed.\"]",
+      "quotation": "Sections A(iii)(f)-(g), L: ₹99 + GST per catalogue redemption request; ₹50 + GST per cashback redemption request; GST applicable on all fees, interest and other charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-33",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "Document heading: Part I Key Fact Statement cum Most Important Terms & Conditions; updated 21 December 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-34",
+      "paths": [
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "exclusions.no_fee_waiver_categories",
+      "reported_value_json": "[\"Cash on Call\",\"Balance Transfer\",\"Cash Withdrawal\"]",
+      "quotation": "Section A(i) footnote: Exclude transactions-Cash on Call, Balance Transfer, Cash Withdrawal.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-35",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"NetBanking\",\"HDFC Bank MobileBanking\",\"MyCards\",\"PayZapp via MyCards\",\"WhatsApp Banking\",\"IVR\"]",
+      "quotation": "Credit Card Management & Controls: enable/disable Online, Contactless, International usage and set limits via NetBanking, Mobile Banking, MyCards, PayZapp, WhatsApp Banking or IVR; toll-free numbers 1800 1600 / 1800 2600, overseas 022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-36",
+      "paths": [
+        "operational_and_friction.customer_care_phone"
+      ],
+      "topic": "operational_and_friction.customer_care_phone",
+      "reported_value_json": "\"1800 1600 / 1800 2600; overseas +91 22 61606160\"",
+      "quotation": "Credit Card Management & Controls: enable/disable Online, Contactless, International usage and set limits via NetBanking, Mobile Banking, MyCards, PayZapp, WhatsApp Banking or IVR; toll-free numbers 1800 1600 / 1800 2600, overseas 022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-37",
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "identity.status",
+      "reported_value_json": "\"open_to_applications\"",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-38",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/freedom-credit-card\"",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-39",
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-40",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-41",
+      "paths": [
+        "fees_and_charges.joining_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.joining_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-42",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-43",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "reported_value_json": "50000",
+      "quotation": "FreedomCreditCard ApplyNow;FeeandCharges:Joining/Renewal₹500+ApplicableTaxes;annualwaiver₹50000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-44",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_period",
+      "reported_value_json": "\"retail spends in preceding12months\"",
+      "quotation": "PricingMIDDec2026:RenewalFeeWaiver(Retailspendsinpreceding12months);Freedom₹500annualfeeexclGST;spend₹50000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-45",
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "rewards.base_earn_points",
+      "reported_value_json": "1",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-46",
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "rewards.base_earn_spend_unit_inr",
+      "reported_value_json": "200",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-47",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"1 CashPoint per ₹200 eligible other spend; ₹200 multiples\"",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-48",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"CashPoints\"",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-49",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"CashPoints\"",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-50",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "24",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-51",
+      "paths": [
+        "audit_and_evidence.reward_terms_url"
+      ],
+      "topic": "audit_and_evidence.reward_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf\"",
+      "quotation": "Terms15May26:earn1CashPointper₹200othereligible spends;minimumtransaction₹200andmultiples₹200;CashPoints postedasRP;unredeemedexpire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-52",
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "rewards.accelerated_rules",
+      "reported_value_json": "[{\"reward_pct\":null,\"spend_min_inr\":200,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"BigBasket, BookMyShow, OYO, Swiggy, Uber\",\"earn_rate_raw\":\"10 CashPoints per ₹200 non-EMI spend\",\"period\":\"calendar month\",\"conditions\":\"Maximum2,500CashPoints/calendar month; merchantTID/MID matching required; SmartBuy/PayZapp routed purchases earn base1/₹200 rather than10X.\"}]",
+      "quotation": "10XfiveMerchants:10CashPointsper₹200BigBasket,BookMyShow,OYO,Swiggy,Uber;nonEMI;cap2500/calendar month;SmartBuy/PayZapp1CashPointper₹200;TID/MIDmustmatch.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-53",
+      "paths": [
+        "rewards.best_redemption_value_inr"
+      ],
+      "topic": "rewards.best_redemption_value_inr",
+      "reported_value_json": "0.15",
+      "quotation": "CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-54",
+      "paths": [
+        "rewards.statement_credit_value_inr"
+      ],
+      "topic": "rewards.statement_credit_value_inr",
+      "reported_value_json": "0.15",
+      "quotation": "CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-55",
+      "paths": [
+        "rewards.auto_credit_to_statement"
+      ],
+      "topic": "rewards.auto_credit_to_statement",
+      "reported_value_json": "false",
+      "quotation": "CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-56",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"value_per_point_inr\":0.15,\"min_points\":3334,\"fee_inr\":50,\"method\":\"Statement cashback\",\"notes\":\"Fee₹50plusGST; redeem NetBanking,PhoneBanking or physical form; maximum50,000RP/calendar month.\"},{\"value_per_point_inr\":0.15,\"min_points\":null,\"fee_inr\":null,\"method\":\"SmartBuy flights/hotels\",\"notes\":\"Maximum50%booking funded withCashPoints; restpaidHDFCCard; maximum50,000RP/calendar month.\"},{\"value_per_point_inr\":0.15,\"min_points\":null,\"fee_inr\":99,\"method\":\"Reward catalogue\",\"notes\":\"Up to₹0.15;₹99plusGST/request; selectvoucher/product maximum70%valuepoints.\"}]",
+      "quotation": "CashPointsRedemption:1CP₹0.15;min3334CP/equivalent₹500;cashfee₹50;SmartBuyflight/hotel₹0.15,max50%booking;catalogue₹99+tax;expire2years.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-57",
+      "paths": [
+        "rewards.upi_earn_rate_raw"
+      ],
+      "topic": "rewards.upi_earn_rate_raw",
+      "reported_value_json": "\"For RuPay variant only:1RP per₹200 eligible UPIspend; maximum500RP/calendar month\"",
+      "quotation": "RuPaycardholdersUPIspends excludingfuel,wallet/prepaidloads,voucherpurchase earn1RP₹200,cap500RP/calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-58",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"Fuel\",\"Rent\",\"Government-related transactions\",\"Wallet loads\",\"Gift/prepaid card loads\",\"Voucher purchases\",\"Cash advances\",\"Payment of outstanding balances\",\"Card fees and other charges\",\"EMI transactions\",\"Third-party education payments\"]",
+      "quotation": "NoCashPoints:fuel,rent,government,wallet/gift/prepaid/vouchers,cashadvances,balances,fees,EMI;MCC6540excluded. Educationthirdparty excludedSeptember2024,directschoolcollegeeligible.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-59",
+      "paths": [
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "exclusions.no_reward_mccs",
+      "reported_value_json": "[\"6540\"]",
+      "quotation": "NoCashPoints:fuel,rent,government,wallet/gift/prepaid/vouchers,cashadvances,balances,fees,EMI;MCC6540excluded. Educationthirdparty excludedSeptember2024,directschoolcollegeeligible.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-60",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Earningcaps:15,000RP/statementcycle;10X2,500CP/calendar month;utility2,000/calendar month;telecom/cable2,000/calendar month;grocery1,000/month. Posting/settlement date controls; credited firstweeknextmonth and redeemable after subsequentstatement; refunds/reversals clawbackpoints.\"]",
+      "quotation": "Notes:maximum15000RPstatement;utilityMCC4900cap2000/calendar;telecom/cable4812,4814,4899cap2000/calendar;grocery1000/month;cashpointsfirstweeknextmonth;postingdatebasis.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-61",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Current general MITC additionally capsinsuranceat2,000RP/month and excludesonline skill-based gaming rewards.\"]",
+      "quotation": "SectionI(d),(f):insurance2000/monthfromJuly2025;onlinegamingnoRPfromJuly2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-62",
+      "paths": [
+        "fees_and_charges.renewal_benefit_description"
+      ],
+      "topic": "fees_and_charges.renewal_benefit_description",
+      "reported_value_json": "\"500 CashPoints only when renewal membership fee paid\"",
+      "quotation": "OtherBenefits:welcome500CashPointsifjoiningfee paid;renewal500ifrenewalfee paid;1%fuel₹400–₹5000max₹250statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-63",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_waiver_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "reported_value_json": "1",
+      "quotation": "OtherBenefits:welcome500CashPointsifjoiningfee paid;renewal500ifrenewalfee paid;1%fuel₹400–₹5000max₹250statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-64",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_min_txn_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "reported_value_json": "400",
+      "quotation": "OtherBenefits:welcome500CashPointsifjoiningfee paid;renewal500ifrenewalfee paid;1%fuel₹400–₹5000max₹250statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-65",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_max_txn_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "reported_value_json": "5000",
+      "quotation": "OtherBenefits:welcome500CashPointsifjoiningfee paid;renewal500ifrenewalfee paid;1%fuel₹400–₹5000max₹250statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-66",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Welcomebenefit500CashPointsonpaidjoiningfee;fuelwaivercap₹250perstatementcycle,notcalendarmonth. No benefit value/resale assigned.\"]",
+      "quotation": "OtherBenefits:500CashPointsjoiningfee paid;maximumfuelwaiver₹250perstatementcycle;taxesapply.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-67",
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "eligibility_and_application.min_age_salaried",
+      "reported_value_json": "21",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-68",
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "eligibility_and_application.max_age_salaried",
+      "reported_value_json": "60",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-69",
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.min_age_self_employed",
+      "reported_value_json": "21",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-70",
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.max_age_self_employed",
+      "reported_value_json": "65",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-71",
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "reported_value_json": "12000",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Strict greater-than income wording cannot be represented by an inclusive numeric minimum."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-72",
+      "paths": [
+        "eligibility_and_application.min_income_self_employed_itr_inr"
+      ],
+      "topic": "eligibility_and_application.min_income_self_employed_itr_inr",
+      "reported_value_json": "600000",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Strict greater-than income wording cannot be represented by an inclusive numeric minimum."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-73",
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "eligibility_and_application.indian_citizen_only",
+      "reported_value_json": "true",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-74",
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "eligibility_and_application.income_disclosed",
+      "reported_value_json": "true",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-75",
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "eligibility_and_application.employment_types",
+      "reported_value_json": "[\"Salaried\",\"Self-employed\"]",
+      "quotation": "Eligibility:SalariedIndian21–60;NetMonthlyIncome>₹12000;SelfEmployedIndian21–65;ITR>₹6lakhs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-76",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Income thresholds are strict greater-than, not greater-than-or-equal. No CIBILthresholdpublished.\"]",
+      "quotation": "Eligibility income uses >₹12000netmonthly andITR>₹6lakhsperannum.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-77",
+      "paths": [
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "eligibility_and_application.required_documents",
+      "reported_value_json": "[\"Identityproof: passport/Aadhaar/voterID/drivinglicence/PAN and photographs\",\"Addressproof:utilitybill/rentalagreement/passport/Aadhaar/voterID\",\"Incomeproof:salaryslips/ITR/Form16/bankstatements\"]",
+      "quotation": "Documents:identitypassport,Aadhaar,voterID,licence,PAN,photos;addressutility,rental,passport,Aadhaar,voter;income salaryslips,ITR,Form16,bankstatements.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-78",
+      "paths": [
+        "eligibility_and_application.official_apply_url"
+      ],
+      "topic": "eligibility_and_application.official_apply_url",
+      "reported_value_json": "\"https://applyonline.hdfc.bank.in/cards/credit-cards.html?LGCode=MKTG&utm_content=MKTG&mc_id=website_organic_freedom_CC_Cat_pg_apply_online&icid=website_organic_freedom_CC_Cat_pg_apply_online#nbb\"",
+      "quotation": "Documents:identitypassport,Aadhaar,voterID,licence,PAN,photos;addressutility,rental,passport,Aadhaar,voter;income salaryslips,ITR,Form16,bankstatements.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Untrusted source or URL target: not independently approved for this issuer/card. Retained as unmapped provenance only."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-79",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Documents:identitypassport,Aadhaar,voterID,licence,PAN,photos;addressutility,rental,passport,Aadhaar,voter;income salaryslips,ITR,Form16,bankstatements.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-80",
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "fees_and_charges.forex_markup_pct",
+      "reported_value_json": "3.5",
+      "quotation": "ImportantChanges:international/crosscurrencytransaction3.5%markup;FinanceCharges3.75%permonth.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-81",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Do not describe EMI reward acceleration or0.99%introinterest as current:5XEMIremoved1September2024;0.99%onlylimitedhistoricalissuancecohort,unavailablefrom1February2024.\"]",
+      "quotation": "5XEMIfeature removed1September2024;0.99%interestnotapplicablecards sourcedfrom1February2024onwards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-2",
+      "status": "superseded",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Historical or expired wording is retained as provenance, not a current field."
+    },
+    {
+      "claim_id": "hdfc-bank-freedom-credit-card-claim-82",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Optional GlobalValueProgram is paid₹199+GST/year and auto-renews; headlineinternationalcashback/vouchers not unconditional base-card perks. Exact currentpartnerofferterms notchecked; no valuation.\"]",
+      "quotation": "SectionA(iii)(u):GlobalValueProgramannual₹199+GST;auto-renewseveryyear.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-bank-freedom-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    }
+  ]
+}

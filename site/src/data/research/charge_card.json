@@ -1,0 +1,33 @@
+{
+  "cardId": "amex-gold-charge-card",
+  "category": "charge_card",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://www.americanexpress.com/in/charge-cards/gold-card/", "title": "American Express Gold Card — official product page" },
+    { "url": "https://www.americanexpress.com/in/charge-cards/", "title": "American Express India — Charge Cards" }
+  ],
+  "evidence": [
+    { "path": "identity.name", "value": "American Express Gold Card", "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "identity.card_type", "value": "charge", "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "identity.status", "value": "applications_paused", "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "fees_and_charges.joining_fee_inr", "value": 1000, "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "fees_and_charges.annual_fee_inr", "value": 4500, "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "fees_and_charges.minimum_amount_due_rule", "value": "The due amount must be paid in full at the end of every billing cycle; this is a charge card.", "sourceUrl": "https://www.americanexpress.com/in/charge-cards/" },
+    { "path": "fees_and_charges.renewal_benefit_description", "value": "5,000 Membership Rewards points on first-year card renewal and payment of the annual membership fee, credited within 90 days of renewal.", "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "rewards.reward_type", "value": "points", "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "rewards.unit_name", "value": "Membership Rewards points", "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "rewards.base_earn_points", "value": 1, "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "rewards.base_earn_spend_unit_inr", "value": 50, "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "rewards.base_earn_raw", "value": "1 Membership Rewards point per INR 50 of eligible spend. Insurance and cash withdrawals are excluded; fuel payments are excluded effective 12 June 2025. Utility electricity, water and gas payments earn 1 point per INR 50, capped at 10,000 points per calendar month. 1,000 bonus points require six transactions of INR 1,000 or more each in a calendar month.", "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "exclusions.no_reward_categories", "value": ["Insurance", "Cash withdrawals", "Fuel payments (effective 2025-06-12)"], "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" },
+    { "path": "audit_and_evidence.official_product_url", "value": "https://www.americanexpress.com/in/charge-cards/gold-card/", "sourceUrl": "https://www.americanexpress.com/in/charge-cards/gold-card/" }
+  ],
+  "notes": [
+    "Editorial charge-card classification; the existing catalog ID and issuer ID are unchanged.",
+    "No pre-set spending limit does NOT mean unlimited spending. American Express says approval depends on financials, spending pattern, credit record and account history; exceptionally large purchases should be discussed in advance.",
+    "The official product page currently says acceptance of new applications in India is temporarily paused for planned technology updates. This is not evidence that the product has been discontinued.",
+    "The first-year fee is INR 1,000 plus applicable taxes; INR 4,500 plus applicable taxes applies from the second year. The tax rate, exact GST treatment and fee waivers were not independently verified, so no tax-inclusive fee or GST percentage is supplied.",
+    "The page says the card may be contactless and asks holders to check their card symbol. Contactless capability is therefore not asserted for every issued card.",
+    "Reward redemption cash values, current lounge entitlements, complete MITC charges, transferability, resale prices and scenario valuations remain unverified. No reward percentage is inferred from points per rupee."
+  ]
+}

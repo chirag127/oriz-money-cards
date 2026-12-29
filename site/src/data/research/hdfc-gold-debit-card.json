@@ -1,0 +1,1359 @@
+{
+  "cardId": "hdfc-gold-debit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "title": "Gold Debit Card Experience Luxury and Rewards"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "title": "Key Fact Sheet — Debit Cards, as on 4 April 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "title": "Insurance Covers on HDFC Bank Debit Card"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "identity.card_type",
+      "value": "debit",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-1",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Gold Debit Card Experience Luxury and Rewards",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-2",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Gold Debit Card Experience Luxury and Rewards",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.status",
+      "value": "phased_out",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-3",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Documents Required: The new issuance of the Gold Debit Card has been stopped. In case of issuance or renewal of your existing Gold Debit Card, you will receive a superior variant \"Platinum Debit Card\".",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.successor_card_id",
+      "value": "hdfc-platinum-debit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-4",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Documents Required: The new issuance of the Gold Debit Card has been stopped. In case of issuance or renewal of your existing Gold Debit Card, you will receive a superior variant \"Platinum Debit Card\".",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 750,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-5",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "quotation": "Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-6",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "quotation": "Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-7",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "quotation": "Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.reissue_damaged_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-8",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "quotation": "Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-9",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "quotation": "Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "value": 500000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-10",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "quotation": "Withdrawal Limit table: Platinum / Gold Debit Card — POS/E-com (Domestic/International) ₹5 Lacs; ATM ₹1 Lac. First six months ATM capped at ₹0.5 Lakhs/day and ₹10 Lakhs/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_ecom_limit_inr",
+      "value": 500000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-11",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "quotation": "Withdrawal Limit table: Platinum / Gold Debit Card — POS/E-com (Domestic/International) ₹5 Lacs; ATM ₹1 Lac. First six months ATM capped at ₹0.5 Lakhs/day and ₹10 Lakhs/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "value": 100000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-12",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "quotation": "Withdrawal Limit table: Platinum / Gold Debit Card — POS/E-com (Domestic/International) ₹5 Lacs; ATM ₹1 Lac. First six months ATM capped at ₹0.5 Lakhs/day and ₹10 Lakhs/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-14",
+      "document_id": "hdfc-gold-debit-card-doc-3",
+      "quotation": "Cross-currency mark-up 3.5% + applicable taxes; DCC 1% + taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-15",
+      "document_id": "hdfc-gold-debit-card-doc-3",
+      "quotation": "Cross-currency mark-up 3.5% + applicable taxes; DCC 1% + taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-gold-debit-card-claim-16",
+      "document_id": "hdfc-gold-debit-card-doc-3",
+      "quotation": "Cross-currency mark-up 3.5% + applicable taxes; DCC 1% + taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "Product page advertises 1% cashback on retail/online shopping for every ₹200 spent, capped at ₹750 per month; separately 1 cashback point per ₹100 on PayZapp, SmartBuy, Telecom and Utilities. Exact overlap/redemption value not established.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-17",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Exclusive Benefits: 1% CashBack on retail and online shopping, up to ₹750 per month, for every ₹200 spent. 1 CashBack point on every ₹100 spent on PayZapp, SmartBuy, Telecom, and Utilities. Validity: Unredeemed Cashback points expire after 12 months.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 12,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-18",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Exclusive Benefits: 1% CashBack on retail and online shopping, up to ₹750 per month, for every ₹200 spent. 1 CashBack point on every ₹100 spent on PayZapp, SmartBuy, Telecom, and Utilities. Validity: Unredeemed Cashback points expire after 12 months.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "cashback points",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-19",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Exclusive Benefits: 1% CashBack on retail and online shopping, up to ₹750 per month, for every ₹200 spent. 1 CashBack point on every ₹100 spent on PayZapp, SmartBuy, Telecom, and Utilities. Validity: Unredeemed Cashback points expire after 12 months.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-20",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Gold Debit Card is enabled for Contactless Payments. MyCards: Manage Card Controls like Online Spends, Contactless Transactions; Block/Re-Issue Card; apply for an Add-on Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "MyCards: registration, PIN, online/contactless controls, statements, rewards and blocking/reissue",
+        "NetBanking and Mobile Banking: domestic/international channel limits"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-21",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Gold Debit Card is enabled for Contactless Payments. MyCards: Manage Card Controls like Online Spends, Contactless Transactions; Block/Re-Issue Card; apply for an Add-on Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.personal_accident_cover_inr",
+      "value": 500000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-22",
+      "document_id": "hdfc-gold-debit-card-doc-4",
+      "quotation": "Gold Debit Card: Free Accidental Base Cover ₹5 Lakhs; Accidental Air Insurance Cover International Travel ₹25 lakh. One shopping transaction POS/PG in last 90 days; international air tickets purchased using HDFC Bank Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.air_accident_cover_inr",
+      "value": 2500000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-23",
+      "document_id": "hdfc-gold-debit-card-doc-4",
+      "quotation": "Gold Debit Card: Free Accidental Base Cover ₹5 Lakhs; Accidental Air Insurance Cover International Travel ₹25 lakh. One shopping transaction POS/PG in last 90 days; international air tickets purchased using HDFC Bank Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.insurance_claim_conditions",
+      "value": "At least one POS/PG transaction within preceding 90 days. Domestic air base cover requires ticket purchased with debit card; international air cover requires international ticket purchased with debit card. Nominee/legal heir submits claim documents at branch within one month of death.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-24",
+      "document_id": "hdfc-gold-debit-card-doc-4",
+      "quotation": "Gold Debit Card: Free Accidental Base Cover ₹5 Lakhs; Accidental Air Insurance Cover International Travel ₹25 lakh. One shopping transaction POS/PG in last 90 days; international air tickets purchased using HDFC Bank Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.purchase_protection_inr",
+      "value": 200000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-25",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Insurance: Up to 90 days of fire and burglary protection for items purchased on card up to ₹2 lakh; ₹2 lakh cover on loss of checked baggage.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.baggage_loss_or_delay_inr",
+      "value": 200000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "evidence_id": "hdfc-gold-debit-card-claim-26",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "quotation": "Insurance: Up to 90 days of fire and burglary protection for items purchased on card up to ₹2 lakh; ₹2 lakh cover on loss of checked baggage.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "title": "Gold Debit Card Experience Luxury and Rewards",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "title": "Key Fact Sheet — Debit Cards, as on 4 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-gold-debit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-gold-debit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "title": "Insurance Covers on HDFC Bank Debit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr",
+        "fees_and_charges.reissue_damaged_fee_inr",
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Gold product page https://www.hdfc.bank.in/debit-cards/gold-debit-card retains ₹200 replacement fee, ₹50,000 ATM/day and ₹2.75 lakh shopping limit; dated April 2026 KFS https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf specifies ₹240 replacement from 1 May 2026 and Gold/Platinum limits ₹1 lakh ATM/₹5 lakh POS/Ecom. Dated KFS values recorded with new-account restriction.",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-1",
+        "hdfc-gold-debit-card-doc-2"
+      ]
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Gold page contains a 'Maximise Rewards on Times Points Debit Card' heading. Its linked up-to-5% offer is not treated as a proven Gold reward entitlement.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Current reward point cash conversion value, redemption minimum, exclusions and any lounge entitlement were not established for the phased-out Gold variant.",
+      "document_ids": []
+    },
+    {
+      "paths": [],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Exact effective date of stopped issuance is not disclosed; phased-out status is not cancellation of existing cards.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No GST percentage assumed from the words applicable taxes.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.card_replacement_fee_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.card_replacement_fee_inr\",\"value\":240,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-gold-debit-card-claim-7"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.reissue_damaged_fee_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.reissue_damaged_fee_inr\",\"value\":240,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-gold-debit-card-claim-8"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_pos_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_pos_limit_inr\",\"value\":500000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Withdrawal Limit table: Platinum / Gold Debit Card — POS/E-com (Domestic/International) ₹5 Lacs; ATM ₹1 Lac. First six months ATM capped at ₹0.5 Lakhs/day and ₹10 Lakhs/month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-gold-debit-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_ecom_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_ecom_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_ecom_limit_inr\",\"value\":500000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Withdrawal Limit table: Platinum / Gold Debit Card — POS/E-com (Domestic/International) ₹5 Lacs; ATM ₹1 Lac. First six months ATM capped at ₹0.5 Lakhs/day and ₹10 Lakhs/month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-gold-debit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_atm_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_atm_limit_inr\",\"value\":100000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Withdrawal Limit table: Platinum / Gold Debit Card — POS/E-com (Domestic/International) ₹5 Lacs; ATM ₹1 Lac. First six months ATM capped at ₹0.5 Lakhs/day and ₹10 Lakhs/month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-gold-debit-card-claim-12"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"ATM limit is subject to the first-six-month ₹50,000/day restriction and ₹10 lakh monthly cap; do not interpret the general ₹2 lakh security ceiling as overriding the card-specific ₹1 lakh table.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Withdrawal Limit table and footnote: Platinum / Gold ₹1 Lac; first 6 months ₹0.5 Lakhs per day and ₹10 Lakhs per month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-gold-debit-card-claim-13"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"Product page advertises 1% cashback on retail/online shopping for every ₹200 spent, capped at ₹750 per month; separately 1 cashback point per ₹100 on PayZapp, SmartBuy, Telecom and Utilities. Exact overlap/redemption value not established.\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/gold-debit-card\",\"quote\":\"Exclusive Benefits: 1% CashBack on retail and online shopping, up to ₹750 per month, for every ₹200 spent. 1 CashBack point on every ₹100 spent on PayZapp, SmartBuy, Telecom, and Utilities. Validity: Unredeemed Cashback points expire after 12 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-gold-debit-card-claim-17"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":12,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/gold-debit-card\",\"quote\":\"Exclusive Benefits: 1% CashBack on retail and online shopping, up to ₹750 per month, for every ₹200 spent. 1 CashBack point on every ₹100 spent on PayZapp, SmartBuy, Telecom, and Utilities. Validity: Unredeemed Cashback points expire after 12 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-gold-debit-card-claim-18"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"cashback points\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/gold-debit-card\",\"quote\":\"Exclusive Benefits: 1% CashBack on retail and online shopping, up to ₹750 per month, for every ₹200 spent. 1 CashBack point on every ₹100 spent on PayZapp, SmartBuy, Telecom, and Utilities. Validity: Unredeemed Cashback points expire after 12 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-gold-debit-card-claim-19"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fuel surcharge exception is restricted to HDFC Bank POS machines at government petrol outlets HPCL/IOCL/BPCL; not a universal all-pump waiver. Railway station charge ₹30/ticket plus 1.8%; IRCTC 1.8%. Domestic/foreign ATM charges depend on linked account and managed segment.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Other Charges: Fuel Surcharge would not be applicable ... HDFC Bank swipe machines at government petrol outlets (HPCL/IOCL/BPCL). Railway Stations: ₹30 per ticket +1.8%; IRCTC 1.8%.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-gold-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-gold-debit-card-claim-27"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-1",
+      "paths": [
+        "identity.card_type"
+      ],
+      "topic": "identity.card_type",
+      "reported_value_json": "\"debit\"",
+      "quotation": "Gold Debit Card Experience Luxury and Rewards",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-2",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/gold-debit-card\"",
+      "quotation": "Gold Debit Card Experience Luxury and Rewards",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-3",
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "identity.status",
+      "reported_value_json": "\"phased_out\"",
+      "quotation": "Documents Required: The new issuance of the Gold Debit Card has been stopped. In case of issuance or renewal of your existing Gold Debit Card, you will receive a superior variant \"Platinum Debit Card\".",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-4",
+      "paths": [
+        "identity.successor_card_id"
+      ],
+      "topic": "identity.successor_card_id",
+      "reported_value_json": "\"hdfc-platinum-debit-card\"",
+      "quotation": "Documents Required: The new issuance of the Gold Debit Card has been stopped. In case of issuance or renewal of your existing Gold Debit Card, you will receive a superior variant \"Platinum Debit Card\".",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-5",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "750",
+      "quotation": "Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-6",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-7",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-8",
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "fees_and_charges.reissue_damaged_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-9",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\"",
+      "quotation": "Charges I Annual Fees / Phased-out Variants: Gold Debit Card ₹750 + applicable taxes. Replacement or Reissuance Fee ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-10",
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "reported_value_json": "500000",
+      "quotation": "Withdrawal Limit table: Platinum / Gold Debit Card — POS/E-com (Domestic/International) ₹5 Lacs; ATM ₹1 Lac. First six months ATM capped at ₹0.5 Lakhs/day and ₹10 Lakhs/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-11",
+      "paths": [
+        "limits_and_non_credit_fields.daily_ecom_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_ecom_limit_inr",
+      "reported_value_json": "500000",
+      "quotation": "Withdrawal Limit table: Platinum / Gold Debit Card — POS/E-com (Domestic/International) ₹5 Lacs; ATM ₹1 Lac. First six months ATM capped at ₹0.5 Lakhs/day and ₹10 Lakhs/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-12",
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "reported_value_json": "100000",
+      "quotation": "Withdrawal Limit table: Platinum / Gold Debit Card — POS/E-com (Domestic/International) ₹5 Lacs; ATM ₹1 Lac. First six months ATM capped at ₹0.5 Lakhs/day and ₹10 Lakhs/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-13",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"ATM limit is subject to the first-six-month ₹50,000/day restriction and ₹10 lakh monthly cap; do not interpret the general ₹2 lakh security ceiling as overriding the card-specific ₹1 lakh table.\"]",
+      "quotation": "Withdrawal Limit table and footnote: Platinum / Gold ₹1 Lac; first 6 months ₹0.5 Lakhs per day and ₹10 Lakhs per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-14",
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "fees_and_charges.forex_markup_pct",
+      "reported_value_json": "3.5",
+      "quotation": "Cross-currency mark-up 3.5% + applicable taxes; DCC 1% + taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-15",
+      "paths": [
+        "fees_and_charges.forex_gst_extra"
+      ],
+      "topic": "fees_and_charges.forex_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Cross-currency mark-up 3.5% + applicable taxes; DCC 1% + taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-16",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1",
+      "quotation": "Cross-currency mark-up 3.5% + applicable taxes; DCC 1% + taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-17",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"Product page advertises 1% cashback on retail/online shopping for every ₹200 spent, capped at ₹750 per month; separately 1 cashback point per ₹100 on PayZapp, SmartBuy, Telecom and Utilities. Exact overlap/redemption value not established.\"",
+      "quotation": "Exclusive Benefits: 1% CashBack on retail and online shopping, up to ₹750 per month, for every ₹200 spent. 1 CashBack point on every ₹100 spent on PayZapp, SmartBuy, Telecom, and Utilities. Validity: Unredeemed Cashback points expire after 12 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-18",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "12",
+      "quotation": "Exclusive Benefits: 1% CashBack on retail and online shopping, up to ₹750 per month, for every ₹200 spent. 1 CashBack point on every ₹100 spent on PayZapp, SmartBuy, Telecom, and Utilities. Validity: Unredeemed Cashback points expire after 12 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-19",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"cashback points\"",
+      "quotation": "Exclusive Benefits: 1% CashBack on retail and online shopping, up to ₹750 per month, for every ₹200 spent. 1 CashBack point on every ₹100 spent on PayZapp, SmartBuy, Telecom, and Utilities. Validity: Unredeemed Cashback points expire after 12 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-20",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Gold Debit Card is enabled for Contactless Payments. MyCards: Manage Card Controls like Online Spends, Contactless Transactions; Block/Re-Issue Card; apply for an Add-on Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-21",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"MyCards: registration, PIN, online/contactless controls, statements, rewards and blocking/reissue\",\"NetBanking and Mobile Banking: domestic/international channel limits\"]",
+      "quotation": "Gold Debit Card is enabled for Contactless Payments. MyCards: Manage Card Controls like Online Spends, Contactless Transactions; Block/Re-Issue Card; apply for an Add-on Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-22",
+      "paths": [
+        "insurance_and_protection.personal_accident_cover_inr"
+      ],
+      "topic": "insurance_and_protection.personal_accident_cover_inr",
+      "reported_value_json": "500000",
+      "quotation": "Gold Debit Card: Free Accidental Base Cover ₹5 Lakhs; Accidental Air Insurance Cover International Travel ₹25 lakh. One shopping transaction POS/PG in last 90 days; international air tickets purchased using HDFC Bank Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-23",
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr"
+      ],
+      "topic": "insurance_and_protection.air_accident_cover_inr",
+      "reported_value_json": "2500000",
+      "quotation": "Gold Debit Card: Free Accidental Base Cover ₹5 Lakhs; Accidental Air Insurance Cover International Travel ₹25 lakh. One shopping transaction POS/PG in last 90 days; international air tickets purchased using HDFC Bank Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-24",
+      "paths": [
+        "insurance_and_protection.insurance_claim_conditions"
+      ],
+      "topic": "insurance_and_protection.insurance_claim_conditions",
+      "reported_value_json": "\"At least one POS/PG transaction within preceding 90 days. Domestic air base cover requires ticket purchased with debit card; international air cover requires international ticket purchased with debit card. Nominee/legal heir submits claim documents at branch within one month of death.\"",
+      "quotation": "Gold Debit Card: Free Accidental Base Cover ₹5 Lakhs; Accidental Air Insurance Cover International Travel ₹25 lakh. One shopping transaction POS/PG in last 90 days; international air tickets purchased using HDFC Bank Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-25",
+      "paths": [
+        "insurance_and_protection.purchase_protection_inr"
+      ],
+      "topic": "insurance_and_protection.purchase_protection_inr",
+      "reported_value_json": "200000",
+      "quotation": "Insurance: Up to 90 days of fire and burglary protection for items purchased on card up to ₹2 lakh; ₹2 lakh cover on loss of checked baggage.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-26",
+      "paths": [
+        "insurance_and_protection.baggage_loss_or_delay_inr"
+      ],
+      "topic": "insurance_and_protection.baggage_loss_or_delay_inr",
+      "reported_value_json": "200000",
+      "quotation": "Insurance: Up to 90 days of fire and burglary protection for items purchased on card up to ₹2 lakh; ₹2 lakh cover on loss of checked baggage.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/gold-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-gold-debit-card-claim-27",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fuel surcharge exception is restricted to HDFC Bank POS machines at government petrol outlets HPCL/IOCL/BPCL; not a universal all-pump waiver. Railway station charge ₹30/ticket plus 1.8%; IRCTC 1.8%. Domestic/foreign ATM charges depend on linked account and managed segment.\"]",
+      "quotation": "Other Charges: Fuel Surcharge would not be applicable ... HDFC Bank swipe machines at government petrol outlets (HPCL/IOCL/BPCL). Railway Stations: ₹30 per ticket +1.8%; IRCTC 1.8%.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-gold-debit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    }
+  ]
+}

@@ -32,7 +32,7 @@ export function CardPicker({ cards, label, onPick, filter, exclude = [], placeho
   }, [cards, query, filter, exclude]);
 
   return (
-    <div className="space-y-1.5">
+    <div className="min-w-0 space-y-1.5">
       <Label htmlFor={`${id}-q`}>{label}</Label>
       <div className="relative">
         <SearchIcon
@@ -41,8 +41,12 @@ export function CardPicker({ cards, label, onPick, filter, exclude = [], placeho
         />
         <Input
           id={`${id}-q`}
+          name="card-search"
           type="search"
-          className="pl-9"
+          aria-label={`${label}: search by card or issuer`}
+          aria-describedby={`${id}-status`}
+          aria-controls={matches.length > 0 ? `${id}-results` : undefined}
+          className="min-w-0 pl-9"
           value={query}
           placeholder={cards ? (placeholder ?? 'Type a bank or card name') : 'Loading cards…'}
           disabled={!cards}
@@ -50,19 +54,22 @@ export function CardPicker({ cards, label, onPick, filter, exclude = [], placeho
           autoComplete="off"
         />
       </div>
+      <p id={`${id}-status`} role="status" className="text-xs text-muted-foreground">
+        {!cards ? 'Loading card catalog.' : !query.trim() ? 'Type a bank or card name, then choose a result.' : matches.length === 0 ? 'No matching cards. Try a different bank or card name.' : `Showing ${matches.length} matching ${matches.length === 1 ? 'card' : 'cards'}${matches.length === 8 ? ' (up to 8)' : ''}.`}
+      </p>
       {matches.length > 0 && (
-        <ul className="divide-y rounded-md border" aria-label={`${label} results`}>
+        <ul id={`${id}-results`} className="divide-y rounded-md border" aria-label={`${label} results`}>
           {matches.map((c) => (
             <li key={c.id}>
               <button
                 type="button"
-                className="flex w-full items-center justify-between gap-2 px-3 py-2 text-left text-sm hover:bg-muted"
+                className="flex min-h-11 w-full items-center justify-between gap-2 rounded-sm px-3 py-2 text-left text-sm hover:bg-muted focus-visible:bg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                 onClick={() => {
                   onPick(c);
                   setQuery('');
                 }}
               >
-                <span>
+                <span className="min-w-0 break-words">
                   <span className="font-medium">{c.name}</span>
                   <span className="block text-xs text-muted-foreground">{c.issuerName}</span>
                 </span>

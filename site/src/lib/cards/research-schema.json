@@ -1,0 +1,5942 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oriz.in/money/cards/research-schema.json",
+  "title": "CardRecordV2 — complete card research record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "identity",
+    "fees_and_charges",
+    "limits_and_non_credit_fields",
+    "category_rates",
+    "benefits_catalog",
+    "valuation_model",
+    "rewards",
+    "lounge_access",
+    "lifestyle_and_perks",
+    "insurance_and_protection",
+    "exclusions",
+    "operational_and_friction",
+    "eligibility_and_application",
+    "audit_and_evidence"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.1.0",
+      "type": "string"
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "max_addon_cards",
+        "id",
+        "slug",
+        "variant_group_id",
+        "predecessor_card_id",
+        "successor_card_id",
+        "name",
+        "short_name",
+        "bank_slug",
+        "bank_name",
+        "issuer_type",
+        "card_type",
+        "category_21",
+        "network_tier",
+        "tier",
+        "co_brand_partner",
+        "material",
+        "status",
+        "effective_from",
+        "launch_date",
+        "issuer_last_updated_date",
+        "is_ltf",
+        "is_contactless",
+        "is_virtual_issued",
+        "is_upi_enabled",
+        "is_ncmc_enabled",
+        "is_addon_available",
+        "linked_account_required",
+        "upgrade_candidates",
+        "sub_types",
+        "network",
+        "linked_account_names",
+        "tags",
+        "best_for"
+      ],
+      "properties": {
+        "max_addon_cards": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 1
+        },
+        "variant_group_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "predecessor_card_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "successor_card_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "short_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bank_slug": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bank_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issuer_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "card_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category_21": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "core_credit_entry",
+            "core_credit_mid",
+            "core_credit_premium",
+            "core_credit_super_premium",
+            "ltf_credit",
+            "cashback_credit",
+            "upi_rupay_credit",
+            "travel_airlines_credit",
+            "hotel_loyalty_credit",
+            "fuel_credit",
+            "dining_movies_lifestyle_credit",
+            "cobrand_shopping_credit",
+            "fd_backed_credit",
+            "business_corporate_credit",
+            "charge_card",
+            "rupay_select_debit",
+            "premium_salary_wealth_debit",
+            "govt_kisan_ncmc_debit",
+            "forex_multi_currency",
+            "prepaid_gift_meal",
+            "discontinued_legacy_reference",
+            null
+          ]
+        },
+        "network_tier": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tier": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "co_brand_partner": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "material": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "effective_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "launch_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "issuer_last_updated_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "is_ltf": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "is_contactless": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "is_virtual_issued": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "is_upi_enabled": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "is_ncmc_enabled": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "is_addon_available": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "linked_account_required": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "upgrade_candidates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sub_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "network": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "linked_account_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "best_for": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "fees_and_charges": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "joining_fee_inr",
+        "joining_fee_waiver_spend_inr",
+        "joining_fee_waiver_days",
+        "annual_fee_inr",
+        "annual_fee_waiver_spend_inr",
+        "renewal_benefit_value_inr",
+        "addon_joining_fee_inr",
+        "addon_annual_fee_inr",
+        "card_replacement_fee_inr",
+        "reissue_damaged_fee_inr",
+        "hotlisting_fee_inr",
+        "forex_markup_pct",
+        "dcc_markup_pct",
+        "interest_rate_monthly_pct",
+        "interest_rate_apr_pct",
+        "default_interest_rate_monthly_pct",
+        "interest_free_period_min_days",
+        "interest_free_period_max_days",
+        "missed_mad_extra_penalty_inr",
+        "cash_advance_fee_pct",
+        "cash_advance_min_fee_inr",
+        "cash_advance_interest_monthly_pct",
+        "cash_payment_fee_inr",
+        "overlimit_fee_pct",
+        "overlimit_min_fee_inr",
+        "cheque_bounce_or_autodebit_fee_pct",
+        "cheque_bounce_min_fee_inr",
+        "duplicate_statement_fee_inr",
+        "charge_slip_retrieval_fee_inr",
+        "redemption_fee_inr",
+        "rent_fee_pct",
+        "rent_fee_threshold_inr",
+        "education_fee_pct",
+        "utility_surcharge_pct",
+        "utility_surcharge_threshold_inr",
+        "wallet_load_fee_pct",
+        "wallet_load_threshold_inr",
+        "gaming_fee_pct",
+        "gaming_threshold_inr",
+        "fuel_surcharge_fee_pct",
+        "fuel_surcharge_threshold_inr",
+        "fuel_surcharge_waiver_pct",
+        "fuel_surcharge_min_txn_inr",
+        "fuel_surcharge_max_txn_inr",
+        "fuel_surcharge_monthly_cap_inr",
+        "emi_processing_fee_pct",
+        "emi_min_fee_inr",
+        "emi_foreclosure_fee_pct",
+        "balance_transfer_fee_pct",
+        "gst_rate_pct",
+        "annual_fee_waiver_period",
+        "renewal_benefit_description",
+        "minimum_amount_due_rule",
+        "railway_ticket_surcharge_rule",
+        "joining_fee_gst_extra",
+        "annual_fee_gst_extra",
+        "forex_gst_extra",
+        "education_fee_third_party_only",
+        "fuel_waiver_networks",
+        "late_payment_fee_slabs"
+      ],
+      "properties": {
+        "joining_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "joining_fee_waiver_spend_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "joining_fee_waiver_days": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "annual_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "annual_fee_waiver_spend_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "renewal_benefit_value_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "addon_joining_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "addon_annual_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "card_replacement_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reissue_damaged_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "hotlisting_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "forex_markup_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "dcc_markup_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "interest_rate_monthly_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "interest_rate_apr_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "default_interest_rate_monthly_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "interest_free_period_min_days": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "interest_free_period_max_days": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "missed_mad_extra_penalty_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cash_advance_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "cash_advance_min_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cash_advance_interest_monthly_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "cash_payment_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "overlimit_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "overlimit_min_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cheque_bounce_or_autodebit_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "cheque_bounce_min_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "duplicate_statement_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "charge_slip_retrieval_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "redemption_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "rent_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "rent_fee_threshold_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "education_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "utility_surcharge_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "utility_surcharge_threshold_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "wallet_load_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "wallet_load_threshold_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "gaming_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "gaming_threshold_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fuel_surcharge_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "fuel_surcharge_threshold_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fuel_surcharge_waiver_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "fuel_surcharge_min_txn_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fuel_surcharge_max_txn_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fuel_surcharge_monthly_cap_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "emi_processing_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "emi_min_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "emi_foreclosure_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "balance_transfer_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "gst_rate_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "annual_fee_waiver_period": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "renewal_benefit_description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "minimum_amount_due_rule": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "railway_ticket_surcharge_rule": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "joining_fee_gst_extra": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "annual_fee_gst_extra": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "forex_gst_extra": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "education_fee_third_party_only": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "fuel_waiver_networks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "late_payment_fee_slabs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "min_outstanding_inr",
+              "max_outstanding_inr",
+              "fee_inr",
+              "notes"
+            ],
+            "properties": {
+              "min_outstanding_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "max_outstanding_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "fee_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "min_inclusive": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "max_inclusive": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "fee_rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "fee_rule_id",
+              "fee_kind",
+              "conditions",
+              "threshold_inr",
+              "threshold_operator",
+              "charge_basis",
+              "fee_pct",
+              "flat_fee_inr",
+              "min_fee_inr",
+              "max_fee_inr",
+              "cap_period",
+              "tax_treatment",
+              "tax_rate_pct",
+              "effective_from",
+              "effective_to",
+              "evidence_ids"
+            ],
+            "properties": {
+              "fee_rule_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "fee_kind": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "conditions": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "merchant_names",
+                  "included_mccs",
+                  "excluded_mccs",
+                  "channels",
+                  "requires_issuer_mid_tid_match",
+                  "min_transaction_inr",
+                  "spend_basis",
+                  "exclusions",
+                  "raw_terms"
+                ],
+                "properties": {
+                  "merchant_names": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "included_mccs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[0-9]{4}$"
+                    }
+                  },
+                  "excluded_mccs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[0-9]{4}$"
+                    }
+                  },
+                  "channels": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "requires_issuer_mid_tid_match": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "min_transaction_inr": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "spend_basis": {
+                    "type": [
+                      "object",
+                      "null"
+                    ],
+                    "additionalProperties": false,
+                    "required": [
+                      "date_basis",
+                      "amount_basis"
+                    ],
+                    "properties": {
+                      "date_basis": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "enum": [
+                          "transaction_date",
+                          "settlement_date",
+                          null
+                        ]
+                      },
+                      "amount_basis": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "enum": [
+                          "gross",
+                          "net_of_reversals",
+                          null
+                        ]
+                      }
+                    }
+                  },
+                  "exclusions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "raw_terms": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "threshold_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "threshold_operator": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "gt",
+                  "gte",
+                  "lt",
+                  "lte",
+                  "eq",
+                  null
+                ]
+              },
+              "charge_basis": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "full_transaction",
+                  "amount_above_threshold",
+                  "aggregate_period",
+                  "fixed",
+                  null
+                ]
+              },
+              "fee_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "flat_fee_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "min_fee_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "max_fee_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "cap_period": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "count",
+                  "anchor",
+                  "relative_offset"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "transaction",
+                      "calendar_month",
+                      "statement_cycle",
+                      "calendar_quarter",
+                      "calendar_year",
+                      "membership_year",
+                      "days_from_event"
+                    ]
+                  },
+                  "count": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1
+                  },
+                  "anchor": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "relative_offset": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "tax_treatment": {
+                "type": "string",
+                "enum": [
+                  "included",
+                  "extra",
+                  "exempt",
+                  "unknown"
+                ]
+              },
+              "tax_rate_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "effective_from": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "effective_to": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "limits_and_non_credit_fields": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min_fd_amount_inr",
+        "max_fd_amount_inr",
+        "fd_credit_limit_pct",
+        "min_balance_requirement_inr",
+        "daily_atm_limit_inr",
+        "daily_pos_limit_inr",
+        "daily_ecom_limit_inr",
+        "daily_contactless_limit_inr",
+        "card_load_cap_inr",
+        "reload_fee_pct",
+        "atm_withdrawal_fee_domestic_inr",
+        "atm_withdrawal_fee_intl_inr",
+        "inactivity_fee_inr",
+        "international_usage_allowed",
+        "supported_currencies"
+      ],
+      "properties": {
+        "min_fd_amount_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_fd_amount_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fd_credit_limit_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "min_balance_requirement_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "daily_atm_limit_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "daily_pos_limit_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "daily_ecom_limit_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "daily_contactless_limit_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "card_load_cap_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reload_fee_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "atm_withdrawal_fee_domestic_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "atm_withdrawal_fee_intl_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "inactivity_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "international_usage_allowed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "supported_currencies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "category_rates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "online",
+        "offline",
+        "dining",
+        "travel",
+        "utilities",
+        "fuel",
+        "upi",
+        "forex",
+        "rent",
+        "education"
+      ],
+      "properties": {
+        "online": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reward_pct",
+            "monthly_cap_inr",
+            "notes"
+          ],
+          "properties": {
+            "reward_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "quarterly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "annual_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "min_spend_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_unit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "INR",
+                "points",
+                null
+              ]
+            },
+            "cap_period": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "count",
+                "anchor",
+                "relative_offset"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "transaction",
+                    "calendar_month",
+                    "statement_cycle",
+                    "calendar_quarter",
+                    "calendar_year",
+                    "membership_year",
+                    "days_from_event"
+                  ]
+                },
+                "count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "anchor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "relative_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "offline": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reward_pct",
+            "monthly_cap_inr",
+            "notes"
+          ],
+          "properties": {
+            "reward_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "quarterly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "annual_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "min_spend_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_unit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "INR",
+                "points",
+                null
+              ]
+            },
+            "cap_period": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "count",
+                "anchor",
+                "relative_offset"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "transaction",
+                    "calendar_month",
+                    "statement_cycle",
+                    "calendar_quarter",
+                    "calendar_year",
+                    "membership_year",
+                    "days_from_event"
+                  ]
+                },
+                "count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "anchor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "relative_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "dining": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reward_pct",
+            "monthly_cap_inr",
+            "notes"
+          ],
+          "properties": {
+            "reward_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "quarterly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "annual_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "min_spend_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_unit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "INR",
+                "points",
+                null
+              ]
+            },
+            "cap_period": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "count",
+                "anchor",
+                "relative_offset"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "transaction",
+                    "calendar_month",
+                    "statement_cycle",
+                    "calendar_quarter",
+                    "calendar_year",
+                    "membership_year",
+                    "days_from_event"
+                  ]
+                },
+                "count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "anchor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "relative_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "travel": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reward_pct",
+            "monthly_cap_inr",
+            "notes"
+          ],
+          "properties": {
+            "reward_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "quarterly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "annual_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "min_spend_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_unit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "INR",
+                "points",
+                null
+              ]
+            },
+            "cap_period": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "count",
+                "anchor",
+                "relative_offset"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "transaction",
+                    "calendar_month",
+                    "statement_cycle",
+                    "calendar_quarter",
+                    "calendar_year",
+                    "membership_year",
+                    "days_from_event"
+                  ]
+                },
+                "count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "anchor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "relative_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "utilities": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reward_pct",
+            "monthly_cap_inr",
+            "notes"
+          ],
+          "properties": {
+            "reward_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "quarterly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "annual_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "min_spend_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_unit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "INR",
+                "points",
+                null
+              ]
+            },
+            "cap_period": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "count",
+                "anchor",
+                "relative_offset"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "transaction",
+                    "calendar_month",
+                    "statement_cycle",
+                    "calendar_quarter",
+                    "calendar_year",
+                    "membership_year",
+                    "days_from_event"
+                  ]
+                },
+                "count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "anchor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "relative_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "fuel": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reward_pct",
+            "monthly_cap_inr",
+            "notes"
+          ],
+          "properties": {
+            "reward_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "quarterly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "annual_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "min_spend_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_unit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "INR",
+                "points",
+                null
+              ]
+            },
+            "cap_period": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "count",
+                "anchor",
+                "relative_offset"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "transaction",
+                    "calendar_month",
+                    "statement_cycle",
+                    "calendar_quarter",
+                    "calendar_year",
+                    "membership_year",
+                    "days_from_event"
+                  ]
+                },
+                "count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "anchor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "relative_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "upi": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reward_pct",
+            "monthly_cap_inr",
+            "notes"
+          ],
+          "properties": {
+            "reward_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "quarterly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "annual_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "min_spend_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_unit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "INR",
+                "points",
+                null
+              ]
+            },
+            "cap_period": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "count",
+                "anchor",
+                "relative_offset"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "transaction",
+                    "calendar_month",
+                    "statement_cycle",
+                    "calendar_quarter",
+                    "calendar_year",
+                    "membership_year",
+                    "days_from_event"
+                  ]
+                },
+                "count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "anchor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "relative_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "forex": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reward_pct",
+            "monthly_cap_inr",
+            "notes"
+          ],
+          "properties": {
+            "reward_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "quarterly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "annual_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "min_spend_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_unit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "INR",
+                "points",
+                null
+              ]
+            },
+            "cap_period": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "count",
+                "anchor",
+                "relative_offset"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "transaction",
+                    "calendar_month",
+                    "statement_cycle",
+                    "calendar_quarter",
+                    "calendar_year",
+                    "membership_year",
+                    "days_from_event"
+                  ]
+                },
+                "count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "anchor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "relative_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "rent": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reward_pct",
+            "monthly_cap_inr",
+            "notes"
+          ],
+          "properties": {
+            "reward_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "quarterly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "annual_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "min_spend_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_unit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "INR",
+                "points",
+                null
+              ]
+            },
+            "cap_period": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "count",
+                "anchor",
+                "relative_offset"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "transaction",
+                    "calendar_month",
+                    "statement_cycle",
+                    "calendar_quarter",
+                    "calendar_year",
+                    "membership_year",
+                    "days_from_event"
+                  ]
+                },
+                "count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "anchor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "relative_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "education": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reward_pct",
+            "monthly_cap_inr",
+            "notes"
+          ],
+          "properties": {
+            "reward_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "quarterly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "annual_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "min_spend_inr": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_amount": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reward_cap_unit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "INR",
+                "points",
+                null
+              ]
+            },
+            "cap_period": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "count",
+                "anchor",
+                "relative_offset"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "transaction",
+                    "calendar_month",
+                    "statement_cycle",
+                    "calendar_quarter",
+                    "calendar_year",
+                    "membership_year",
+                    "days_from_event"
+                  ]
+                },
+                "count": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "anchor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "relative_offset": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "benefits_catalog": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "quantity_per_year",
+          "benefit_id",
+          "benefit_name",
+          "category",
+          "effective_from",
+          "unit",
+          "pricing"
+        ],
+        "properties": {
+          "quantity_per_year": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "benefit_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "benefit_name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "category": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "effective_from": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pricing": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "benefit_cost_inr",
+              "spend_required_to_unlock_inr",
+              "low_end_value_inr",
+              "base_case_value_inr",
+              "high_end_value_inr",
+              "resale_haircut_pct",
+              "resale_low_end_inr",
+              "resale_base_case_inr",
+              "resale_high_end_inr",
+              "liquidity_rating",
+              "valuation_confidence",
+              "last_price_check_date",
+              "valuation_assumption",
+              "is_transferable_or_resellable"
+            ],
+            "properties": {
+              "benefit_cost_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "spend_required_to_unlock_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "low_end_value_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "base_case_value_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "high_end_value_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "resale_haircut_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "resale_low_end_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "resale_base_case_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "resale_high_end_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "liquidity_rating": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "valuation_confidence": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "last_price_check_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "valuation_assumption": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "is_transferable_or_resellable": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "value_basis": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "per_unit",
+                  "annual_total",
+                  null
+                ]
+              },
+              "cost_basis": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "per_unit",
+                  "annual_total",
+                  null
+                ]
+              },
+              "utilization_quantity": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "low_end",
+                  "base_case",
+                  "high_end"
+                ],
+                "properties": {
+                  "low_end": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "base_case": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "high_end": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          },
+          "issuer_terms": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "entitlement_quantity",
+              "entitlement_period",
+              "qualifying_spend_inr",
+              "qualifying_period",
+              "spend_basis",
+              "excluded_transaction_types",
+              "choice_group_id",
+              "choice_limit",
+              "prerequisites",
+              "fulfillment",
+              "transfer_allowed",
+              "gifting_allowed",
+              "resale_allowed",
+              "evidence_ids"
+            ],
+            "properties": {
+              "entitlement_quantity": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "entitlement_period": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "count",
+                  "anchor",
+                  "relative_offset"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "transaction",
+                      "calendar_month",
+                      "statement_cycle",
+                      "calendar_quarter",
+                      "calendar_year",
+                      "membership_year",
+                      "days_from_event"
+                    ]
+                  },
+                  "count": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1
+                  },
+                  "anchor": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "relative_offset": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "qualifying_spend_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "qualifying_period": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "count",
+                  "anchor",
+                  "relative_offset"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "transaction",
+                      "calendar_month",
+                      "statement_cycle",
+                      "calendar_quarter",
+                      "calendar_year",
+                      "membership_year",
+                      "days_from_event"
+                    ]
+                  },
+                  "count": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1
+                  },
+                  "anchor": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "relative_offset": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "spend_basis": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "date_basis",
+                  "amount_basis"
+                ],
+                "properties": {
+                  "date_basis": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "enum": [
+                      "transaction_date",
+                      "settlement_date",
+                      null
+                    ]
+                  },
+                  "amount_basis": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "enum": [
+                      "gross",
+                      "net_of_reversals",
+                      null
+                    ]
+                  }
+                }
+              },
+              "excluded_transaction_types": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "choice_group_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "choice_limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1
+              },
+              "prerequisites": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "fulfillment": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "claim_channel",
+                  "delay",
+                  "claim_window",
+                  "usage_validity",
+                  "restrictions"
+                ],
+                "properties": {
+                  "claim_channel": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "delay": {
+                    "type": [
+                      "object",
+                      "null"
+                    ],
+                    "additionalProperties": false,
+                    "required": [
+                      "value",
+                      "unit",
+                      "anchor"
+                    ],
+                    "properties": {
+                      "value": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "minimum": 0
+                      },
+                      "unit": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "enum": [
+                          "days",
+                          "months",
+                          "years",
+                          null
+                        ]
+                      },
+                      "anchor": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    }
+                  },
+                  "claim_window": {
+                    "type": [
+                      "object",
+                      "null"
+                    ],
+                    "additionalProperties": false,
+                    "required": [
+                      "value",
+                      "unit",
+                      "anchor"
+                    ],
+                    "properties": {
+                      "value": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "minimum": 0
+                      },
+                      "unit": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "enum": [
+                          "days",
+                          "months",
+                          "years",
+                          null
+                        ]
+                      },
+                      "anchor": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    }
+                  },
+                  "usage_validity": {
+                    "type": [
+                      "object",
+                      "null"
+                    ],
+                    "additionalProperties": false,
+                    "required": [
+                      "value",
+                      "unit",
+                      "anchor"
+                    ],
+                    "properties": {
+                      "value": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "minimum": 0
+                      },
+                      "unit": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "enum": [
+                          "days",
+                          "months",
+                          "years",
+                          null
+                        ]
+                      },
+                      "anchor": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    }
+                  },
+                  "restrictions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "transfer_allowed": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "gifting_allowed": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "resale_allowed": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "applicability": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "first_year",
+              "renewal",
+              "recurring",
+              null
+            ]
+          }
+        }
+      }
+    },
+    "valuation_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gst_pct",
+        "gross_fee_inr",
+        "fee_with_gst_inr",
+        "resale_haircut_pct",
+        "resale_notes",
+        "scenarios"
+      ],
+      "properties": {
+        "gst_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "gross_fee_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fee_with_gst_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "resale_haircut_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "resale_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scenarios": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "low_end",
+            "base_case",
+            "high_end"
+          ],
+          "properties": {
+            "low_end": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "assumed_annual_spend_inr",
+                "net_fee_paid_inr",
+                "benefit_direct_cost_inr",
+                "rewards_value_inr",
+                "perks_and_milestones_value_inr",
+                "gross_benefit_value_inr",
+                "resale_value_inr",
+                "net_benefit_inr",
+                "net_resale_benefit_inr",
+                "fee_waived"
+              ],
+              "properties": {
+                "assumed_annual_spend_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "net_fee_paid_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "benefit_direct_cost_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "rewards_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "perks_and_milestones_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "gross_benefit_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "resale_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "net_benefit_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "net_resale_benefit_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "fee_waived": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "period": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "first_year",
+                    "renewal",
+                    null
+                  ]
+                },
+                "resale_benefit_direct_cost_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              }
+            },
+            "base_case": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "assumed_annual_spend_inr",
+                "net_fee_paid_inr",
+                "benefit_direct_cost_inr",
+                "rewards_value_inr",
+                "perks_and_milestones_value_inr",
+                "gross_benefit_value_inr",
+                "resale_value_inr",
+                "net_benefit_inr",
+                "net_resale_benefit_inr",
+                "fee_waived"
+              ],
+              "properties": {
+                "assumed_annual_spend_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "net_fee_paid_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "benefit_direct_cost_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "rewards_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "perks_and_milestones_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "gross_benefit_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "resale_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "net_benefit_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "net_resale_benefit_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "fee_waived": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "period": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "first_year",
+                    "renewal",
+                    null
+                  ]
+                },
+                "resale_benefit_direct_cost_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              }
+            },
+            "high_end": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "assumed_annual_spend_inr",
+                "net_fee_paid_inr",
+                "benefit_direct_cost_inr",
+                "rewards_value_inr",
+                "perks_and_milestones_value_inr",
+                "gross_benefit_value_inr",
+                "resale_value_inr",
+                "net_benefit_inr",
+                "net_resale_benefit_inr",
+                "fee_waived"
+              ],
+              "properties": {
+                "assumed_annual_spend_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "net_fee_paid_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "benefit_direct_cost_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "rewards_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "perks_and_milestones_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "gross_benefit_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "resale_value_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "net_benefit_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "net_resale_benefit_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "fee_waived": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "period": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "first_year",
+                    "renewal",
+                    null
+                  ]
+                },
+                "resale_benefit_direct_cost_inr": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "assumption_id",
+              "target_path",
+              "value",
+              "unit",
+              "rationale",
+              "basis",
+              "checked_at"
+            ],
+            "properties": {
+              "assumption_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "target_path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "value": {
+                "type": [
+                  "number",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "unit": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "basis": {
+                "type": "string",
+                "enum": [
+                  "editorial_scenario",
+                  "user_hypothetical"
+                ]
+              },
+              "checked_at": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "period": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "count",
+                  "anchor",
+                  "relative_offset"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "transaction",
+                      "calendar_month",
+                      "statement_cycle",
+                      "calendar_quarter",
+                      "calendar_year",
+                      "membership_year",
+                      "days_from_event"
+                    ]
+                  },
+                  "count": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1
+                  },
+                  "anchor": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "relative_offset": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "scenario": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "low_end",
+                  "base_case",
+                  "high_end",
+                  null
+                ]
+              }
+            }
+          }
+        },
+        "calculation_details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "output_path",
+              "status",
+              "input_paths",
+              "assumption_ids",
+              "rule_ids",
+              "formula_description",
+              "calculator_version",
+              "warnings"
+            ],
+            "properties": {
+              "output_path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "computed",
+                  "unsupported",
+                  "unknown"
+                ]
+              },
+              "input_paths": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "assumption_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rule_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "formula_description": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "calculator_version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "base_earn_points",
+        "base_earn_spend_unit_inr",
+        "base_reward_pct",
+        "upi_reward_pct",
+        "best_redemption_value_inr",
+        "statement_credit_value_inr",
+        "points_expiry_months",
+        "reward_type",
+        "unit_name",
+        "base_earn_raw",
+        "upi_earn_rate_raw",
+        "auto_credit_to_statement",
+        "accelerated_rules",
+        "redemption_options",
+        "transfer_partners"
+      ],
+      "properties": {
+        "base_earn_points": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "base_earn_spend_unit_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "base_reward_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "upi_reward_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "best_redemption_value_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "statement_credit_value_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "points_expiry_months": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reward_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unit_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "base_earn_raw": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "upi_earn_rate_raw": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "auto_credit_to_statement": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "accelerated_rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "reward_pct",
+              "spend_min_inr",
+              "spend_max_inr",
+              "monthly_cap_inr",
+              "category",
+              "earn_rate_raw",
+              "period",
+              "conditions"
+            ],
+            "properties": {
+              "reward_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "spend_min_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "spend_max_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "monthly_cap_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "earn_rate_raw": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "period": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "conditions": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "merchant_or_category": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "mccs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[0-9]{4}$"
+                }
+              },
+              "reward_cap_amount": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "reward_cap_unit": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "INR",
+                  "points",
+                  null
+                ]
+              },
+              "quarterly_cap_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "annual_cap_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "cap_period": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "count",
+                  "anchor",
+                  "relative_offset"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "transaction",
+                      "calendar_month",
+                      "statement_cycle",
+                      "calendar_quarter",
+                      "calendar_year",
+                      "membership_year",
+                      "days_from_event"
+                    ]
+                  },
+                  "count": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1
+                  },
+                  "anchor": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "relative_offset": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "min_transaction_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "redemption_options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "value_per_point_inr",
+              "min_points",
+              "fee_inr",
+              "method",
+              "notes"
+            ],
+            "properties": {
+              "value_per_point_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "min_points": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "fee_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "method": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "effective_from": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "effective_to": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "channel": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "cap_amount": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "cap_unit": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "INR",
+                  "points",
+                  "visits",
+                  "vouchers",
+                  null
+                ]
+              },
+              "cap_period": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "count",
+                  "anchor",
+                  "relative_offset"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "transaction",
+                      "calendar_month",
+                      "statement_cycle",
+                      "calendar_quarter",
+                      "calendar_year",
+                      "membership_year",
+                      "days_from_event"
+                    ]
+                  },
+                  "count": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1
+                  },
+                  "anchor": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "relative_offset": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "redemption_share_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "tax_treatment": {
+                "type": "string",
+                "enum": [
+                  "included",
+                  "extra",
+                  "exempt",
+                  "unknown"
+                ]
+              },
+              "tax_rate_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "monthly_max_points": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "option_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "monthly_max_redemption_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "transfer_partners": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "points_from",
+              "points_to",
+              "fee_inr",
+              "partner",
+              "ratio_raw",
+              "notes"
+            ],
+            "properties": {
+              "points_from": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "points_to": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "fee_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "partner": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "ratio_raw": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "effective_from": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "effective_to": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "channel": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "cap_amount": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "cap_unit": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "INR",
+                  "points",
+                  "visits",
+                  "vouchers",
+                  null
+                ]
+              },
+              "cap_period": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "count",
+                  "anchor",
+                  "relative_offset"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "transaction",
+                      "calendar_month",
+                      "statement_cycle",
+                      "calendar_quarter",
+                      "calendar_year",
+                      "membership_year",
+                      "days_from_event"
+                    ]
+                  },
+                  "count": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1
+                  },
+                  "anchor": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "relative_offset": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "redemption_share_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "tax_treatment": {
+                "type": "string",
+                "enum": [
+                  "included",
+                  "extra",
+                  "exempt",
+                  "unknown"
+                ]
+              },
+              "tax_rate_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "monthly_max_points": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "transfer_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "destination_unit": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "ratio_kind": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "exact",
+                  "up_to",
+                  null
+                ]
+              },
+              "min_source_points": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "increment_source_points": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "max_source_points": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "beneficiary_restriction": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "processing_time_raw": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "monthly_max_redemption_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "earning_rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "rule_id",
+              "rate_kind",
+              "earn_points",
+              "earn_spend_unit_inr",
+              "reward_pct",
+              "conditions",
+              "cap_group_ids",
+              "evidence_ids"
+            ],
+            "properties": {
+              "rule_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "rate_kind": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "total",
+                  "base",
+                  "incremental",
+                  null
+                ]
+              },
+              "earn_points": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "earn_spend_unit_inr": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "reward_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "conditions": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "merchant_names",
+                  "included_mccs",
+                  "excluded_mccs",
+                  "channels",
+                  "requires_issuer_mid_tid_match",
+                  "min_transaction_inr",
+                  "spend_basis",
+                  "exclusions",
+                  "raw_terms"
+                ],
+                "properties": {
+                  "merchant_names": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "included_mccs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[0-9]{4}$"
+                    }
+                  },
+                  "excluded_mccs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[0-9]{4}$"
+                    }
+                  },
+                  "channels": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "requires_issuer_mid_tid_match": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "min_transaction_inr": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "spend_basis": {
+                    "type": [
+                      "object",
+                      "null"
+                    ],
+                    "additionalProperties": false,
+                    "required": [
+                      "date_basis",
+                      "amount_basis"
+                    ],
+                    "properties": {
+                      "date_basis": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "enum": [
+                          "transaction_date",
+                          "settlement_date",
+                          null
+                        ]
+                      },
+                      "amount_basis": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "enum": [
+                          "gross",
+                          "net_of_reversals",
+                          null
+                        ]
+                      }
+                    }
+                  },
+                  "exclusions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "raw_terms": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "cap_group_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "cap_groups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "cap_group_id",
+              "amount",
+              "unit",
+              "period",
+              "applies_to_rule_ids",
+              "component",
+              "parent_cap_group_id",
+              "evidence_ids"
+            ],
+            "properties": {
+              "cap_group_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "amount": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "unit": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "INR",
+                  "points",
+                  "visits",
+                  "vouchers",
+                  null
+                ]
+              },
+              "period": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "count",
+                  "anchor",
+                  "relative_offset"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "transaction",
+                      "calendar_month",
+                      "statement_cycle",
+                      "calendar_quarter",
+                      "calendar_year",
+                      "membership_year",
+                      "days_from_event"
+                    ]
+                  },
+                  "count": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1
+                  },
+                  "anchor": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "relative_offset": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "applies_to_rule_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "component": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "total",
+                  "base",
+                  "incremental",
+                  null
+                ]
+              },
+              "parent_cap_group_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "lounge_access": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "domestic_airport",
+        "international_airport",
+        "railway"
+      ],
+      "properties": {
+        "domestic_airport": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visits_count",
+            "spend_condition_inr",
+            "spend_condition_cycles",
+            "guest_visits_count",
+            "validation_charge_inr",
+            "period",
+            "network_program",
+            "spend_condition_period",
+            "lounge_list_url",
+            "enabled",
+            "visits_unlimited",
+            "addon_eligible"
+          ],
+          "properties": {
+            "visits_count": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "spend_condition_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "spend_condition_cycles": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "guest_visits_count": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "validation_charge_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "period": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "network_program": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "spend_condition_period": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "lounge_list_url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "enabled": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "visits_unlimited": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "addon_eligible": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "spend_condition_cycles_label": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "international_airport": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visits_count",
+            "spend_condition_inr",
+            "guest_visits_count",
+            "guest_visit_fee_usd",
+            "period",
+            "network_program",
+            "spend_condition_period",
+            "lounge_list_url",
+            "enabled",
+            "visits_unlimited",
+            "priority_pass_fee_waived",
+            "addon_eligible",
+            "domestic_use_allowed"
+          ],
+          "properties": {
+            "visits_count": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "spend_condition_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "guest_visits_count": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "guest_visit_fee_usd": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "period": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "network_program": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "spend_condition_period": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "lounge_list_url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "enabled": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "visits_unlimited": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "priority_pass_fee_waived": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "addon_eligible": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "domestic_use_allowed": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        },
+        "railway": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visits_count",
+            "spend_condition_inr",
+            "period",
+            "spend_condition_period",
+            "lounge_list_url",
+            "enabled"
+          ],
+          "properties": {
+            "visits_count": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "spend_condition_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "period": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "spend_condition_period": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "lounge_list_url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "enabled": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "lifestyle_and_perks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "golf",
+        "movies",
+        "dining",
+        "rupay_select_and_wellness"
+      ],
+      "properties": {
+        "golf": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "rounds_or_lessons_per_month",
+            "spend_condition_inr",
+            "spend_condition_period",
+            "notes",
+            "enabled"
+          ],
+          "properties": {
+            "rounds_or_lessons_per_month": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "spend_condition_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "spend_condition_period": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "enabled": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        },
+        "movies": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "max_discount_inr",
+            "uses_per_month",
+            "min_tickets",
+            "spend_condition_inr",
+            "platform",
+            "offer_type",
+            "spend_condition_period",
+            "enabled"
+          ],
+          "properties": {
+            "max_discount_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "uses_per_month": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "min_tickets": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "spend_condition_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "platform": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "offer_type": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "spend_condition_period": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "enabled": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        },
+        "dining": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "discount_pct",
+            "monthly_cap_inr",
+            "min_bill_inr",
+            "program",
+            "notes",
+            "enabled"
+          ],
+          "properties": {
+            "discount_pct": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monthly_cap_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "min_bill_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "program": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "enabled": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        },
+        "rupay_select_and_wellness": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "spa_sessions",
+            "gym_membership",
+            "health_checkup",
+            "pharmacy_vouchers",
+            "ott_memberships",
+            "cab_vouchers",
+            "concierge_24x7",
+            "airport_meet_and_greet",
+            "roadside_assistance"
+          ],
+          "properties": {
+            "spa_sessions": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "gym_membership": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "health_checkup": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "pharmacy_vouchers": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "ott_memberships": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "cab_vouchers": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "concierge_24x7": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "airport_meet_and_greet": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "roadside_assistance": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "ott_membership_names": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "insurance_and_protection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "air_accident_cover_inr",
+        "personal_accident_cover_inr",
+        "lost_card_cover_inr",
+        "purchase_protection_inr",
+        "baggage_loss_or_delay_inr",
+        "flight_delay_cover_inr",
+        "trip_cancellation_inr",
+        "medical_emergency_cover_inr",
+        "insurance_claim_conditions",
+        "zero_liability_cover"
+      ],
+      "properties": {
+        "air_accident_cover_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "personal_accident_cover_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "lost_card_cover_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "purchase_protection_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "baggage_loss_or_delay_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "flight_delay_cover_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "trip_cancellation_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "medical_emergency_cover_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "insurance_claim_conditions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "zero_liability_cover": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    },
+    "exclusions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "no_reward_categories",
+        "no_reward_mccs",
+        "no_milestone_categories",
+        "no_fee_waiver_categories",
+        "no_lounge_spend_categories",
+        "excluded_merchants"
+      ],
+      "properties": {
+        "no_reward_categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "no_reward_mccs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "no_milestone_categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "no_fee_waiver_categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "no_lounge_spend_categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "excluded_merchants": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "exclusion_id",
+              "scope",
+              "applies_to_rule_ids",
+              "mccs",
+              "merchant_names",
+              "channels",
+              "transaction_types",
+              "effective_from",
+              "effective_to",
+              "evidence_ids",
+              "raw_terms"
+            ],
+            "properties": {
+              "exclusion_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "scope": {
+                "type": "string",
+                "enum": [
+                  "reward",
+                  "milestone",
+                  "fee_waiver",
+                  "lounge"
+                ]
+              },
+              "applies_to_rule_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "mccs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[0-9]{4}$"
+                }
+              },
+              "merchant_names": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "channels": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "transaction_types": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "effective_from": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "effective_to": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "raw_terms": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "operational_and_friction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cooling_off_period_days",
+        "co_brand_lock_in_risk",
+        "max_cards_per_bank_rule",
+        "lounge_redemption_method",
+        "perk_booking_lead_time_notes",
+        "nodal_or_ombudsman_url",
+        "customer_care_phone",
+        "card_art_path",
+        "bank_logo_slug",
+        "instant_freeze_supported",
+        "virtual_card_supported",
+        "billing_date_change_supported",
+        "addon_shares_caps_and_lounge",
+        "app_channel_controls",
+        "payment_rails_supported"
+      ],
+      "properties": {
+        "cooling_off_period_days": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "co_brand_lock_in_risk": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "max_cards_per_bank_rule": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lounge_redemption_method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "perk_booking_lead_time_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "nodal_or_ombudsman_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "customer_care_phone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "card_art_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bank_logo_slug": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "instant_freeze_supported": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "virtual_card_supported": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "billing_date_change_supported": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "addon_shares_caps_and_lounge": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "app_channel_controls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "payment_rails_supported": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "app_channel_controls_available": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    },
+    "eligibility_and_application": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min_age_salaried",
+        "max_age_salaried",
+        "min_age_self_employed",
+        "max_age_self_employed",
+        "min_income_salaried_monthly_inr",
+        "min_income_salaried_annual_inr",
+        "min_income_self_employed_itr_inr",
+        "min_cibil_recommended",
+        "existing_card_rules",
+        "official_apply_url",
+        "income_disclosed",
+        "indian_citizen_only",
+        "nri_eligible",
+        "employment_types",
+        "city_or_pincode_restrictions",
+        "required_documents"
+      ],
+      "properties": {
+        "min_age_salaried": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_age_salaried": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "min_age_self_employed": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_age_self_employed": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "min_income_salaried_monthly_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "min_income_salaried_annual_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "min_income_self_employed_itr_inr": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "min_cibil_recommended": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "existing_card_rules": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "official_apply_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "income_disclosed": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "indian_citizen_only": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "nri_eligible": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "employment_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "city_or_pincode_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "required_documents": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "audit_and_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "null_fields_count",
+        "confidence_score",
+        "official_product_url",
+        "mitc_kfs_pdf_url",
+        "reward_terms_url",
+        "lounge_terms_url",
+        "co_brand_url",
+        "last_verified",
+        "verified_by",
+        "pros",
+        "cons",
+        "notes",
+        "devaluation_history"
+      ],
+      "properties": {
+        "null_fields_count": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "confidence_score": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "official_product_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mitc_kfs_pdf_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reward_terms_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lounge_terms_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "co_brand_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_verified": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "verified_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pros": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "devaluation_history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "date",
+              "description",
+              "source_url"
+            ],
+            "properties": {
+              "date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "description": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "field_evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "path",
+              "source_url",
+              "checked_at",
+              "source_kind",
+              "note"
+            ],
+            "properties": {
+              "path": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "checked_at": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "source_kind": {
+                "enum": [
+                  "official",
+                  "legacy"
+                ],
+                "type": "string"
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "document_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "quotation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "locator": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "effective_from": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "effective_to": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "supported",
+                  "conflicting",
+                  "superseded"
+                ]
+              },
+              "reported_value_json": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "legacy_provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "origin",
+            "last_verified",
+            "confidence",
+            "filled_from_legacy",
+            "sources"
+          ],
+          "properties": {
+            "origin": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "last_verified": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date"
+            },
+            "confidence": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "filled_from_legacy": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "documents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "document_id",
+              "url",
+              "title",
+              "kind",
+              "published_on",
+              "effective_from",
+              "effective_to",
+              "checked_at"
+            ],
+            "properties": {
+              "document_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "url": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "product",
+                  "mitc",
+                  "reward_terms",
+                  "benefit_terms",
+                  "change_notice",
+                  "other"
+                ]
+              },
+              "published_on": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "effective_from": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "effective_to": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "checked_at": {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              }
+            }
+          }
+        },
+        "research_gaps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "paths",
+              "topic",
+              "status",
+              "reason",
+              "document_ids"
+            ],
+            "properties": {
+              "paths": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "topic": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "not_reviewed",
+                  "unavailable",
+                  "not_disclosed",
+                  "conflicting",
+                  "calculation_unsupported"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "document_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "sourced_claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "claim_id",
+              "paths",
+              "topic",
+              "reported_value_json",
+              "source_url",
+              "checked_at",
+              "quotation",
+              "locator",
+              "document_id",
+              "effective_from",
+              "effective_to",
+              "status",
+              "reason"
+            ],
+            "properties": {
+              "claim_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "paths": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "topic": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_url": {
+                "type": "string",
+                "minLength": 1
+              },
+              "checked_at": {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              },
+              "quotation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "locator": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "document_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "effective_from": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "effective_to": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "supported",
+                  "conflicting",
+                  "superseded",
+                  "unmapped"
+                ]
+              },
+              "reason": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "reported_value_json": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

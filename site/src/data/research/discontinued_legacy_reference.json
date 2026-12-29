@@ -1,0 +1,22 @@
+{
+  "cardId": "american-express-jet-airways-platinum-credit-card",
+  "category": "discontinued_legacy_reference",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://www.americanexpress.com/in/sitemap/personal.html", "title": "American Express India — Personal Sitemap" },
+    { "url": "https://www.americanexpress.com/in/credit-cards/jet-airways-platinum-credit-card/", "title": "American Express — legacy Jet Airways Platinum Credit Card URL (product content unresolved)" }
+  ],
+  "evidence": [
+    { "path": "identity.name", "value": "American Express Jet Airways Platinum Credit Card", "sourceUrl": "https://www.americanexpress.com/in/sitemap/personal.html" },
+    { "path": "identity.card_type", "value": "credit", "sourceUrl": "https://www.americanexpress.com/in/sitemap/personal.html" },
+    { "path": "identity.co_brand_partner", "value": "Jet Airways", "sourceUrl": "https://www.americanexpress.com/in/sitemap/personal.html" },
+    { "path": "audit_and_evidence.official_product_url", "value": "https://www.americanexpress.com/in/credit-cards/jet-airways-platinum-credit-card/", "sourceUrl": "https://www.americanexpress.com/in/sitemap/personal.html" }
+  ],
+  "notes": [
+    "UNRESOLVED: no official card-closure or discontinuation notice was established in this check. The category is an editorial legacy-reference placement, not a verified discontinued-status claim.",
+    "The issuer's personal sitemap still names and links the American Express Jet Airways Platinum Credit Card. This confirms an official issuer reference to that product name, but not present availability or historical closure dates.",
+    "The linked product URL returned generic American Express navigation/footer content without card-specific terms in the readable response. An empty product shell alone does not prove discontinuation.",
+    "The original catalog's discontinued label is retained only as legacy provenance; no identity.status, closure date, successor or launch date is asserted by this overlay.",
+    "Current and historical fees, earn rates, airline conversion rights, lounge access, insurance, transferability, resale prices and scenario valuations remain unknown. Do not present this entry as an available application or use current American Express product terms as its terms."
+  ]
+}

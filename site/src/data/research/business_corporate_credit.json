@@ -1,0 +1,39 @@
+{
+  "cardId": "sbi-card-corporate-purchase-card",
+  "category": "business_corporate_credit",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page", "title": "SBI Corporate Purchase Card product and fees" },
+    { "url": "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page", "title": "SBI Card corporate MITC directory (separate liability variants)" },
+    { "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-condition-corporate/corporate-liability-MITC.pdf", "title": "SBI Corporate Card MITC for corporate-liability customers, March 2026 terms" }
+  ],
+  "evidence": [
+    { "path": "audit_and_evidence.official_product_url", "value": "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page", "sourceUrl": "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page" },
+    { "path": "audit_and_evidence.mitc_kfs_pdf_url", "value": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-condition-corporate/corporate-liability-MITC.pdf", "sourceUrl": "https://www.sbicard.com/en/corporate-most-important-terms-and-conditions.page" },
+    { "path": "fees_and_charges.joining_fee_inr", "value": 0, "sourceUrl": "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page" },
+    { "path": "fees_and_charges.annual_fee_inr", "value": 0, "sourceUrl": "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page" },
+    { "path": "fees_and_charges.interest_free_period_min_days", "value": 20, "sourceUrl": "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page" },
+    { "path": "fees_and_charges.interest_free_period_max_days", "value": 50, "sourceUrl": "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page" },
+    { "path": "fees_and_charges.minimum_amount_due_rule", "value": "Total outstanding dues payable in full; corporate-liability MITC states no revolving credit facility. Interest-free period applies only to retail purchases if previous month's outstanding is paid in full, not cash advances.", "sourceUrl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-condition-corporate/corporate-liability-MITC.pdf" },
+    { "path": "fees_and_charges.cash_payment_fee_inr", "value": 100, "sourceUrl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-condition-corporate/corporate-liability-MITC.pdf" },
+    { "path": "fees_and_charges.duplicate_statement_fee_inr", "value": 0, "sourceUrl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-condition-corporate/corporate-liability-MITC.pdf" },
+    { "path": "fees_and_charges.gst_rate_pct", "value": 18, "sourceUrl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-condition-corporate/corporate-liability-MITC.pdf" },
+    { "path": "fees_and_charges.late_payment_fee_slabs", "value": [
+      { "min_outstanding_inr": 0, "max_outstanding_inr": 200, "fee_inr": 0, "notes": "Outstanding amount due INR0 through INR200; corporate-liability MITC." },
+      { "min_outstanding_inr": 200, "max_outstanding_inr": 500, "fee_inr": 100, "notes": "Strictly greater than INR200 and up to INR500; corporate-liability MITC." },
+      { "min_outstanding_inr": 500, "max_outstanding_inr": 1000, "fee_inr": 400, "notes": "Strictly greater than INR500 and up to INR1,000; corporate-liability MITC." },
+      { "min_outstanding_inr": 1000, "max_outstanding_inr": 10000, "fee_inr": 500, "notes": "Strictly greater than INR1,000 and up to INR10,000; corporate-liability MITC." },
+      { "min_outstanding_inr": 10000, "max_outstanding_inr": null, "fee_inr": 750, "notes": "Strictly greater than INR10,000; corporate-liability MITC." }
+    ], "sourceUrl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-condition-corporate/corporate-liability-MITC.pdf" },
+    { "path": "operational_and_friction.app_channel_controls", "value": ["Corporate web interface for category spend controls and expense analysis", "Daily, weekly or monthly spending limits on selected merchant categories", "Visa Intellilink expense reports and event email alerts"], "sourceUrl": "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page" },
+    { "path": "operational_and_friction.customer_care_phone", "value": "1860 180 1290 / 39 02 02 02 (prefix local STD code)", "sourceUrl": "https://www.sbicard.com/en/corporate/credit-cards/corporate-purchase-cards/sbi-corporate-purchase-card.page" }
+  ],
+  "notes": [
+    "Business/corporate is an editorial classification. The issuer separates corporate-liability and individual-liability MITCs. This overlay cites corporate-liability terms, not a claim that every account has that liability arrangement.",
+    "Product publishes nil joining/annual fees. MITC says corporate/cardholder/offer-specific fees and a separate corporate agreement or addendum can override standard charges; confirm the issued agreement. No universal lifetime-free flag is inferred.",
+    "Finance charges are dynamic, up to 3.35% per month / 40.2% per annum; forex markup up to 3.5%. Upper bounds are not recorded as exact rates.",
+    "Conflict: undated product page quotes up to INR450 ATM-fee amounts and INR450 payment-dishonor minimum; corporate-liability MITC (March 2026) quotes up to INR500 ATM amounts and INR350 dishonor minimum. These unresolved numeric fields remain unknown rather than blending documents.",
+    "Corporate-liability MITC explicitly treats the product as a charge card without revolving credit, but the existing catalog card type/issuer ID is not rewritten. Pay the full total due.",
+    "Product mentions employee-fraud fidelity insurance without a verified numeric cover. No insurance cash value, generic retail rewards, lounge entitlement or benefit transfer/resale permission is inferred. Unlisted fields remain unknown."
+  ]
+}

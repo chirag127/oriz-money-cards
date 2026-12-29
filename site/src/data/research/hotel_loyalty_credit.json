@@ -1,0 +1,98 @@
+{
+  "cardId": "hdfc-marriott-bonvoy-credit-card",
+  "category": "hotel_loyalty_credit",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card", "title": "Marriott Bonvoy HDFC Bank Credit Card product page" },
+    { "url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/fees-and-charges", "title": "Marriott Bonvoy HDFC Bank Credit Card fees and charges" },
+    { "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf", "title": "Marriott Bonvoy card terms, published 2026-10-19" }
+  ],
+  "evidence": [
+    { "path": "audit_and_evidence.official_product_url", "value": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card", "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card" },
+    { "path": "audit_and_evidence.reward_terms_url", "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf", "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card" },
+    { "path": "identity.co_brand_partner", "value": "Marriott Bonvoy", "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card" },
+    { "path": "identity.is_contactless", "value": true, "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card" },
+    { "path": "fees_and_charges.joining_fee_inr", "value": 3000, "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/fees-and-charges" },
+    { "path": "fees_and_charges.annual_fee_inr", "value": 3000, "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/fees-and-charges" },
+    { "path": "fees_and_charges.renewal_benefit_description", "value": "One Free Night Award each subsequent anniversary year, within 6 weeks after fee levy, valid 12 months, redemption up to 15,000 Marriott Bonvoy Points; primary cardmember only, not transferable, not redeemable for cash or points.", "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "fees_and_charges.interest_free_period_max_days", "value": 50, "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card" },
+    { "path": "rewards.reward_type", "value": "Hotel loyalty points", "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "rewards.unit_name", "value": "Marriott Bonvoy Point", "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "rewards.base_earn_points", "value": 2, "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "rewards.base_earn_spend_unit_inr", "value": 150, "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "rewards.base_earn_raw", "value": "2 Marriott Bonvoy Points per INR150 on other eligible non-EMI spend. Groceries earn only up to INR150,000 spend per month (maximum 2,000 points); no grocery points above that monthly threshold. Points automatically transfer to the primary member's Marriott account after each billing cycle; allow up to 12 weeks. No cash conversion rate is established.", "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "rewards.accelerated_rules", "value": [
+      { "category": "Participating Marriott Bonvoy properties and Marriott-owned/managed retail", "earn_rate_raw": "8 points per INR150 up to INR1,000,000 monthly spend; 2 points per INR150 thereafter", "reward_pct": null, "spend_min_inr": null, "spend_max_inr": 1000000, "monthly_cap_inr": null, "period": "month", "conditions": "Eligible non-EMI direct charges only; excludes Homes & Villas. Third-party-operated outlets and third-party services do not qualify for 8-point earning. Monthly thresholds reset to zero." },
+      { "category": "Travel, dining and entertainment", "earn_rate_raw": "4 points per INR150 up to INR500,000 monthly spend; 2 points per INR150 thereafter", "reward_pct": null, "spend_min_inr": null, "spend_max_inr": 500000, "monthly_cap_inr": null, "period": "month", "conditions": "Eligible non-EMI MCC-defined categories; does not stack with 8-point Marriott earning. Monthly thresholds reset to zero." }
+    ], "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "exclusions.no_reward_categories", "value": ["EMI payments", "Online gaming", "Fuel", "Wallet loads", "Gift/prepaid card loads and voucher purchases", "Cash advances", "Outstanding-balance payments", "Card fees and charges", "Government transactions", "Rent"], "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "lounge_access.domestic_airport.enabled", "value": true, "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "lounge_access.domestic_airport.visits_count", "value": 12, "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "lounge_access.domestic_airport.period", "value": "year; lounges within India, including international terminals", "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "lounge_access.domestic_airport.addon_eligible", "value": true, "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "lounge_access.international_airport.enabled", "value": true, "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "lounge_access.international_airport.visits_count", "value": 12, "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "lounge_access.international_airport.period", "value": "year; lounges outside India", "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "lounge_access.international_airport.addon_eligible", "value": true, "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" },
+    { "path": "lifestyle_and_perks.golf.enabled", "value": true, "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card" },
+    { "path": "lifestyle_and_perks.golf.notes", "value": "2 lessons per quarter at selected Indian driving ranges and 2 golf-course accesses per quarter at selected Indian/international courses; minimum 30-minute lessons. Not converted to a monthly quota; detailed booking conditions apply.", "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card" },
+    { "path": "benefits_catalog", "value": [
+      {
+        "benefit_id": "marriott-annual-free-night", "benefit_name": "Welcome / renewal Free Night Award", "category": "hotel", "effective_from": "2026-10-01", "quantity_per_year": 1, "unit": "Free Night Award, up to 15,000 Marriott Bonvoy Points",
+        "issuer_terms": {
+          "entitlement_quantity": 1, "entitlement_period": null, "qualifying_spend_inr": null, "qualifying_period": null, "spend_basis": null,
+          "excluded_transaction_types": [], "choice_group_id": null, "choice_limit": null,
+          "prerequisites": ["Primary cardmember only; fee levy required for customers onboarded from 2026-10-01 and for renewal."],
+          "fulfillment": { "claim_channel": null, "delay": { "value": 42, "unit": "days", "anchor": "fee_levy" }, "claim_window": null, "usage_validity": { "value": 12, "unit": "months", "anchor": "award_issuance" }, "restrictions": ["Issued within 6 weeks, expires after 12 months, standard room subject to availability; breakfast excluded, mandatory resort/incidental fees may apply.", "Not transferable, cash-redeemable or convertible to points."] },
+          "transfer_allowed": false, "gifting_allowed": null, "resale_allowed": null, "evidence_ids": []
+        },
+        "pricing": { "benefit_cost_inr": null, "spend_required_to_unlock_inr": null, "low_end_value_inr": null, "base_case_value_inr": null, "high_end_value_inr": null, "resale_haircut_pct": null, "resale_low_end_inr": null, "resale_base_case_inr": null, "resale_high_end_inr": null, "is_transferable_or_resellable": false, "liquidity_rating": null, "valuation_confidence": null, "last_price_check_date": null, "valuation_assumption": null }
+      },
+      {
+        "benefit_id": "marriott-milestone-600000", "benefit_name": "Free Night Award at INR600,000 eligible anniversary-year spend", "category": "hotel milestone", "effective_from": null, "quantity_per_year": 1, "unit": "Free Night Award, up to 15,000 Marriott Bonvoy Points",
+        "issuer_terms": {
+          "entitlement_quantity": 1, "entitlement_period": { "kind": "membership_year", "count": 1, "anchor": "card_anniversary", "relative_offset": 0 },
+          "qualifying_spend_inr": 600000, "qualifying_period": { "kind": "membership_year", "count": 1, "anchor": "card_anniversary", "relative_offset": 0 }, "spend_basis": { "date_basis": null, "amount_basis": "net_of_reversals" },
+          "excluded_transaction_types": [], "choice_group_id": null, "choice_limit": null,
+          "prerequisites": ["Eligible spends within anniversary year, net of returns/refunds and excluding non-eligible transactions."],
+          "fulfillment": { "claim_channel": null, "delay": null, "claim_window": null, "usage_validity": { "value": 12, "unit": "months", "anchor": "award_issuance" }, "restrictions": ["Same 12-month validity, standard-room availability, nontransferability and additional-fee conditions as the annual Free Night Award."] },
+          "transfer_allowed": false, "gifting_allowed": null, "resale_allowed": null, "evidence_ids": []
+        },
+        "pricing": { "benefit_cost_inr": null, "spend_required_to_unlock_inr": 600000, "low_end_value_inr": null, "base_case_value_inr": null, "high_end_value_inr": null, "resale_haircut_pct": null, "resale_low_end_inr": null, "resale_base_case_inr": null, "resale_high_end_inr": null, "is_transferable_or_resellable": false, "liquidity_rating": null, "valuation_confidence": null, "last_price_check_date": null, "valuation_assumption": null }
+      },
+      {
+        "benefit_id": "marriott-milestone-900000", "benefit_name": "Additional Free Night Award at INR900,000 eligible anniversary-year spend", "category": "hotel milestone", "effective_from": null, "quantity_per_year": 1, "unit": "Free Night Award, up to 15,000 Marriott Bonvoy Points",
+        "issuer_terms": {
+          "entitlement_quantity": 1, "entitlement_period": { "kind": "membership_year", "count": 1, "anchor": "card_anniversary", "relative_offset": 0 },
+          "qualifying_spend_inr": 900000, "qualifying_period": { "kind": "membership_year", "count": 1, "anchor": "card_anniversary", "relative_offset": 0 }, "spend_basis": { "date_basis": null, "amount_basis": "net_of_reversals" },
+          "excluded_transaction_types": [], "choice_group_id": null, "choice_limit": null,
+          "prerequisites": ["Additional award on eligible anniversary-year spend."],
+          "fulfillment": { "claim_channel": null, "delay": null, "claim_window": null, "usage_validity": { "value": 12, "unit": "months", "anchor": "award_issuance" }, "restrictions": ["Same Free Night Award restrictions and fees."] },
+          "transfer_allowed": false, "gifting_allowed": null, "resale_allowed": null, "evidence_ids": []
+        },
+        "pricing": { "benefit_cost_inr": null, "spend_required_to_unlock_inr": 900000, "low_end_value_inr": null, "base_case_value_inr": null, "high_end_value_inr": null, "resale_haircut_pct": null, "resale_low_end_inr": null, "resale_base_case_inr": null, "resale_high_end_inr": null, "is_transferable_or_resellable": false, "liquidity_rating": null, "valuation_confidence": null, "last_price_check_date": null, "valuation_assumption": null }
+      },
+      {
+        "benefit_id": "marriott-milestone-1500000", "benefit_name": "Additional Free Night Award at INR1,500,000 eligible anniversary-year spend", "category": "hotel milestone", "effective_from": null, "quantity_per_year": 1, "unit": "Free Night Award, up to 15,000 Marriott Bonvoy Points",
+        "issuer_terms": {
+          "entitlement_quantity": 1, "entitlement_period": { "kind": "membership_year", "count": 1, "anchor": "card_anniversary", "relative_offset": 0 },
+          "qualifying_spend_inr": 1500000, "qualifying_period": { "kind": "membership_year", "count": 1, "anchor": "card_anniversary", "relative_offset": 0 }, "spend_basis": { "date_basis": null, "amount_basis": "net_of_reversals" },
+          "excluded_transaction_types": [], "choice_group_id": null, "choice_limit": null,
+          "prerequisites": ["Maximum three additional milestone awards per anniversary year."],
+          "fulfillment": { "claim_channel": null, "delay": null, "claim_window": null, "usage_validity": { "value": 12, "unit": "months", "anchor": "award_issuance" }, "restrictions": ["Same Free Night Award restrictions and fees."] },
+          "transfer_allowed": false, "gifting_allowed": null, "resale_allowed": null, "evidence_ids": []
+        },
+        "pricing": { "benefit_cost_inr": null, "spend_required_to_unlock_inr": 1500000, "low_end_value_inr": null, "base_case_value_inr": null, "high_end_value_inr": null, "resale_haircut_pct": null, "resale_low_end_inr": null, "resale_base_case_inr": null, "resale_high_end_inr": null, "is_transferable_or_resellable": false, "liquidity_rating": null, "valuation_confidence": null, "last_price_check_date": null, "valuation_assumption": null }
+      }
+    ], "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf" }
+  ],
+  "notes": [
+    "Hotel loyalty is an editorial category. The legacy hdfcbank.com product URL timed out and an initial bank.in slug returned 404; the current product was located through the issuer homepage and successfully read. Failed URLs provide no field evidence.",
+    "Fees are INR3,000 plus applicable taxes. A GST rate or tax-inclusion flag was not inferred. MITC-wide interest/penalty fields and annual fee-waiver terms remain unknown.",
+    "Terms published 2026-10-19 govern the recorded reward thresholds and nontransferable Free Night Awards. Marriott points and awards cannot be redeemed for cash, prizes or credit. Points expire after 24 months without qualifying activity, not automatically 24 months after earning; fixed expiry field left unknown.",
+    "The anniversary promotion ending 2026-11-30 is expired at this check date and is not included as an active benefit.",
+    "The issuer product page lacks an international lounge count, but the linked terms explicitly specify 12 outside-India visits annually. Primary and supplementary members eligible; guests excluded. Detailed lounge spend/booking conditions were not verified, and shared-cap behavior is not assumed.",
+    "No hotel-market prices, resale haircut, speculative point value, or USD-to-INR insurance conversions were introduced. Insurance face amounts are not cash value. Unlisted fields remain unknown.",
+    "No INR valuation is established for any Free Night Award. Issuer eligibility and fulfillment conditions are recorded under issuer_terms, not editorial pricing assumptions."
+  ]
+}

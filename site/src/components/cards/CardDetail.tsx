@@ -1,151 +1,41 @@
-import { ConfidenceBadge } from '@/components/cards/bits';
+import { CardFacts, documentFacts } from '@/components/cards/CardFacts';
+import { CardHighlights } from '@/components/cards/CardHighlights';
+import { ResearchDetails } from '@/components/cards/ResearchDetails';
 import Link from '@/components/Link';
-import { Badge } from '@/components/ui/primitives';
-import { CATEGORY_LABEL } from '@/lib/cards/engine';
-import { explainCard } from '@/lib/cards/explainer';
-import { inr, NOT_KNOWN, pct, STATUS_LABEL, TYPE_SINGULAR, visits } from '@/lib/cards/format';
+import { inr, STATUS_LABEL, TYPE_SINGULAR, visits } from '@/lib/cards/format';
 import { compareHref, issuerHref } from '@/lib/cards/paths';
 import type { CardDoc } from '@/lib/cards/types';
 
-function Row({ label, value }: { readonly label: string; readonly value: string }) {
-  return (
-    <div className="flex justify-between gap-4 border-b py-2 text-sm last:border-b-0">
-      <dt className="text-muted-foreground">{label}</dt>
-      <dd className="text-right font-medium">{value}</dd>
-    </div>
-  );
-}
+function safeUrl(url: string | null | undefined): string | null { return url && /^https?:\/\//i.test(url) ? url : null; }
 
-function safeUrl(url: string | null): string | null {
-  return url && /^https?:\/\//.test(url) ? url : null;
-}
-
-/** Full card view. Pure render: used by the static /c/<id>/ pages and the client /card/ page. */
+/** Shared by static detail pages and the lazy-loaded legacy card route. */
 export function CardDetail({ card }: { readonly card: CardDoc }) {
-  const ex = explainCard(card);
+  const detail = card.detail;
   const links = [
-    ['Product page', safeUrl(card.links.product)],
-    ['Apply page', safeUrl(card.links.apply)],
-    ['MITC', safeUrl(card.links.mitc)],
+    ['Official product page', safeUrl(detail ? detail.audit_and_evidence.official_product_url : card.links.product)],
+    ['Official application', safeUrl(detail ? detail.eligibility_and_application.official_apply_url : card.links.apply)],
+    ['MITC / key facts', safeUrl(detail ? detail.audit_and_evidence.mitc_kfs_pdf_url : card.links.mitc)],
     ['Key Fact Statement', safeUrl(card.links.kfs)],
-  ].filter((l): l is [string, string] => l[1] !== null);
-  const sources = card.sources.map(safeUrl).filter((s): s is string => s !== null);
-
-  return (
-    <article className="space-y-6">
-      <div className="space-y-2">
-        <h1 className="text-3xl font-bold tracking-tight">{card.name}</h1>
-        <p className="text-muted-foreground">
-          {TYPE_SINGULAR[card.type]} by{' '}
-          <Link className="underline hover:text-foreground" href={issuerHref(card.issuerId)}>
-            {card.issuerName}
-          </Link>
-          {card.networks.length > 0 && ` on ${card.networks.join(', ')}`}.
-        </p>
-        <div className="flex flex-wrap gap-2">
-          <ConfidenceBadge confidence={card.confidence} />
-          <Badge variant="outline">{STATUS_LABEL[card.status]}</Badge>
-          {card.lastVerified && <Badge variant="outline">Data date {card.lastVerified}</Badge>}
-        </div>
-        {card.summary && <p className="text-sm">{card.summary}</p>}
-      </div>
-
-      <section aria-labelledby="explain" className="space-y-3 rounded-xl border bg-card p-4 sm:p-6">
-        <h2 id="explain" className="text-xl font-semibold">
-          Fees and rewards in plain words
-        </h2>
-        <p className="text-sm">{ex.fees}</p>
-        <p className="text-sm">{ex.rewards}</p>
-        <p className="text-sm">{ex.travel}</p>
-        <p className="text-sm text-muted-foreground">{ex.watchOut}</p>
-      </section>
-
-      <div className="grid gap-6 md:grid-cols-2">
-        <section aria-labelledby="fees" className="rounded-xl border p-4">
-          <h2 id="fees" className="mb-2 text-lg font-semibold">
-            Fees (before 18% GST)
-          </h2>
-          <dl>
-            <Row label="Joining fee" value={inr(card.fees.joiningInr)} />
-            <Row label="Annual fee" value={inr(card.fees.annualInr)} />
-            <Row label="Waived on yearly spend of" value={inr(card.fees.waiverSpendInr)} />
-            <Row label="Add-on card fee" value={inr(card.fees.addOnInr)} />
-            <Row label="Forex markup" value={pct(card.fees.forexPct)} />
-            <Row label="Interest a month" value={pct(card.interest.monthlyPct)} />
-          </dl>
-        </section>
-        <section aria-labelledby="rewards" className="rounded-xl border p-4">
-          <h2 id="rewards" className="mb-2 text-lg font-semibold">
-            Rewards and lounge
-          </h2>
-          <dl>
-            <Row label="Reward type" value={card.rewards.currency ?? NOT_KNOWN} />
-            <Row label="Base reward rate" value={pct(card.rewards.basePct)} />
-            {card.rewards.rates
-              .filter((r) => r.pct !== null)
-              .slice(0, 6)
-              .map((r) => (
-                <Row key={`${r.category}-${r.text}`} label={CATEGORY_LABEL[r.category]} value={pct(r.pct)} />
-              ))}
-            <Row label="Domestic lounge" value={visits(card.lounge.domestic)} />
-            <Row label="International lounge" value={visits(card.lounge.international)} />
-            <Row label="Minimum income a year" value={inr(card.eligibility.minIncomeInr)} />
-          </dl>
-        </section>
-      </div>
-
-      {card.rewards.welcome && (
-        <section aria-labelledby="welcome" className="space-y-1">
-          <h2 id="welcome" className="text-lg font-semibold">
-            Welcome benefit
-          </h2>
-          <p className="text-sm">{card.rewards.welcome}</p>
-        </section>
-      )}
-
-      {card.benefits.length > 0 && (
-        <section aria-labelledby="benefits" className="space-y-2">
-          <h2 id="benefits" className="text-lg font-semibold">
-            Benefits
-          </h2>
-          <ul className="grid gap-2 sm:grid-cols-2">
-            {card.benefits.slice(0, 12).map((b) => (
-              <li key={`${b.category}-${b.title}`} className="rounded-lg border p-3 text-sm">
-                <p className="font-medium">{b.title}</p>
-                {b.description && <p className="mt-1 text-muted-foreground">{b.description}</p>}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      <div className="flex flex-wrap gap-3 text-sm">
-        <Link className="font-medium underline" href={compareHref([card.id])}>
-          Compare this card
-        </Link>
-        {links.map(([label, url]) => (
-          <a key={label} className="underline" href={url} rel="noopener nofollow" target="_blank">
-            {label}
-          </a>
-        ))}
-      </div>
-
-      {sources.length > 0 && (
-        <section aria-labelledby="sources" className="space-y-1 text-xs text-muted-foreground">
-          <h2 id="sources" className="text-sm font-semibold text-foreground">
-            Sources
-          </h2>
-          <ul className="space-y-1">
-            {sources.slice(0, 8).map((s) => (
-              <li key={s} className="break-all">
-                <a className="inline-block py-1 underline" href={s} rel="noopener nofollow" target="_blank">
-                  {s}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-    </article>
-  );
+  ].filter((entry): entry is [string, string] => entry[1] !== null);
+  const sources = [...new Set(card.sources.map(safeUrl).filter((source): source is string => source !== null))];
+  return <article className="cards-profile space-y-6">
+    <header className="cards-page-header">
+      <p className="cards-eyebrow">Card profile · {TYPE_SINGULAR[card.type]}</p>
+      <h1>{card.name}</h1>
+      <p>Issued by <Link href={issuerHref(card.issuerId)} className="underline">{card.issuerName}</Link>{card.networks.length > 0 && ` · ${card.networks.join(' / ')}`}</p>
+      <div className="mt-4 flex flex-wrap gap-2 text-xs"><span className="rounded-md border px-2 py-1">{STATUS_LABEL[card.status]}</span><span className="rounded-md border px-2 py-1">{card.origin === 'legacy' ? 'Legacy catalog record' : 'Earlier source-checked catalog record'}</span>{card.lastVerified && <span className="rounded-md border px-2 py-1">Catalog date: {card.lastVerified}</span>}</div>
+      {card.summary && <p>{card.summary}</p>}
+      <div className="cards-actions"><Link className="cards-button cards-button-primary" href={compareHref([card.id])}>Compare this card</Link><Link className="cards-button" href={`/estimate/?card=${encodeURIComponent(card.id)}`}>Estimate card value</Link></div>
+    </header>
+    <section aria-labelledby="snapshot-heading" className="cards-profile-snapshot">
+      <h2 id="snapshot-heading" className="text-xl font-semibold">At a glance</h2>
+      <CardFacts facts={documentFacts(card, true)} className="cards-fact-grid-expanded" />
+      <p className="mt-3 text-sm text-muted-foreground">Headline amounts are not a total cost. Check tax treatment, spend gates, caps, periods and exclusions in the full record. Not known is different from ₹0 or no benefit.</p>
+    </section>
+    {detail && <CardHighlights detail={detail} />}
+    <aside className="cards-note"><strong className="text-foreground">Read the evidence, not just the label.</strong> An earlier catalog check does not verify every field or today’s terms. Enrichment records source-backed fields separately; unconfirmed values remain visible. <Link className="underline" href="/methodology/">How our research and valuation work</Link>.</aside>
+    {detail ? <ResearchDetails detail={detail} /> : <section aria-labelledby="legacy-details"><h2 id="legacy-details" className="text-xl font-semibold">Legacy catalog summary</h2><p className="mt-2 text-sm text-muted-foreground">The expanded research record is not available here. These older values need confirmation with the issuer.</p><dl className="mt-4 grid gap-4 sm:grid-cols-2"><div><dt>Annual fee waiver spend</dt><dd>{inr(card.fees.waiverSpendInr)}</dd></div><div><dt>Domestic lounge</dt><dd>{visits(card.lounge.domestic)}</dd></div><div><dt>International lounge</dt><dd>{visits(card.lounge.international)}</dd></div><div><dt>Minimum annual income</dt><dd>{inr(card.eligibility.minIncomeInr)}</dd></div></dl>{card.rewards.welcome && <p className="mt-4 text-sm">Welcome benefit: {card.rewards.welcome}</p>}{card.benefits.length > 0 && <ul className="mt-4 grid gap-3 sm:grid-cols-2">{card.benefits.map((benefit, index) => <li key={`${benefit.title}-${index}`} className="rounded-lg border p-3"><h3 className="font-medium">{benefit.title}</h3><p className="mt-1 text-sm text-muted-foreground">{benefit.description || 'Description not recorded.'}</p></li>)}</ul>}</section>}
+    <section aria-labelledby="official-links"><h2 id="official-links" className="text-xl font-semibold">Go to the source</h2><p className="mt-2 text-sm text-muted-foreground">External links open in a new tab. Confirm current terms before applying.</p><div className="cards-actions">{links.map(([label, url]) => <a key={label} className="cards-button" href={url} rel="noopener noreferrer nofollow" target="_blank">{label}<span className="sr-only"> (opens in a new tab)</span></a>)}</div>{!links.length && <p className="mt-3 text-sm text-muted-foreground">No official product or application link is recorded.</p>}</section>
+    {sources.length > 0 && <details className="cards-detail-section"><summary><h2>Original catalog sources</h2><span>Retained for provenance; these links are not field-level verification.</span></summary><ul className="cards-detail-body space-y-2 pt-4 text-sm">{sources.map((source) => <li key={source}><a className="break-all underline" href={source} rel="noopener noreferrer nofollow" target="_blank">{source}<span className="sr-only"> (opens in a new tab)</span></a></li>)}</ul></details>}
+  </article>;
 }

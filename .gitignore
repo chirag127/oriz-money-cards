@@ -1,5 +1,6 @@
 node_modules/
 site/out/
+site/.runtime/
 .astro/
 site/.astro/
 site/src/public/money/cards/data/

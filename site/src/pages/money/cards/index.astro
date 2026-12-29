@@ -1,58 +1,131 @@
 ---
-import AdArea from '@/components/AdArea';
+import CardArtwork from '@/components/cards/CardArtwork.astro';
+import CatalogCard from '@/components/cards/CatalogCard.astro';
 import CardsLayout from '@/layouts/CardsLayout.astro';
+import { CARD_ARTWORK } from '@/lib/cards/artwork';
 import { getIssuers, getPopularPairs, loadAllCards } from '@/lib/cards/loader';
-import { compareHref, issuerHref } from '@/lib/cards/paths';
+import { cardHref, compareHref } from '@/lib/cards/paths';
+import { CATEGORY_21, CATEGORY_21_LABELS } from '@/lib/cards/research';
 import { CARD_TOOL_GROUPS, CARD_TOOLS, toolHref } from '@/lib/cards/registry';
-import { absoluteUrl, SITE, withBase, YMYL_DISCLAIMER } from '@/lib/site';
-
+import { absoluteUrl, withBase } from '@/lib/site';
 const all = loadAllCards();
 const issuers = getIssuers();
 const pairs = getPopularPairs();
-const creditCount = all.filter((c) => c.type === 'credit').length;
-const checkedCount = all.filter((c) => c.confidence !== 'low').length;
-const jsonLd = [{
-  '@context': 'https://schema.org', '@type': 'ItemList', name: 'Oriz Indian Card Tools',
-  itemListElement: CARD_TOOLS.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, url: absoluteUrl(toolHref(t.slug)) })),
-}];
+const directoryPreview = all.slice(0, 12);
+const picturedCards = CARD_ARTWORK.flatMap((artwork) => {
+  const card = all.find((entry) => entry.id === artwork.cardId);
+  return card ? [{ artwork, card }] : [];
+}).slice(0, 3);
+const tones = ['violet', 'blue', 'emerald'] as const;
+const categoryCounts = new Map<string, number>();
+for (const card of all) {
+  const category = card.detail?.identity.category_21;
+  if (category) categoryCounts.set(category, (categoryCounts.get(category) ?? 0) + 1);
+}
+const starts = [
+  { title: 'Screen cards', text: 'Fees, networks and benefits', href: '/finder/', tone: 'violet' },
+  { title: 'Compare cards', text: 'Up to four, side by side', href: '/compare/', tone: 'blue' },
+  { title: 'Estimate value', text: 'Benefits you can actually use', href: '/estimate/', tone: 'emerald' },
+  { title: 'Match my spending', text: 'Explore your spending mix', href: '/pick/', tone: 'violet' },
+];
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Oriz Indian Card Tools', itemListElement: CARD_TOOLS.map((tool, index) => ({ '@type': 'ListItem', position: index + 1, name: tool.name, url: absoluteUrl(toolHref(tool.slug)) })) }];
 ---
-<CardsLayout title="Free Indian card tools in your browser | Oriz Cards" description={SITE.description ?? ''} jsonLd={jsonLd}>
-  <section class="space-y-3 py-4 text-center">
-    <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Free Indian card tools in your browser</h1>
-    <p class="mx-auto max-w-2xl text-base text-muted-foreground sm:text-lg">
-      {all.length.toLocaleString('en-IN')} Indian credit, debit, prepaid, forex and corporate cards across {issuers.length} issuers ({creditCount.toLocaleString('en-IN')} credit cards, {checkedCount} source-checked). Every calculator and statement tool runs locally on your device.
-    </p>
-    <div class="flex flex-wrap justify-center gap-3 pt-2">
-      <a href={withBase('/finder/')} class="inline-flex min-h-11 items-center justify-center rounded-md bg-primary px-5 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90">Open card screener</a>
-      <a href={withBase('/pick/')} class="inline-flex min-h-11 items-center justify-center rounded-md border bg-background px-5 py-2 text-sm font-medium hover:bg-muted">Best card for my spend</a>
-    </div>
-  </section>
-  <div class="space-y-8">
-    {CARD_TOOL_GROUPS.map((g) => (
-      <section aria-labelledby={`group-${g.id}`} class="space-y-3">
-        <div><h2 id={`group-${g.id}`} class="text-xl font-semibold tracking-tight">{g.title}</h2><p class="text-sm text-muted-foreground">{g.description}</p></div>
-        <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {CARD_TOOLS.filter((t) => t.group === g.id).map((t) => (
-            <li><a href={withBase(toolHref(t.slug))} class="flex h-full flex-col gap-2 rounded-xl border bg-card p-5 shadow-xs hover:bg-muted"><span class="font-semibold">{t.name}</span><p class="text-sm text-muted-foreground">{t.tagline}</p>{t.localOnlyAi && <span class="mt-auto w-fit rounded-md border px-2 py-0.5 text-xs font-medium">Local-only privacy</span>}</a></li>
-          ))}
-        </ul>
-      </section>
-    ))}
-    {pairs.length > 0 && (
-      <section aria-labelledby="popular-pairs" class="space-y-3">
-        <div><h2 id="popular-pairs" class="text-xl font-semibold tracking-tight">Popular card comparisons</h2><p class="text-sm text-muted-foreground">Quick side-by-side summaries built from our catalog data.</p></div>
-        <ul class="grid gap-3 sm:grid-cols-2">
-          {pairs.map((p) => (<li class="rounded-lg border p-4 text-sm"><a class="font-semibold hover:underline" href={withBase(compareHref(p.ids))}>{p.title}</a><p class="mt-1 text-xs text-muted-foreground">{p.summary}</p></li>))}
-        </ul>
-      </section>
-    )}
-    <section aria-labelledby="top-issuers" class="space-y-3">
-      <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2"><h2 id="top-issuers" class="text-xl font-semibold tracking-tight">Major Indian banks and issuers</h2><a class="text-sm font-medium underline" href="/money/cards/issuers/">All {issuers.length} issuers</a></div>
-      <ul class="grid gap-2 sm:grid-cols-2 md:grid-cols-4">
-        {issuers.slice(0, 12).map((i) => (<li class="min-w-0"><a href={withBase(issuerHref(i.id))} class="flex min-h-11 min-w-0 items-center justify-between gap-2 rounded-lg border px-3 py-2 text-sm hover:bg-muted"><span class="min-w-0 truncate font-medium">{i.name}</span><span class="shrink-0 text-xs text-muted-foreground tabular-nums">{i.total}</span></a></li>))}
-      </ul>
+<CardsLayout title="Indian cards, clearly compared | Oriz Cards" description="Explore Indian credit, debit, prepaid and forex cards. Compare fees and conditions, examine official-source evidence and estimate only the benefits you can actually use." jsonLd={jsonLd}>
+  <div class="cards-home">
+    <header class="home-intro" aria-labelledby="hero-heading">
+      <div class="home-intro-copy">
+        <p class="cards-eyebrow">The Indian card directory</p>
+        <h1 id="hero-heading">Find a card. See the whole picture.</h1>
+        <p class="home-description">Credit, debit, prepaid and forex cards—with fees, conditions and evidence in view. Unknown is never zero.</p>
+        <form class="home-search" role="search" action={withBase('/finder/')} method="get">
+          <label for="home-card-search">Search the full catalog</label>
+          <div><input id="home-card-search" name="q" type="search" placeholder="Card, bank or network" /><button class="cards-button cards-button-primary" type="submit">Find cards <span aria-hidden="true">→</span></button></div>
+        </form>
+        <nav class="home-actions" aria-label="Start exploring">
+          <a href={withBase('/finder/')}>Browse all {all.length.toLocaleString('en-IN')} cards</a>
+          <a href={withBase('/compare/')}>Compare cards</a>
+          <a href={withBase('/estimate/')}>Estimate value</a>
+        </nav>
+      </div>
+      {picturedCards.length > 0 && <aside class="home-artwork cards-tone-blue" aria-labelledby="artwork-heading">
+        <h2 id="artwork-heading">A closer look at HDFC cards</h2>
+        <p class="home-artwork-intro">Official product images, not recommendations.</p>
+        <ul class="home-artwork-list">{picturedCards.map(({ artwork, card }) => <li>
+          <CardArtwork cardId={card.id} cardName={card.name} loading="eager" />
+          <a class="home-artwork-name" href={withBase(cardHref(card))}>{artwork.name}</a>
+        </li>)}</ul>
+        <p class="home-artwork-rights">Artwork belongs to HDFC Bank and respective owners; not covered by this site’s MIT licence.</p>
+      </aside>}
+    </header>
+    {directoryPreview.length > 0 && <section class="home-section home-directory" aria-labelledby="catalog-heading">
+      <div class="cards-section-head">
+        <div><h2 id="catalog-heading">Browse the card directory</h2><p>{directoryPreview.length} of {all.length.toLocaleString('en-IN')} entries, in issuer and card-name order—not recommendations. Open a profile for conditions and evidence.</p></div>
+        <a href={withBase('/finder/')}>Filter the full catalog <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="cards-grid cards-grid-three">{directoryPreview.map((card, index) => <li><CatalogCard card={card} tone={tones[index % tones.length]} /></li>)}</ul>
+    </section>}
+    <nav class="home-section" aria-label="Card decision tools">
+      <ul class="home-tool-strip">{starts.map((item) => <li><a class:list={[`cards-tone-${item.tone}`]} href={withBase(item.href)}><strong>{item.title} <span aria-hidden="true">→</span></strong><span>{item.text}</span></a></li>)}</ul>
+    </nav>
+    <section class="home-section" aria-labelledby="categories-heading">
+      <div class="cards-section-head"><div><p class="cards-eyebrow">Explore by purpose</p><h2 id="categories-heading">All {CATEGORY_21.length} card categories</h2><p>Editorial groupings for credit, debit, travel, business and more. Counts reflect classified entries.</p></div><a href={withBase('/categories/')}>Category directory</a></div>
+      <ul class="home-link-list home-categories">{CATEGORY_21.map((category) => <li><a href={withBase(`/categories/${category}/`)}><strong>{CATEGORY_21_LABELS[category]}</strong><span>{(categoryCounts.get(category) ?? 0).toLocaleString('en-IN')} entries <span aria-hidden="true">↗</span></span></a></li>)}</ul>
     </section>
-    <p role="note" class="rounded-lg border bg-muted/50 px-3.5 py-2.5 text-sm text-muted-foreground">{YMYL_DISCLAIMER}</p>
-    <AdArea client:idle />
+    <section class="home-section" aria-labelledby="banks-heading">
+      <div class="cards-section-head"><div><h2 id="banks-heading">Browse banks &amp; issuers</h2></div><a href={withBase('/banks/')}>All {issuers.length} issuers</a></div>
+      <ul class="home-link-list home-issuers">{issuers.slice(0, 8).map((issuer) => <li><a href={withBase(`/banks/${issuer.id}/`)}><strong>{issuer.name}</strong><span>{issuer.total} entries <span aria-hidden="true">→</span></span></a></li>)}</ul>
+    </section>
+    {pairs.length > 0 && <section class="home-section" aria-labelledby="pairs-heading"><div class="cards-section-head"><div><h2 id="pairs-heading">A comparison to start with</h2><p>Existing catalog pairs; check current terms before deciding.</p></div></div><ul class="cards-grid">{pairs.map((pair) => <li><a class="cards-directory-link" href={withBase(compareHref(pair.ids))}><div><strong>{pair.title}</strong><small>{pair.summary}</small></div><span aria-hidden="true">→</span></a></li>)}</ul></section>}
+    <section class="home-section" aria-labelledby="tools-heading">
+      <div class="cards-section-head"><div><h2 id="tools-heading">Tools for the finer details</h2><p>Rewards, fee waivers, lounge access and card costs.</p></div></div>
+      <div class="home-tool-groups">{CARD_TOOL_GROUPS.map((group) => <div><h3>{group.title}</h3><ul class="home-link-list">{CARD_TOOLS.filter((tool) => tool.group === group.id).map((tool) => <li><a href={withBase(toolHref(tool.slug))}><strong>{tool.name}</strong><span>{tool.tagline}</span></a></li>)}</ul></div>)}</div>
+    </section>
+    <p class="home-evidence">Original catalog snapshots and newer official-source research are distinct. <a href={withBase('/methodology/')}>How we handle sources and unknowns <span aria-hidden="true">→</span></a></p>
   </div>
 </CardsLayout>
+<style>
+  .cards-home { min-width: 0; }
+  .home-intro { display: grid; gap: 1.25rem; align-items: center; }
+  .home-intro-copy { min-width: 0; }
+  .home-intro h1 { max-width: 24ch; font-size: clamp(1.8rem, 3.1vw, 2.5rem); line-height: 1.13; letter-spacing: -.035em; font-weight: 700; }
+  .home-description { max-width: 42rem; margin-top: .7rem; color: var(--muted-foreground); font-size: .9rem; line-height: 1.6; }
+  .home-search { margin-top: 1rem; }
+  .home-search label { display: block; margin-bottom: .35rem; font-size: .8125rem; font-weight: 600; }
+  .home-search > div { display: flex; gap: .5rem; }
+  .home-search input { flex: 1; min-width: 0; min-height: 2.75rem; border: 1px solid var(--border); border-radius: .6rem; padding: .65rem .75rem; background: var(--background); color: var(--foreground); font-size: .875rem; }
+  .home-search input::placeholder { color: var(--muted-foreground); }
+  .home-search button { flex: 0 0 auto; padding-inline: .8rem; cursor: pointer; }
+  .home-actions { display: flex; flex-wrap: wrap; gap: .1rem 1rem; margin-top: .35rem; }
+  .home-actions a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .8125rem; font-weight: 600; text-decoration: underline; }
+  .home-artwork { min-width: 0; padding: .9rem; border: 1px solid; border-radius: .8rem; }
+  .home-artwork h2 { font-size: .875rem; font-weight: 650; }
+  .home-artwork-intro { margin-top: .2rem; font-size: .75rem; line-height: 1.5; }
+  .home-artwork-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; margin-top: .4rem; }
+  .home-artwork-list li { min-width: 0; }
+  .home-artwork-name { display: flex; justify-content: center; align-items: center; min-height: 2.75rem; margin-top: .15rem; font-size: .75rem; font-weight: 600; line-height: 1.35; text-align: center; text-decoration: underline; }
+  .home-artwork-rights { margin-top: .3rem; font-size: .625rem; line-height: 1.5; }
+  .home-section { margin-top: 2rem; }
+  .home-directory { margin-top: 1.5rem; }
+  .cards-section-head { margin-bottom: .85rem; }
+  .cards-section-head h2 { font-size: clamp(1.3rem, 2vw, 1.65rem); }
+  .cards-section-head p { margin-top: .4rem; font-size: .8125rem; }
+  .home-tool-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+  .home-tool-strip li { min-width: 0; }
+  .home-tool-strip a { display: flex; flex-direction: column; height: 100%; gap: .2rem; padding: .75rem; border: 1px solid; border-radius: .6rem; }
+  .home-tool-strip a:hover strong { text-decoration: underline; }
+  .home-tool-strip strong { font-size: .8125rem; font-weight: 650; }
+  .home-tool-strip a > span { font-size: .75rem; line-height: 1.5; }
+  .home-link-list { display: grid; gap: 0 1.25rem; }
+  .home-link-list li { min-width: 0; border-bottom: 1px solid var(--border); }
+  .home-link-list a { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .2rem .6rem; min-height: 3rem; padding: .6rem .15rem; }
+  .home-link-list a:hover strong { text-decoration: underline; }
+  .home-link-list strong { font-size: .8125rem; font-weight: 600; }
+  .home-link-list a > span { color: var(--muted-foreground); font-size: .75rem; line-height: 1.4; }
+  .home-tool-groups { display: grid; gap: 1rem; }
+  .home-tool-groups h3 { margin-bottom: .25rem; font-size: .875rem; font-weight: 650; }
+  .home-tool-groups a { display: grid; justify-content: start; }
+  .home-evidence { margin-top: 2rem; border-top: 1px solid var(--border); padding-top: 1rem; color: var(--muted-foreground); font-size: .8125rem; line-height: 1.6; }
+  .home-evidence a { color: var(--foreground); text-decoration: underline; }
+  @media (min-width: 640px) { .home-categories, .home-issuers { grid-template-columns: repeat(2, minmax(0, 1fr)); } .home-tool-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 960px) { .home-intro { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 1.5rem; } .home-categories { grid-template-columns: repeat(3, minmax(0, 1fr)); } .home-issuers, .home-tool-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+</style>

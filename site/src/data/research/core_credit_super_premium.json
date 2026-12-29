@@ -1,0 +1,227 @@
+{
+  "cardId": "sbi-card-aurum",
+  "category": "core_credit_super_premium",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/aurum-sbi-card.json",
+      "title": "SBI Card official AURUM product JSON"
+    },
+    {
+      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+      "title": "SBI Card Most Important Terms and Conditions"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 9999,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 9999,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 1200000,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "preceding year",
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.gst_rate_pct",
+      "value": 18,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 1.99,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.99,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 1500,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 250,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 600,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.missed_mad_extra_penalty_inr",
+      "value": 100,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "benefits_catalog",
+      "value": [
+        {
+          "benefit_id": "aurum-welcome-points",
+          "benefit_name": "40,000 AURUM Reward Points on payment of the joining fee",
+          "category": "welcome",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "aurum-golf-rounds",
+          "benefit_name": "16 complimentary golf rounds every year; detailed booking terms not researched",
+          "category": "golf",
+          "effective_from": null,
+          "quantity_per_year": 16,
+          "unit": "round",
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "aurum-golf-lessons",
+          "benefit_name": "12 complimentary golf lessons every year; detailed booking terms not researched",
+          "category": "golf",
+          "effective_from": null,
+          "quantity_per_year": 12,
+          "unit": "lesson",
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "aurum-memberships",
+          "benefit_name": "One-year complimentary memberships to Club Marriott, Mint & The WSJ, and Inflection Point Ventures; detailed entitlement terms not researched",
+          "category": "membership",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        }
+      ],
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/aurum-sbi-card.json"
+    }
+  ],
+  "notes": [
+    "Category assignment is editorial, not an issuer statement or eligibility tier. Only the cited evidence fields were checked; all other fields remain unknown. No whole-card verification, confidence upgrade or valuation is claimed.",
+    "Selected the existing Aurum Card ID, preserving issuerId sbi. The issuer JSON labels AURUM super-premium; this overlay category remains an editorial assignment.",
+    "The catalog-linked aurumcreditcard.com homepage rejected the request. Accessible issuer JSON and MITC support the recorded fees and advertised golf/welcome benefits only. Detailed golf booking conditions, memberships, lounge entitlements, base earn/redemption rates, eligibility and current application availability remain unknown.",
+    "The verified renewal waiver is Rs.12 lakh in the preceding year, not the lower legacy catalog figure. Advertised annual golf counts do not establish availability, transferable rights or a realizable cash value; all benefit pricing is null.",
+    "SBI MITC defines Annual Fee as the one-time first-year charge and Renewal Fee as the yearly charge. Its applicable-tax clause explicitly states GST totaling 18%; this is source evidence, not a default. The interest-free period applies only to retail purchases when the previous statement balance was paid in full. The extra Rs.100 penalty starts after missing MAD for two consecutive cycles and continues until MAD is cleared. Cash advances accrue interest from withdrawal; a fee is not an interest-free entitlement.",
+    "The MITC page retains an information-date footer of 22 July 2025 while also displaying later effective-date amendments. CheckedAt is the retrieval date, not an issuer effective date. Personal pricing and current issuance eligibility still require issuer confirmation."
+  ]
+}

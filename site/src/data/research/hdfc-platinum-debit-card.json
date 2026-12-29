@@ -1,0 +1,2464 @@
+{
+  "cardId": "hdfc-platinum-debit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "title": "Platinum Debit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "title": "Key Fact Sheet — Debit Cards, as on 4 April 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "title": "Airport Lounge access on Debit Cards"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/Swiggy-Terms-and-Condition.pdf",
+      "title": "Terms and Conditions: Swiggy Cashback on the New Platinum Debit card — published 5 February 2025"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/BookMyShow-Terms-and-Condition.pdf",
+      "title": "Terms and Conditions: BookMyShow Cashback on the New Platinum Debit card — published 5 February 2025"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/International-Transactions-Terms-and-Conditions.pdf",
+      "title": "Terms and Conditions: International Transactions — published 5 February 2025"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "title": "Insurance Covers on HDFC Bank Debit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/services/accelerated-personal-accidental-death-cover",
+      "title": "Accelerated Personal Accidental Death Cover"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "identity.card_type",
+      "value": "debit",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-1",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Platinum Debit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-2",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Platinum Debit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 850,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-3",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "quotation": "Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-4",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "quotation": "Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-5",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "quotation": "Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.reissue_damaged_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-6",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "quotation": "Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-7",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "quotation": "Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-9",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-10",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-11",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "value": 500000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-12",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_ecom_limit_inr",
+      "value": 500000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-13",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "value": 100000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-platinum-debit-card-claim-14",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_required",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-16",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_names",
+      "value": [
+        "HDFC Bank Savings Account",
+        "HDFC Bank Current Account",
+        "HDFC Bank Salary Account"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-17",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.nri_eligible",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-18",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.existing_card_rules",
+      "value": "Residents and NRE customers eligible; linked eligible HDFC account required. Existing account holders require no additional documents.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-19",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-20",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.international_usage_allowed",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-21",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-22",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.visits_count",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-23",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.period",
+      "value": "calendar quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-24",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.spend_condition_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-25",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.spend_condition_period",
+      "value": "calendar quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-26",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.lounge_list_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-27",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.lounge_terms_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-28",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.lounge_redemption_method",
+      "value": "Claim voucher using SMS/email link and registered-mobile OTP, then show 12–18 digit code or QR at empanelled lounge. Valid generation date through next quarter end; first come first served.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "evidence_id": "hdfc-platinum-debit-card-claim-29",
+      "document_id": "hdfc-platinum-debit-card-doc-4",
+      "quotation": "From 10 January 2026 physical debit card lounge access no longer accepted except RuPay. On ₹10,000 quarterly spend receive SMS/email within 2–3 working days; claim via registered-mobile OTP; voucher valid through next quarter end. Only full-swipe non-EMI spends; excludes credit-card bill payments and MCC 6012,6211,6010,6011,7995; no ATM/UPI/wallet spends.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_lounge_spend_categories",
+      "value": [
+        "ATM withdrawals",
+        "UPI payments",
+        "wallet-based spends",
+        "debit-card EMI payments",
+        "credit-card bill payments",
+        "MCC 6012, 6211, 6010, 6011, 7995"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "evidence_id": "hdfc-platinum-debit-card-claim-30",
+      "document_id": "hdfc-platinum-debit-card-doc-4",
+      "quotation": "From 10 January 2026 physical debit card lounge access no longer accepted except RuPay. On ₹10,000 quarterly spend receive SMS/email within 2–3 working days; claim via registered-mobile OTP; voucher valid through next quarter end. Only full-swipe non-EMI spends; excludes credit-card bill payments and MCC 6012,6211,6010,6011,7995; no ATM/UPI/wallet spends.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.accelerated_rules",
+      "value": [
+        {
+          "reward_pct": 5,
+          "spend_min_inr": null,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "Swiggy",
+          "earn_rate_raw": "5%",
+          "period": "calendar month",
+          "conditions": "Maximum 150 cashback points/month. Only debit-card payment on Swiggy Food/Instamart/Dineout/Genie; wallet reload, liquor and Minis excluded. INR point conversion unverified."
+        },
+        {
+          "reward_pct": 25,
+          "spend_min_inr": null,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "BookMyShow",
+          "earn_rate_raw": "25%",
+          "period": "calendar month",
+          "conditions": "Maximum 250 cashback points/month. Direct BookMyShow website/app; not individual cinema websites. INR point conversion unverified."
+        },
+        {
+          "reward_pct": 5,
+          "spend_min_inr": 200,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "International shopping",
+          "earn_rate_raw": "5%",
+          "period": "calendar month",
+          "conditions": "Maximum 350 cashback points/month. Online/POS/contactless outside India/Nepal/Bhutan in non-INR currency; no ATM withdrawals. Minimum INR200 per detailed terms. INR point conversion unverified."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-31",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Cashback Benefits / Cashback points Terms: Swiggy 5% up to 150 cashback points/calendar month; BookMyShow 25% up to 250; international spends 5 cashback points above Rs200 up to 350/calendar month. Cashback available only above specified categories.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 12,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-35",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Cashback points Terms: minimum redemption 250; redeem NetBanking/Mobile Banking; product-feature points lapse in 12 months; promotional cashback in 3 months; no redemption after account closure; points not transferred on upgrade; joint-account cumulative cap 750/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "cashback points",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-36",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Cashback points Terms: minimum redemption 250; redeem NetBanking/Mobile Banking; product-feature points lapse in 12 months; promotional cashback in 3 months; no redemption after account closure; points not transferred on upgrade; joint-account cumulative cap 750/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "value_per_point_inr": null,
+          "min_points": 250,
+          "fee_inr": null,
+          "method": "NetBanking / Mobile Banking",
+          "notes": "Point-to-INR conversion not verified. Product points expire in 12 months; promotional points in 3 months. Account-level aggregate 750-point monthly cap; account closure and card upgrade restrictions apply."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-37",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Cashback points Terms: minimum redemption 250; redeem NetBanking/Mobile Banking; product-feature points lapse in 12 months; promotional cashback in 3 months; no redemption after account closure; points not transferred on upgrade; joint-account cumulative cap 750/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-38",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Golf Offer: 4 complimentary rounds/calendar year at most 1/month; 12 lessons/calendar year at most 1/month. Eligible Platinum Mastercard World and Visa Signature with ₹10,000 previous-quarter spends; spend prerequisite waived within 90 days issuance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.spend_condition_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-39",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Golf Offer: 4 complimentary rounds/calendar year at most 1/month; 12 lessons/calendar year at most 1/month. Eligible Platinum Mastercard World and Visa Signature with ₹10,000 previous-quarter spends; spend prerequisite waived within 90 days issuance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.spend_condition_period",
+      "value": "previous calendar quarter; first 90 days exception subject to eligibility",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-40",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Golf Offer: 4 complimentary rounds/calendar year at most 1/month; 12 lessons/calendar year at most 1/month. Eligible Platinum Mastercard World and Visa Signature with ₹10,000 previous-quarter spends; spend prerequisite waived within 90 days issuance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.notes",
+      "value": "Network-specific Platinum Mastercard World/Visa Signature programme: 4 rounds annually (max 1/month) plus 12 lessons annually (max 1/month). 50% green-fee discount beyond complimentary allotment; not universal for every network/tier.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-41",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Golf Offer: 4 complimentary rounds/calendar year at most 1/month; 12 lessons/calendar year at most 1/month. Eligible Platinum Mastercard World and Visa Signature with ₹10,000 previous-quarter spends; spend prerequisite waived within 90 days issuance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.perk_booking_lead_time_notes",
+      "value": "Visa golf terms: book 5 clear days ahead; cancellation/rescheduling within 3 clear days not accepted and charged fully; availability limited; only green fee included; extras payable; benefit non-transferable.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-42",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Golf Offer: booking 5 clear days in advance; no cancellation/rescheduling within 3 clear days; only Green Fees complimentary; Golf Program completely non-transferrable.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.air_accident_cover_inr",
+      "value": 30000000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-43",
+      "document_id": "hdfc-platinum-debit-card-doc-8",
+      "quotation": "Platinum: Base ₹5 lakh plus accelerated up to ₹10 lakh based on last-twelve-month spend; international air ₹3 crore on ticket purchased with debit card; at least one POS/PG transaction last90 days.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.insurance_claim_conditions",
+      "value": "₹5 lakh base accident cover plus up to ₹10 lakh accelerated cover conditional on last-12-month spend. At least one POS/PG transaction in last90 days. Air cover requires applicable ticket purchased using debit card. Claim documents at branch within one month of death.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-44",
+      "document_id": "hdfc-platinum-debit-card-doc-8",
+      "quotation": "Platinum: Base ₹5 lakh plus accelerated up to ₹10 lakh based on last-twelve-month spend; international air ₹3 crore on ticket purchased with debit card; at least one POS/PG transaction last90 days.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.purchase_protection_inr",
+      "value": 200000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-46",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Insurance Benefits: Fire & Burglary items purchased on card up to90 days sum up to ₹2 lakh; checked baggage ₹2 lakh; zero liability fraudulent POS transactions up to30 days before reporting loss.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.baggage_loss_or_delay_inr",
+      "value": 200000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-47",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Insurance Benefits: Fire & Burglary items purchased on card up to90 days sum up to ₹2 lakh; checked baggage ₹2 lakh; zero liability fraudulent POS transactions up to30 days before reporting loss.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.zero_liability_cover",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-platinum-debit-card-claim-48",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "quotation": "Insurance Benefits: Fire & Burglary items purchased on card up to90 days sum up to ₹2 lakh; checked baggage ₹2 lakh; zero liability fraudulent POS transactions up to30 days before reporting loss.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "title": "Platinum Debit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "title": "Key Fact Sheet — Debit Cards, as on 4 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-debit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "title": "Airport Lounge access on Debit Cards",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-debit-card-doc-5",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/Swiggy-Terms-and-Condition.pdf",
+      "title": "Terms and Conditions: Swiggy Cashback on the New Platinum Debit card — published 5 February 2025",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-debit-card-doc-6",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/BookMyShow-Terms-and-Condition.pdf",
+      "title": "Terms and Conditions: BookMyShow Cashback on the New Platinum Debit card — published 5 February 2025",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-debit-card-doc-7",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/International-Transactions-Terms-and-Conditions.pdf",
+      "title": "Terms and Conditions: International Transactions — published 5 February 2025",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-debit-card-doc-8",
+      "url": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "title": "Insurance Covers on HDFC Bank Debit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-debit-card-doc-9",
+      "url": "https://www.hdfc.bank.in/debit-cards/services/accelerated-personal-accidental-death-cover",
+      "title": "Accelerated Personal Accidental Death Cover",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "identity.is_ltf",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra",
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product page FAQs https://www.hdfc.bank.in/debit-cards/platinum-debit-card retain old ₹750 annual fee, ₹2.75 lakh shopping limit and ₹5,000 previous-quarter lounge threshold, while its main sections and April2026 KFS say ₹850, ₹5 lakh and current ₹10,000 voucher process. Current detailed sections/KFS used; stale FAQs not promoted.",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.dcc_markup_pct",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product international cashback text alternates '5 cashback points above ₹200' with directory '5%' and detailed terms say minimum ₹200. Do not infer reward conversion or apply to INR DCC transactions.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Accelerated cover page introduction mentions up to₹5 lakh additional, but its table reaches ₹15 lakh total and insurance variant table explicitly gives Platinum ₹5 lakh base +up to₹10 lakh. Conditional structure retained, not flattened to an unconditional cover.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Point-to-INR conversion and redemption fee were not established for Platinum cashback points; caps left in points, not assumed INR.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "International lounge access abroad, guests, and add-on lounge sharing not established.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.perk_booking_lead_time_notes",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No independent golf/lounge/insurance market pricing, resale rights or valuation asserted.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.annual_fee_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.annual_fee_inr\",\"value\":850,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-3"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.annual_fee_gst_extra",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.annual_fee_gst_extra\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-4"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Annual fee waivers depend on HNW programme membership or corporate salary eligibility and can cease on account relationship change; not an unconditional lifetime-free claim. Domestic ATM free allowances depend on account and ATM location.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"For HNW Customers (Classic, Preferred & Imperia), Debit Card free as long as part of respective programme. Corporate Salary charges as per corporate eligibility.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-8"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.dcc_markup_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.dcc_markup_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_pos_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_pos_limit_inr\",\"value\":500000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-12"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_ecom_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_ecom_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_ecom_limit_inr\",\"value\":500000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-13"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_atm_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_atm_limit_inr\",\"value\":100000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-14"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"ATM ₹50,000/day for first six months from account opening, then ₹1 lakh/day; ₹10 lakh/month security ceiling. Cash-at-POS ₹2,000/transaction, ₹10,000/month. International use and domestic Ecom/contactless require channel activation.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Banking Benefits: first 6 months ₹0.5 Lakhs/day; older accounts ₹1 Lakhs/day; ₹10 Lakhs/month. Card Management & Controls: issued cards enabled only domestic POS/ATM.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.nri_eligible"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.nri_eligible",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.nri_eligible\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-18"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.existing_card_rules"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.existing_card_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.existing_card_rules\",\"value\":\"Residents and NRE customers eligible; linked eligible HDFC account required. Existing account holders require no additional documents.\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-19"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.enabled",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.enabled\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.visits_count",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.visits_count\",\"value\":2,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.period\",\"value\":\"calendar quarter\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-24"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_inr"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.spend_condition_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.spend_condition_inr\",\"value\":10000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-25"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.spend_condition_period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.spend_condition_period\",\"value\":\"calendar quarter\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-26"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.lounge_list_url"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.lounge_list_url",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.lounge_list_url\",\"value\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "operational_and_friction.lounge_redemption_method"
+      ],
+      "topic": "Unpromoted report claim: operational_and_friction.lounge_redemption_method",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"operational_and_friction.lounge_redemption_method\",\"value\":\"Claim voucher using SMS/email link and registered-mobile OTP, then show 12–18 digit code or QR at empanelled lounge. Valid generation date through next quarter end; first come first served.\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\",\"quote\":\"From 10 January 2026 physical debit card lounge access no longer accepted except RuPay. On ₹10,000 quarterly spend receive SMS/email within 2–3 working days; claim via registered-mobile OTP; voucher valid through next quarter end. Only full-swipe non-EMI spends; excludes credit-card bill payments and MCC 6012,6211,6010,6011,7995; no ATM/UPI/wallet spends.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-29"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_lounge_spend_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_lounge_spend_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_lounge_spend_categories\",\"value\":[\"ATM withdrawals\",\"UPI payments\",\"wallet-based spends\",\"debit-card EMI payments\",\"credit-card bill payments\",\"MCC 6012, 6211, 6010, 6011, 7995\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\",\"quote\":\"From 10 January 2026 physical debit card lounge access no longer accepted except RuPay. On ₹10,000 quarterly spend receive SMS/email within 2–3 working days; claim via registered-mobile OTP; voucher valid through next quarter end. Only full-swipe non-EMI spends; excludes credit-card bill payments and MCC 6012,6211,6010,6011,7995; no ATM/UPI/wallet spends.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-30"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "Unpromoted report claim: rewards.accelerated_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.accelerated_rules\",\"value\":[{\"reward_pct\":5,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"Swiggy\",\"earn_rate_raw\":\"5%\",\"period\":\"calendar month\",\"conditions\":\"Maximum 150 cashback points/month. Only debit-card payment on Swiggy Food/Instamart/Dineout/Genie; wallet reload, liquor and Minis excluded. INR point conversion unverified.\"},{\"reward_pct\":25,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"BookMyShow\",\"earn_rate_raw\":\"25%\",\"period\":\"calendar month\",\"conditions\":\"Maximum 250 cashback points/month. Direct BookMyShow website/app; not individual cinema websites. INR point conversion unverified.\"},{\"reward_pct\":5,\"spend_min_inr\":200,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"International shopping\",\"earn_rate_raw\":\"5%\",\"period\":\"calendar month\",\"conditions\":\"Maximum 350 cashback points/month. Online/POS/contactless outside India/Nepal/Bhutan in non-INR currency; no ATM withdrawals. Minimum INR200 per detailed terms. INR point conversion unverified.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Cashback Benefits / Cashback points Terms: Swiggy 5% up to 150 cashback points/calendar month; BookMyShow 25% up to 250; international spends 5 cashback points above Rs200 up to 350/calendar month. Cashback available only above specified categories.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-31"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Swiggy: merchant settlement required; Food ordering, Instamart, Dineout and Genie only. Swiggy Wallet reload, Liquor and Minis excluded; no other payment modes including UPI, wallet, netbanking, prepaid/gift/credit card.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/Swiggy-Terms-and-Condition.pdf\",\"quote\":\"Offer only valid ... Food ordering, Instamart, Dineout & Genie; Swiggy Wallet Reload, Swiggy Liquor and Swiggy Minis not considered; maximum 150 cashback points/calendar month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-32"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"BookMyShow: direct app/site bookings at partner cinemas only; individual cinema-site referrals excluded. 250-point calendar-month cap, refunds/reversals excluded; debit-card payment necessary.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/BookMyShow-Terms-and-Condition.pdf\",\"quote\":\"Offer valid only users coming directly to BookMyShow ... not via individual cinema sites; maximum 250 cashback points/calendar month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-33"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"International cashback: shopping transaction at least INR200, outside India/Nepal/Bhutan, non-INR transaction currency. No overseas ATM reward; 350-point calendar-month cap.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/International-Transactions-Terms-and-Conditions.pdf\",\"quote\":\"Minimum shopping transaction INR200; any country other than India/Nepal/Bhutan and currency other than INR; maximum 350 cashback points/calendar month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-7"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-34"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":12,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Cashback points Terms: minimum redemption 250; redeem NetBanking/Mobile Banking; product-feature points lapse in 12 months; promotional cashback in 3 months; no redemption after account closure; points not transferred on upgrade; joint-account cumulative cap 750/month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-35"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"cashback points\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Cashback points Terms: minimum redemption 250; redeem NetBanking/Mobile Banking; product-feature points lapse in 12 months; promotional cashback in 3 months; no redemption after account closure; points not transferred on upgrade; joint-account cumulative cap 750/month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-36"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "Unpromoted report claim: rewards.redemption_options",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.redemption_options\",\"value\":[{\"value_per_point_inr\":null,\"min_points\":250,\"fee_inr\":null,\"method\":\"NetBanking / Mobile Banking\",\"notes\":\"Point-to-INR conversion not verified. Product points expire in 12 months; promotional points in 3 months. Account-level aggregate 750-point monthly cap; account closure and card upgrade restrictions apply.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Cashback points Terms: minimum redemption 250; redeem NetBanking/Mobile Banking; product-feature points lapse in 12 months; promotional cashback in 3 months; no redemption after account closure; points not transferred on upgrade; joint-account cumulative cap 750/month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-37"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.air_accident_cover_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.air_accident_cover_inr\",\"value\":30000000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card\",\"quote\":\"Platinum: Base ₹5 lakh plus accelerated up to ₹10 lakh based on last-twelve-month spend; international air ₹3 crore on ticket purchased with debit card; at least one POS/PG transaction last90 days.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-8"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-43"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.insurance_claim_conditions"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.insurance_claim_conditions",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.insurance_claim_conditions\",\"value\":\"₹5 lakh base accident cover plus up to ₹10 lakh accelerated cover conditional on last-12-month spend. At least one POS/PG transaction in last90 days. Air cover requires applicable ticket purchased using debit card. Claim documents at branch within one month of death.\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card\",\"quote\":\"Platinum: Base ₹5 lakh plus accelerated up to ₹10 lakh based on last-twelve-month spend; international air ₹3 crore on ticket purchased with debit card; at least one POS/PG transaction last90 days.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-8"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-44"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Maximum ₹15 lakh total accident sum insured is not unconditional: published spend table reaches it only above ₹5 lakh in one year; variant subject to eligibility.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/accelerated-personal-accidental-death-cover\",\"quote\":\"Spends in One Year: Above 500,000 -> maximum accelerated sum insured including base 1,500,000. Note subject to Debit Card variant.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-9"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-45"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.purchase_protection_inr"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.purchase_protection_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.purchase_protection_inr\",\"value\":200000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Insurance Benefits: Fire & Burglary items purchased on card up to90 days sum up to ₹2 lakh; checked baggage ₹2 lakh; zero liability fraudulent POS transactions up to30 days before reporting loss.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-46"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.baggage_loss_or_delay_inr"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.baggage_loss_or_delay_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.baggage_loss_or_delay_inr\",\"value\":200000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Insurance Benefits: Fire & Burglary items purchased on card up to90 days sum up to ₹2 lakh; checked baggage ₹2 lakh; zero liability fraudulent POS transactions up to30 days before reporting loss.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-47"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.zero_liability_cover",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.zero_liability_cover\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Insurance Benefits: Fire & Burglary items purchased on card up to90 days sum up to ₹2 lakh; checked baggage ₹2 lakh; zero liability fraudulent POS transactions up to30 days before reporting loss.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-debit-card-claim-48"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-1",
+      "paths": [
+        "identity.card_type"
+      ],
+      "topic": "identity.card_type",
+      "reported_value_json": "\"debit\"",
+      "quotation": "Platinum Debit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-2",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\"",
+      "quotation": "Platinum Debit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-3",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "850",
+      "quotation": "Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-4",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-5",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-6",
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "fees_and_charges.reissue_damaged_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-7",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\"",
+      "quotation": "Annual/Renewal Fee: Platinum Debit Card Rs850 + applicable taxes. HNW Classic/Preferred/Imperia free while in respective programme; corporate salary charges per corporate eligibility. Replacement/Reissuance ₹240 + taxes effective 1 May 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-8",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Annual fee waivers depend on HNW programme membership or corporate salary eligibility and can cease on account relationship change; not an unconditional lifetime-free claim. Domestic ATM free allowances depend on account and ATM location.\"]",
+      "quotation": "For HNW Customers (Classic, Preferred & Imperia), Debit Card free as long as part of respective programme. Corporate Salary charges as per corporate eligibility.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-9",
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "fees_and_charges.forex_markup_pct",
+      "reported_value_json": "3.5",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-10",
+      "paths": [
+        "fees_and_charges.forex_gst_extra"
+      ],
+      "topic": "fees_and_charges.forex_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-11",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-12",
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "reported_value_json": "500000",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-13",
+      "paths": [
+        "limits_and_non_credit_fields.daily_ecom_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_ecom_limit_inr",
+      "reported_value_json": "500000",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-14",
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "reported_value_json": "100000",
+      "quotation": "Forex Mark-up 3.5% + taxes; DCC 1% + taxes effective February 2025. Platinum/Gold POS/E-com ₹5 Lacs; ATM ₹1 Lac.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-15",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"ATM ₹50,000/day for first six months from account opening, then ₹1 lakh/day; ₹10 lakh/month security ceiling. Cash-at-POS ₹2,000/transaction, ₹10,000/month. International use and domestic Ecom/contactless require channel activation.\"]",
+      "quotation": "Banking Benefits: first 6 months ₹0.5 Lakhs/day; older accounts ₹1 Lakhs/day; ₹10 Lakhs/month. Card Management & Controls: issued cards enabled only domestic POS/ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-16",
+      "paths": [
+        "identity.linked_account_required"
+      ],
+      "topic": "identity.linked_account_required",
+      "reported_value_json": "true",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-17",
+      "paths": [
+        "identity.linked_account_names"
+      ],
+      "topic": "identity.linked_account_names",
+      "reported_value_json": "[\"HDFC Bank Savings Account\",\"HDFC Bank Current Account\",\"HDFC Bank Salary Account\"]",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-18",
+      "paths": [
+        "eligibility_and_application.nri_eligible"
+      ],
+      "topic": "eligibility_and_application.nri_eligible",
+      "reported_value_json": "true",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-19",
+      "paths": [
+        "eligibility_and_application.existing_card_rules"
+      ],
+      "topic": "eligibility_and_application.existing_card_rules",
+      "reported_value_json": "\"Residents and NRE customers eligible; linked eligible HDFC account required. Existing account holders require no additional documents.\"",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-20",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-21",
+      "paths": [
+        "limits_and_non_credit_fields.international_usage_allowed"
+      ],
+      "topic": "limits_and_non_credit_fields.international_usage_allowed",
+      "reported_value_json": "true",
+      "quotation": "Eligibility: Both Residents and NREs can apply. Resident Indians should hold Savings Account, Current Account or Salary Account. No additional documents for existing HDFC account holders.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-22",
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "lounge_access.domestic_airport.enabled",
+      "reported_value_json": "true",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-23",
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "lounge_access.domestic_airport.visits_count",
+      "reported_value_json": "2",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-24",
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "lounge_access.domestic_airport.period",
+      "reported_value_json": "\"calendar quarter\"",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-25",
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_inr"
+      ],
+      "topic": "lounge_access.domestic_airport.spend_condition_inr",
+      "reported_value_json": "10000",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-26",
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_period"
+      ],
+      "topic": "lounge_access.domestic_airport.spend_condition_period",
+      "reported_value_json": "\"calendar quarter\"",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-27",
+      "paths": [
+        "lounge_access.domestic_airport.lounge_list_url"
+      ],
+      "topic": "lounge_access.domestic_airport.lounge_list_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\"",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-28",
+      "paths": [
+        "audit_and_evidence.lounge_terms_url"
+      ],
+      "topic": "audit_and_evidence.lounge_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\"",
+      "quotation": "Travel Benefits: 2 complimentary lounge visits per calendar quarter. Effective 10 January 2026 minimum ₹10,000 spend in calendar quarter; display SMS/email voucher code.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-29",
+      "paths": [
+        "operational_and_friction.lounge_redemption_method"
+      ],
+      "topic": "operational_and_friction.lounge_redemption_method",
+      "reported_value_json": "\"Claim voucher using SMS/email link and registered-mobile OTP, then show 12–18 digit code or QR at empanelled lounge. Valid generation date through next quarter end; first come first served.\"",
+      "quotation": "From 10 January 2026 physical debit card lounge access no longer accepted except RuPay. On ₹10,000 quarterly spend receive SMS/email within 2–3 working days; claim via registered-mobile OTP; voucher valid through next quarter end. Only full-swipe non-EMI spends; excludes credit-card bill payments and MCC 6012,6211,6010,6011,7995; no ATM/UPI/wallet spends.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-30",
+      "paths": [
+        "exclusions.no_lounge_spend_categories"
+      ],
+      "topic": "exclusions.no_lounge_spend_categories",
+      "reported_value_json": "[\"ATM withdrawals\",\"UPI payments\",\"wallet-based spends\",\"debit-card EMI payments\",\"credit-card bill payments\",\"MCC 6012, 6211, 6010, 6011, 7995\"]",
+      "quotation": "From 10 January 2026 physical debit card lounge access no longer accepted except RuPay. On ₹10,000 quarterly spend receive SMS/email within 2–3 working days; claim via registered-mobile OTP; voucher valid through next quarter end. Only full-swipe non-EMI spends; excludes credit-card bill payments and MCC 6012,6211,6010,6011,7995; no ATM/UPI/wallet spends.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-31",
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "rewards.accelerated_rules",
+      "reported_value_json": "[{\"reward_pct\":5,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"Swiggy\",\"earn_rate_raw\":\"5%\",\"period\":\"calendar month\",\"conditions\":\"Maximum 150 cashback points/month. Only debit-card payment on Swiggy Food/Instamart/Dineout/Genie; wallet reload, liquor and Minis excluded. INR point conversion unverified.\"},{\"reward_pct\":25,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"BookMyShow\",\"earn_rate_raw\":\"25%\",\"period\":\"calendar month\",\"conditions\":\"Maximum 250 cashback points/month. Direct BookMyShow website/app; not individual cinema websites. INR point conversion unverified.\"},{\"reward_pct\":5,\"spend_min_inr\":200,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"International shopping\",\"earn_rate_raw\":\"5%\",\"period\":\"calendar month\",\"conditions\":\"Maximum 350 cashback points/month. Online/POS/contactless outside India/Nepal/Bhutan in non-INR currency; no ATM withdrawals. Minimum INR200 per detailed terms. INR point conversion unverified.\"}]",
+      "quotation": "Cashback Benefits / Cashback points Terms: Swiggy 5% up to 150 cashback points/calendar month; BookMyShow 25% up to 250; international spends 5 cashback points above Rs200 up to 350/calendar month. Cashback available only above specified categories.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-32",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Swiggy: merchant settlement required; Food ordering, Instamart, Dineout and Genie only. Swiggy Wallet reload, Liquor and Minis excluded; no other payment modes including UPI, wallet, netbanking, prepaid/gift/credit card.\"]",
+      "quotation": "Offer only valid ... Food ordering, Instamart, Dineout & Genie; Swiggy Wallet Reload, Swiggy Liquor and Swiggy Minis not considered; maximum 150 cashback points/calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/Swiggy-Terms-and-Condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-5",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-33",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"BookMyShow: direct app/site bookings at partner cinemas only; individual cinema-site referrals excluded. 250-point calendar-month cap, refunds/reversals excluded; debit-card payment necessary.\"]",
+      "quotation": "Offer valid only users coming directly to BookMyShow ... not via individual cinema sites; maximum 250 cashback points/calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/BookMyShow-Terms-and-Condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-6",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-34",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"International cashback: shopping transaction at least INR200, outside India/Nepal/Bhutan, non-INR transaction currency. No overseas ATM reward; 350-point calendar-month cap.\"]",
+      "quotation": "Minimum shopping transaction INR200; any country other than India/Nepal/Bhutan and currency other than INR; maximum 350 cashback points/calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/International-Transactions-Terms-and-Conditions.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-7",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-35",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "12",
+      "quotation": "Cashback points Terms: minimum redemption 250; redeem NetBanking/Mobile Banking; product-feature points lapse in 12 months; promotional cashback in 3 months; no redemption after account closure; points not transferred on upgrade; joint-account cumulative cap 750/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-36",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"cashback points\"",
+      "quotation": "Cashback points Terms: minimum redemption 250; redeem NetBanking/Mobile Banking; product-feature points lapse in 12 months; promotional cashback in 3 months; no redemption after account closure; points not transferred on upgrade; joint-account cumulative cap 750/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-37",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"value_per_point_inr\":null,\"min_points\":250,\"fee_inr\":null,\"method\":\"NetBanking / Mobile Banking\",\"notes\":\"Point-to-INR conversion not verified. Product points expire in 12 months; promotional points in 3 months. Account-level aggregate 750-point monthly cap; account closure and card upgrade restrictions apply.\"}]",
+      "quotation": "Cashback points Terms: minimum redemption 250; redeem NetBanking/Mobile Banking; product-feature points lapse in 12 months; promotional cashback in 3 months; no redemption after account closure; points not transferred on upgrade; joint-account cumulative cap 750/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-38",
+      "paths": [
+        "lifestyle_and_perks.golf.enabled"
+      ],
+      "topic": "lifestyle_and_perks.golf.enabled",
+      "reported_value_json": "true",
+      "quotation": "Golf Offer: 4 complimentary rounds/calendar year at most 1/month; 12 lessons/calendar year at most 1/month. Eligible Platinum Mastercard World and Visa Signature with ₹10,000 previous-quarter spends; spend prerequisite waived within 90 days issuance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-39",
+      "paths": [
+        "lifestyle_and_perks.golf.spend_condition_inr"
+      ],
+      "topic": "lifestyle_and_perks.golf.spend_condition_inr",
+      "reported_value_json": "10000",
+      "quotation": "Golf Offer: 4 complimentary rounds/calendar year at most 1/month; 12 lessons/calendar year at most 1/month. Eligible Platinum Mastercard World and Visa Signature with ₹10,000 previous-quarter spends; spend prerequisite waived within 90 days issuance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-40",
+      "paths": [
+        "lifestyle_and_perks.golf.spend_condition_period"
+      ],
+      "topic": "lifestyle_and_perks.golf.spend_condition_period",
+      "reported_value_json": "\"previous calendar quarter; first 90 days exception subject to eligibility\"",
+      "quotation": "Golf Offer: 4 complimentary rounds/calendar year at most 1/month; 12 lessons/calendar year at most 1/month. Eligible Platinum Mastercard World and Visa Signature with ₹10,000 previous-quarter spends; spend prerequisite waived within 90 days issuance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-41",
+      "paths": [
+        "lifestyle_and_perks.golf.notes"
+      ],
+      "topic": "lifestyle_and_perks.golf.notes",
+      "reported_value_json": "\"Network-specific Platinum Mastercard World/Visa Signature programme: 4 rounds annually (max 1/month) plus 12 lessons annually (max 1/month). 50% green-fee discount beyond complimentary allotment; not universal for every network/tier.\"",
+      "quotation": "Golf Offer: 4 complimentary rounds/calendar year at most 1/month; 12 lessons/calendar year at most 1/month. Eligible Platinum Mastercard World and Visa Signature with ₹10,000 previous-quarter spends; spend prerequisite waived within 90 days issuance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-42",
+      "paths": [
+        "operational_and_friction.perk_booking_lead_time_notes"
+      ],
+      "topic": "operational_and_friction.perk_booking_lead_time_notes",
+      "reported_value_json": "\"Visa golf terms: book 5 clear days ahead; cancellation/rescheduling within 3 clear days not accepted and charged fully; availability limited; only green fee included; extras payable; benefit non-transferable.\"",
+      "quotation": "Golf Offer: booking 5 clear days in advance; no cancellation/rescheduling within 3 clear days; only Green Fees complimentary; Golf Program completely non-transferrable.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-43",
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr"
+      ],
+      "topic": "insurance_and_protection.air_accident_cover_inr",
+      "reported_value_json": "30000000",
+      "quotation": "Platinum: Base ₹5 lakh plus accelerated up to ₹10 lakh based on last-twelve-month spend; international air ₹3 crore on ticket purchased with debit card; at least one POS/PG transaction last90 days.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-8",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-44",
+      "paths": [
+        "insurance_and_protection.insurance_claim_conditions"
+      ],
+      "topic": "insurance_and_protection.insurance_claim_conditions",
+      "reported_value_json": "\"₹5 lakh base accident cover plus up to ₹10 lakh accelerated cover conditional on last-12-month spend. At least one POS/PG transaction in last90 days. Air cover requires applicable ticket purchased using debit card. Claim documents at branch within one month of death.\"",
+      "quotation": "Platinum: Base ₹5 lakh plus accelerated up to ₹10 lakh based on last-twelve-month spend; international air ₹3 crore on ticket purchased with debit card; at least one POS/PG transaction last90 days.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/insurance-covers-on-hdfc-bank-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-8",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-45",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Maximum ₹15 lakh total accident sum insured is not unconditional: published spend table reaches it only above ₹5 lakh in one year; variant subject to eligibility.\"]",
+      "quotation": "Spends in One Year: Above 500,000 -> maximum accelerated sum insured including base 1,500,000. Note subject to Debit Card variant.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/accelerated-personal-accidental-death-cover",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-9",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-46",
+      "paths": [
+        "insurance_and_protection.purchase_protection_inr"
+      ],
+      "topic": "insurance_and_protection.purchase_protection_inr",
+      "reported_value_json": "200000",
+      "quotation": "Insurance Benefits: Fire & Burglary items purchased on card up to90 days sum up to ₹2 lakh; checked baggage ₹2 lakh; zero liability fraudulent POS transactions up to30 days before reporting loss.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-47",
+      "paths": [
+        "insurance_and_protection.baggage_loss_or_delay_inr"
+      ],
+      "topic": "insurance_and_protection.baggage_loss_or_delay_inr",
+      "reported_value_json": "200000",
+      "quotation": "Insurance Benefits: Fire & Burglary items purchased on card up to90 days sum up to ₹2 lakh; checked baggage ₹2 lakh; zero liability fraudulent POS transactions up to30 days before reporting loss.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-debit-card-claim-48",
+      "paths": [
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "insurance_and_protection.zero_liability_cover",
+      "reported_value_json": "true",
+      "quotation": "Insurance Benefits: Fire & Burglary items purchased on card up to90 days sum up to ₹2 lakh; checked baggage ₹2 lakh; zero liability fraudulent POS transactions up to30 days before reporting loss.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    }
+  ]
+}

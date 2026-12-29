@@ -4,14 +4,15 @@ import { CardDetail } from '@/components/cards/CardDetail';
 import CardsLayout from '@/layouts/CardsLayout.astro';
 import { inr } from '@/lib/cards/format';
 import { getCardById, loadAllCards } from '@/lib/cards/loader';
-import { hasStaticPage, issuerHref } from '@/lib/cards/paths';
+import { issuerHref } from '@/lib/cards/paths';
 import { absoluteUrl, YMYL_DISCLAIMER } from '@/lib/site';
 
 export function getStaticPaths() {
-  return loadAllCards().filter(hasStaticPage).map((c) => ({ params: { id: c.id } }));
+  return loadAllCards().map((c) => ({ params: { id: c.id } }));
 }
 const card = getCardById(Astro.params.id as string)!;
-const fee = card.fees.annualInr === null ? '' : ` Annual fee ${inr(card.fees.annualInr)} before GST.`;
+const annualFee = card.detail ? card.detail.fees_and_charges.annual_fee_inr : card.fees.annualInr;
+const fee = annualFee === null ? '' : ` Recorded annual fee ${inr(annualFee)}; confirm tax treatment with the issuer.`;
 const crumbs = [
   { label: 'Oriz', href: 'https://oriz.in/' },
   { label: 'Cards', href: '/' },

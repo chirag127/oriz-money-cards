@@ -1,0 +1,3210 @@
+{
+  "cardId": "hdfc-marriott-bonvoy-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "title": "Marriott Bonvoy HDFC Bank Credit Card — HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/fees-and-charges",
+      "title": "Marriott Bonvoy HDFC Bank Credit Card Fees & Charges"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "title": "Terms and Conditions — Marriott Bonvoy HDFC Bank Credit Card; published19October2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "title": "Marriott Bonvoy HDFC Bank Credit Card lounge terms; published6October2025"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf",
+      "title": "Golf Access Terms and Conditions — Marriott Bonvoy HDFC Bank Credit Card"
+    },
+    {
+      "url": "https://www.marriott.com/credit-cards/india-credit-cards.mi",
+      "title": "Marriott Bonvoy HDFC Bank Credit Card — Marriott official India card page"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "HDFC Bank Part I Key Fact Statement cum Most Important Terms & Conditions — updated 21 December 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-1",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Marriott Bonvoy HDFC Bank Credit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.co_brand_partner",
+      "value": "Marriott Bonvoy",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-2",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Marriott Bonvoy HDFC Bank Credit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-3",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "The HDFC Bank Marriott Bonvoy Credit Card is enabled for contactless payments",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_salaried",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-4",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Salaried: Nationality Indian; Age21–60years; Net Monthly Income >Rs1,00,000",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_salaried",
+      "value": 60,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-5",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Salaried: Age21–60years",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_self_employed",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-6",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Self Employed: Age21–65years",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_self_employed",
+      "value": 65,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-7",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Self Employed: Age21–65years",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "value": 100000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-8",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Net Monthly Income >Rs1,00,000",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_income_self_employed_itr_inr",
+      "value": 1500000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-9",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Annual ITR >₹15lakh per annum",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.income_disclosed",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-10",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Net Monthly Income >Rs1,00,000; Annual ITR >₹15lakh",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.customer_care_phone",
+      "value": "1800 266 3310; overseas 022-6171 7606",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-12",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "HDFC Bank Customer Service:24*7 Helpline-Toll-Free1800 266 3310; Landline022-6171 7606",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.lost_card_cover_inr",
+      "value": 900000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-13",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Insurance Benefits: Loss liability cover of up to INR900,000",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.insurance_claim_conditions",
+      "value": "Product page lists baggage/documents/flight delay up toUSD250, air accidentUSD12,500 and medicalUSD18,750; policy conditions not verified. No conversion to INR or cash valuation. Credit shield up toINR100,000 and loss liability up toINR900,000 are distinct.",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-14",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "quotation": "Insurance Benefits: Delay or loss of checked-in baggage ...$250; Loss of travel documents ...$250; Flight delay ...$250; Air accidental ...$12,500; Emergency medical ...$18,750; Credit shield INR100,000; Loss liability INR900,000.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 3000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-15",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-2",
+      "quotation": "joining or renewal membership fee of ₹3,000 plus applicable taxes",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 3000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-16",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-2",
+      "quotation": "joining or renewal membership fee of ₹3,000 plus applicable taxes",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.reward_terms_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-17",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Terms and Conditions-Marriott Bonvoy HDFC Bank Credit Card; Published as on19.10.2026",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.indian_citizen_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-18",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Disclaimer: Valid for Indian Citizens and residents only.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "Hotel loyalty points",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-19",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Marriott Bonvoy Points will be awarded only in the Primary Cardmember’s Marriott Bonvoy Member Account.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Marriott Bonvoy Point",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-20",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Marriott Bonvoy Points",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_points",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-21",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Non EMI Spends on all other Eligible Spend categories |2 Marriott Bonvoy Points per₹150",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_spend_unit_inr",
+      "value": 150,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-22",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "2 Marriott Bonvoy Points per₹150",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "2 Marriott Bonvoy Points per INR150 on other eligible non-EMI purchases. Grocery earns only up toINR150,000 monthly spend/2,000 points. Points automatically transfer after billing cycle; allow up to12weeks; only points in Marriott account redeemable. No fixed cash value.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-23",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Other Eligible Spend categories2Points/₹150; grocery thresholdINR1.5Lakh ... will not earn Points ... remainder month. Automatically transferred ... after end ... billing cycle; allow up to12weeks; Only Points reflecting ... Marriott ... may be redeemed.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.accelerated_rules",
+      "value": [
+        {
+          "category": "Direct participating Marriott properties/owned retail",
+          "earn_rate_raw": "8points/INR150 up toINR1,000,000 monthly spend;2points thereafter",
+          "period": "month",
+          "conditions": "Non-EMI direct charges; excludes Homes&Villas, third-party-operated outlets/services; no stacking with4points category.",
+          "reward_pct": null,
+          "spend_min_inr": null,
+          "spend_max_inr": 1000000,
+          "monthly_cap_inr": null
+        },
+        {
+          "category": "Travel, dining, entertainment",
+          "earn_rate_raw": "4points/INR150 up toINR500,000 monthly spend;2points thereafter",
+          "period": "month",
+          "conditions": "Non-EMI,MCC-defined; does not stack with8points Marriott earning.",
+          "reward_pct": null,
+          "spend_min_inr": null,
+          "spend_max_inr": 500000,
+          "monthly_cap_inr": null
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-24",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Earn table:8Points/₹150 ... monthlyINR10Lakh ... above2Points;4Points/₹150 ... monthlyINR5Lakh ... above2Points ... will not earn additional4 ... excluding Homes&Villas. Purchases third-party services ... not eligible8.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "method": "Marriott Bonvoy program awards",
+          "value_per_point_inr": null,
+          "min_points": null,
+          "fee_inr": null,
+          "notes": "Participating hotels,Moments,flights and merchandise under program rules; no exchange for cash/prizes/credit. Points earned by card may be ineligible for certain awards. Points remain valid with eligible activity at least once per24months; fixed earning-date expiry not asserted."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-25",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Redemption: Points will not expire ... qualifying earning or redemption ... at least once every24months. Redeem ... hotels,Moments,flights ... merchandise ... may not be exchanged ... cash,prizes,or credit. Card-earned ... may not be redeemable for certain Award Redemptions.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "EMI",
+        "Online gaming",
+        "Fuel",
+        "Wallet/gift/prepaid card loads",
+        "Voucher purchases",
+        "Cash advances",
+        "Outstanding-balance payments",
+        "Card fees and charges",
+        "Government",
+        "Rent"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-26",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Exclusions: EMI payments; Online gaming; Fuel payments; Wallet ...gift or prepaid ...voucher purchases; Cash advances; outstanding balances; fees ...charges; Government-related; Rental",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_mccs",
+      "value": [
+        "6540"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-27",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "prepaid card/gift card/wallet load ...voucher purchases ...MCC6540 ... not ... Points",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.renewal_benefit_description",
+      "value": "One15,000-point Free Night Award each subsequent anniversary year within6weeks after fee levy; valid12months; primary only. Standard room, availability restrictions, excludes breakfast; incidental/resort fees can remain payable. Nontransferable, no cash/point conversion.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-28",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Renewal Benefit Every Anniversary Year: oneFNA within6weeks after Fee Levy ... valid12months ... up to15,000Points. FNA valid standard room only; Breakfast not included; ...resort fees ...incidental; primary ...not transferable ...not ...cash or converted intoPoints.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.co_brand_lock_in_risk",
+      "value": "Card points credit only primary Marriott account, including supplementary spends; bank allows up to12weeks. FNA/ENC/status tied to active linked membership, fee and card good standing; closure can remove awards/status.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-30",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Points ...only Primary ...supplementary spending ...credited Primary. allow up to12weeks. If ...closes ...after Fee Realisation ...Free Night Awards removed ...Silver Elite Status removed ...Elite Night Credit ...removed within60days.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-31",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "12 complimentary visits to domestic lounges within India ...each year",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.visits_count",
+      "value": 12,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-32",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "12 complimentary visits ...within India ...each year",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.period",
+      "value": "year; within India including international terminals",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-33",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "within India (both at domestic and international terminals) ...each year",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.addon_eligible",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-34",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Primary Cardmember and Supplementary Cardmembers can utilize ...guests ...not eligible",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-35",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "12 complimentary visits to international lounges outside India ...each year",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.visits_count",
+      "value": 12,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-36",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "12 complimentary visits ...outside India ...each year",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.period",
+      "value": "year; outside India",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-37",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "12 complimentary visits ...outside India ...each year",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.addon_eligible",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-38",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Primary ...Supplementary ...utilize ...guests ...not eligible",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.lounge_terms_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-40",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-4",
+      "quotation": "MARRIOTT BONVOY HDFC BANK CREDIT CARD; Published06.10.2025",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.network_program",
+      "value": "Diners lounge access",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-41",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-4",
+      "quotation": "24 Airport lounge access to all the Diners Lounges in India and worldwide for primary and add-on card members.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.network_program",
+      "value": "Diners lounge access",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-42",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-4",
+      "quotation": "24 Airport lounge access to all the Diners Lounges in India and worldwide",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.lounge_redemption_method",
+      "value": "Present own valid card; nominal validation swipe required; excess quota may decline. Primary/add-on present individual cards. Extras and extended stays can cost; lounge may limit stay to2–3hours; not transferable or encashable.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-43",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-4",
+      "quotation": "card ...validated ...nominal charge ...exceeded quota ...declined. Primary Card and Add on ...individual cards ...additional charge ...maximum stay ...2-3hours ...not transferable ...cannot be encashed.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-44",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-5",
+      "quotation": "2Complimentary golf lessons per quarter ...2Complimentary Golf course access per quarter",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.notes",
+      "value": "Two lessons per quarter at Indian ranges, minimum30minutes, instructor and50balls included; two course accesses per quarter at selected domestic/international courses. Booking via concierge only, subject to availability; not transferable. Guests/equipment/caddies/food extra.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-45",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-5",
+      "quotation": "A1:2lessons/quarter ...minimum30minutes ...instructor ...50golf balls. A2:2course access/quarter ...India ...internationally. FAQs:all bookings ...GolfConcierge; equipment,F&B,caddy extra. T&C:exclusive ...non-transferable.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.perk_booking_lead_time_notes",
+      "value": "Golf: domestic booking4clear days, international15clear days; document also caps advance bookings at14days—unresolved. Domestic cancel>=1clear day, international>=4clear days; otherwise INR500/person. One booking at a time; handicap certificate mandatory internationally.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-46",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-5",
+      "quotation": "FAQs:Domestic4clear days; International15clear days; cancellationONE/FOURclear days ...INR500/person; mandatory valid handicap ...international. T&C:max14days in advance ...one booking at a time.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.co_brand_url",
+      "value": "https://www.marriott.com/credit-cards/india-credit-cards.mi",
+      "sourceUrl": "https://www.marriott.com/credit-cards/india-credit-cards.mi",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-47",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-6",
+      "quotation": "Marriott Bonvoy HDFC Bank Credit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-48",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; Updated on 21th December’26",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-49",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(v), finance charge table: All other variants | 3.75% | 45.0%",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_apr_pct",
+      "value": 45,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-50",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(v), finance charge table: All other variants | 3.75% | 45.0%",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-51",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher would be levied on the amount withdrawn.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-52",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-53",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(iv): The interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-54",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(iv): The interest free credit period could range from 20 to 50 days.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-55",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(p): With effect from 15th May 2026, a Markup fee of 1.75% ... transactions carried out in Indian Currency at an international location or at merchants ... located in India but registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-56",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(o): Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.rent_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-57",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(k): 1% fee on transaction amount ... rental transactions ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-58",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(s): 1% fee ... utility spends exceeding Rs 50,000 per Calendar month for consumer cards ... total Utility spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_threshold_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-59",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(s): utility spends exceeding Rs 50,000 per Calendar month for consumer cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-60",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(t): 1% fee ... Education transactions done through third party applications ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_third_party_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-61",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(t): Education transactions done directly through college / school websites or through POS machines at their premises will not be charged. International Education transactions will not be charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-62",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(w): Wallet Loading (excl PayZapp) ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... total wallet loading spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-63",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(w): Wallet loading spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-64",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(v): Online Skill based Gaming ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... capped at Rs 4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-65",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(v): Online Skill based Gaming spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-66",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(r): Fuel Charges: 1% fee ... Fuel transaction exceeding Rs 15,000 for consumer cards ... total transacted amount ... capped at Rs 4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "value": 15000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-67",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(r): Fuel transaction exceeding Rs 15,000 for consumer cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-68",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(b): Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 550,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-69",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(b): subject to a minimum of ₹550.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-70",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "value": 450,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-71",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-72",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(e): Cash Processing Fee: ₹100 ... card payments made by depositing in HDFC Bank branches or ATMs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_joining_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-73",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(q): Add-on Card Fee: Lifetime Free",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-74",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "quotation": "A(q): Add-on Card Fee: Lifetime Free",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_addon_available",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "evidence_id": "hdfc-marriott-bonvoy-credit-card-claim-75",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "quotation": "Primary Cardmember and Supplementary Cardmembers can utilize the lounge access benefit.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "title": "Marriott Bonvoy HDFC Bank Credit Card — HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/fees-and-charges",
+      "title": "Marriott Bonvoy HDFC Bank Credit Card Fees & Charges",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "title": "Terms and Conditions — Marriott Bonvoy HDFC Bank Credit Card; published19October2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "title": "Marriott Bonvoy HDFC Bank Credit Card lounge terms; published6October2025",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-5",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf",
+      "title": "Golf Access Terms and Conditions — Marriott Bonvoy HDFC Bank Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-6",
+      "url": "https://www.marriott.com/credit-cards/india-credit-cards.mi",
+      "title": "Marriott Bonvoy HDFC Bank Credit Card — Marriott official India card page",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "HDFC Bank Part I Key Fact Statement cum Most Important Terms & Conditions — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "operational_and_friction.perk_booking_lead_time_notes"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Golf PDF requires15clear days for international bookings but limits all advance bookings to14days. Both retained; booking feasibility not assumed.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.renewal_benefit_value_inr",
+        "fees_and_charges.renewal_benefit_description",
+        "benefits_catalog",
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "lifestyle_and_perks.movies.max_discount_inr",
+        "lifestyle_and_perks.movies.uses_per_month",
+        "lifestyle_and_perks.movies.min_tickets",
+        "lifestyle_and_perks.movies.spend_condition_inr",
+        "lifestyle_and_perks.movies.platform",
+        "lifestyle_and_perks.movies.offer_type",
+        "lifestyle_and_perks.movies.spend_condition_period",
+        "lifestyle_and_perks.movies.enabled",
+        "lifestyle_and_perks.dining.discount_pct",
+        "lifestyle_and_perks.dining.monthly_cap_inr",
+        "lifestyle_and_perks.dining.min_bill_inr",
+        "lifestyle_and_perks.dining.program",
+        "lifestyle_and_perks.dining.notes",
+        "lifestyle_and_perks.dining.enabled",
+        "lifestyle_and_perks.rupay_select_and_wellness.spa_sessions",
+        "lifestyle_and_perks.rupay_select_and_wellness.gym_membership",
+        "lifestyle_and_perks.rupay_select_and_wellness.health_checkup",
+        "lifestyle_and_perks.rupay_select_and_wellness.pharmacy_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_memberships",
+        "lifestyle_and_perks.rupay_select_and_wellness.cab_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.concierge_24x7",
+        "lifestyle_and_perks.rupay_select_and_wellness.airport_meet_and_greet",
+        "lifestyle_and_perks.rupay_select_and_wellness.roadside_assistance",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_membership_names"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Partner overview says Silver Elite on activation; HDFC detailed19October2026 terms say on approval subject to up-to8weeks and active/good-standing account. Detailed terms govern.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.renewal_benefit_value_inr",
+        "fees_and_charges.renewal_benefit_description",
+        "benefits_catalog",
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "lifestyle_and_perks.movies.max_discount_inr",
+        "lifestyle_and_perks.movies.uses_per_month",
+        "lifestyle_and_perks.movies.min_tickets",
+        "lifestyle_and_perks.movies.spend_condition_inr",
+        "lifestyle_and_perks.movies.platform",
+        "lifestyle_and_perks.movies.offer_type",
+        "lifestyle_and_perks.movies.spend_condition_period",
+        "lifestyle_and_perks.movies.enabled",
+        "lifestyle_and_perks.dining.discount_pct",
+        "lifestyle_and_perks.dining.monthly_cap_inr",
+        "lifestyle_and_perks.dining.min_bill_inr",
+        "lifestyle_and_perks.dining.program",
+        "lifestyle_and_perks.dining.notes",
+        "lifestyle_and_perks.dining.enabled",
+        "lifestyle_and_perks.rupay_select_and_wellness.spa_sessions",
+        "lifestyle_and_perks.rupay_select_and_wellness.gym_membership",
+        "lifestyle_and_perks.rupay_select_and_wellness.health_checkup",
+        "lifestyle_and_perks.rupay_select_and_wellness.pharmacy_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_memberships",
+        "lifestyle_and_perks.rupay_select_and_wellness.cab_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.concierge_24x7",
+        "lifestyle_and_perks.rupay_select_and_wellness.airport_meet_and_greet",
+        "lifestyle_and_perks.rupay_select_and_wellness.roadside_assistance",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_membership_names",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "HDFC page anniversary special promotion ended30November2026; not recorded as active.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.renewal_benefit_value_inr",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "fees_and_charges.renewal_benefit_description",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "lifestyle_and_perks.movies.max_discount_inr",
+        "lifestyle_and_perks.movies.uses_per_month",
+        "lifestyle_and_perks.movies.min_tickets",
+        "lifestyle_and_perks.movies.spend_condition_inr",
+        "lifestyle_and_perks.movies.platform",
+        "lifestyle_and_perks.movies.offer_type",
+        "lifestyle_and_perks.movies.spend_condition_period",
+        "lifestyle_and_perks.movies.enabled",
+        "lifestyle_and_perks.dining.discount_pct",
+        "lifestyle_and_perks.dining.monthly_cap_inr",
+        "lifestyle_and_perks.dining.min_bill_inr",
+        "lifestyle_and_perks.dining.program",
+        "lifestyle_and_perks.dining.notes",
+        "lifestyle_and_perks.dining.enabled",
+        "lifestyle_and_perks.rupay_select_and_wellness.spa_sessions",
+        "lifestyle_and_perks.rupay_select_and_wellness.gym_membership",
+        "lifestyle_and_perks.rupay_select_and_wellness.health_checkup",
+        "lifestyle_and_perks.rupay_select_and_wellness.pharmacy_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_memberships",
+        "lifestyle_and_perks.rupay_select_and_wellness.cab_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.concierge_24x7",
+        "lifestyle_and_perks.rupay_select_and_wellness.airport_meet_and_greet",
+        "lifestyle_and_perks.rupay_select_and_wellness.roadside_assistance",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_membership_names",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Detailed terms allow15,000-point FNA top-up; current broader Marriott program top-up rule not independently resolved. No higher top-up value inferred.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No hotel cash prices, benefit resale valuation, award transferability beyond explicit prohibition or current lounge shared-cap allocation established.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "operational_and_friction.perk_booking_lead_time_notes"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Golf/airport validation charge amount not quantified; insurance policy exclusions and claim proof not examined, USD amounts not converted.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Fees plus applicable taxes; no inferred tax rate. Strict salary/ITR greater-than thresholds; no approval or credit-limit guarantee.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Existing overlay differs from reviewed report",
+      "status": "conflicting",
+      "reason": "No automatic equivalence or precedence was inferred. Existing evidence: [{\"path\":\"rewards.base_earn_raw\",\"value\":\"2 Marriott Bonvoy Points per INR150 on other eligible non-EMI spend. Groceries earn only up to INR150,000 spend per month (maximum 2,000 points); no grocery points above that monthly threshold. Points automatically transfer to the primary member's Marriott account after each billing cycle; allow up to 12 weeks. No cash conversion rate is established.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\"}]; report evidence: [{\"path\":\"rewards.base_earn_raw\",\"value\":\"2 Marriott Bonvoy Points per INR150 on other eligible non-EMI purchases. Grocery earns only up toINR150,000 monthly spend/2,000 points. Points automatically transfer after billing cycle; allow up to12weeks; only points in Marriott account redeemable. No fixed cash value.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Other Eligible Spend categories2Points/₹150; grocery thresholdINR1.5Lakh ... will not earn Points ... remainder month. Automatically transferred ... after end ... billing cycle; allow up to12weeks; Only Points reflecting ... Marriott ... may be redeemed.\",\"checkedAt\":\"2026-12-29\"}]",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "Existing overlay differs from reviewed report",
+      "status": "conflicting",
+      "reason": "No automatic equivalence or precedence was inferred. Existing evidence: [{\"path\":\"rewards.accelerated_rules\",\"value\":[{\"category\":\"Participating Marriott Bonvoy properties and Marriott-owned/managed retail\",\"earn_rate_raw\":\"8 points per INR150 up to INR1,000,000 monthly spend; 2 points per INR150 thereafter\",\"reward_pct\":null,\"spend_min_inr\":null,\"spend_max_inr\":1000000,\"monthly_cap_inr\":null,\"period\":\"month\",\"conditions\":\"Eligible non-EMI direct charges only; excludes Homes & Villas. Third-party-operated outlets and third-party services do not qualify for 8-point earning. Monthly thresholds reset to zero.\"},{\"category\":\"Travel, dining and entertainment\",\"earn_rate_raw\":\"4 points per INR150 up to INR500,000 monthly spend; 2 points per INR150 thereafter\",\"reward_pct\":null,\"spend_min_inr\":null,\"spend_max_inr\":500000,\"monthly_cap_inr\":null,\"period\":\"month\",\"conditions\":\"Eligible non-EMI MCC-defined categories; does not stack with 8-point Marriott earning. Monthly thresholds reset to zero.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\"}]; report evidence: [{\"path\":\"rewards.accelerated_rules\",\"value\":[{\"category\":\"Direct participating Marriott properties/owned retail\",\"earn_rate_raw\":\"8points/INR150 up toINR1,000,000 monthly spend;2points thereafter\",\"period\":\"month\",\"conditions\":\"Non-EMI direct charges; excludes Homes&Villas, third-party-operated outlets/services; no stacking with4points category.\",\"reward_pct\":null,\"spend_min_inr\":null,\"spend_max_inr\":1000000,\"monthly_cap_inr\":null},{\"category\":\"Travel, dining, entertainment\",\"earn_rate_raw\":\"4points/INR150 up toINR500,000 monthly spend;2points thereafter\",\"period\":\"month\",\"conditions\":\"Non-EMI,MCC-defined; does not stack with8points Marriott earning.\",\"reward_pct\":null,\"spend_min_inr\":null,\"spend_max_inr\":500000,\"monthly_cap_inr\":null}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Earn table:8Points/₹150 ... monthlyINR10Lakh ... above2Points;4Points/₹150 ... monthlyINR5Lakh ... above2Points ... will not earn additional4 ... excluding Homes&Villas. Purchases third-party services ... not eligible8.\",\"checkedAt\":\"2026-12-29\"}]",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Existing overlay differs from reviewed report",
+      "status": "conflicting",
+      "reason": "No automatic equivalence or precedence was inferred. Existing evidence: [{\"path\":\"exclusions.no_reward_categories\",\"value\":[\"EMI payments\",\"Online gaming\",\"Fuel\",\"Wallet loads\",\"Gift/prepaid card loads and voucher purchases\",\"Cash advances\",\"Outstanding-balance payments\",\"Card fees and charges\",\"Government transactions\",\"Rent\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\"}]; report evidence: [{\"path\":\"exclusions.no_reward_categories\",\"value\":[\"EMI\",\"Online gaming\",\"Fuel\",\"Wallet/gift/prepaid card loads\",\"Voucher purchases\",\"Cash advances\",\"Outstanding-balance payments\",\"Card fees and charges\",\"Government\",\"Rent\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Exclusions: EMI payments; Online gaming; Fuel payments; Wallet ...gift or prepaid ...voucher purchases; Cash advances; outstanding balances; fees ...charges; Government-related; Rental\",\"checkedAt\":\"2026-12-29\"}]",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.renewal_benefit_description"
+      ],
+      "topic": "Existing overlay differs from reviewed report",
+      "status": "conflicting",
+      "reason": "No automatic equivalence or precedence was inferred. Existing evidence: [{\"path\":\"fees_and_charges.renewal_benefit_description\",\"value\":\"One Free Night Award each subsequent anniversary year, within 6 weeks after fee levy, valid 12 months, redemption up to 15,000 Marriott Bonvoy Points; primary cardmember only, not transferable, not redeemable for cash or points.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\"}]; report evidence: [{\"path\":\"fees_and_charges.renewal_benefit_description\",\"value\":\"One15,000-point Free Night Award each subsequent anniversary year within6weeks after fee levy; valid12months; primary only. Standard room, availability restrictions, excludes breakfast; incidental/resort fees can remain payable. Nontransferable, no cash/point conversion.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Renewal Benefit Every Anniversary Year: oneFNA within6weeks after Fee Levy ... valid12months ... up to15,000Points. FNA valid standard room only; Breakfast not included; ...resort fees ...incidental; primary ...not transferable ...not ...cash or converted intoPoints.\",\"checkedAt\":\"2026-12-29\"}]",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ]
+    },
+    {
+      "paths": [
+        "benefits_catalog"
+      ],
+      "topic": "Existing overlay differs from reviewed report",
+      "status": "conflicting",
+      "reason": "No automatic equivalence or precedence was inferred. Existing evidence: [{\"path\":\"benefits_catalog\",\"value\":[{\"benefit_id\":\"marriott-annual-free-night\",\"benefit_name\":\"Welcome / renewal Free Night Award\",\"category\":\"hotel\",\"effective_from\":\"2026-10-01\",\"quantity_per_year\":1,\"unit\":\"Free Night Award, up to 15,000 Marriott Bonvoy Points\",\"issuer_terms\":{\"entitlement_quantity\":1,\"entitlement_period\":null,\"qualifying_spend_inr\":null,\"qualifying_period\":null,\"spend_basis\":null,\"excluded_transaction_types\":[],\"choice_group_id\":null,\"choice_limit\":null,\"prerequisites\":[\"Primary cardmember only; fee levy required for customers onboarded from 2026-10-01 and for renewal.\"],\"fulfillment\":{\"claim_channel\":null,\"delay\":{\"value\":42,\"unit\":\"days\",\"anchor\":\"fee_levy\"},\"claim_window\":null,\"usage_validity\":{\"value\":12,\"unit\":\"months\",\"anchor\":\"award_issuance\"},\"restrictions\":[\"Issued within 6 weeks, expires after 12 months, standard room subject to availability; breakfast excluded, mandatory resort/incidental fees may apply.\",\"Not transferable, cash-redeemable or convertible to points.\"]},\"transfer_allowed\":false,\"gifting_allowed\":null,\"resale_allowed\":null,\"evidence_ids\":[]},\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":null}},{\"benefit_id\":\"marriott-milestone-600000\",\"benefit_name\":\"Free Night Award at INR600,000 eligible anniversary-year spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"Free Night Award, up to 15,000 Marriott Bonvoy Points\",\"issuer_terms\":{\"entitlement_quantity\":1,\"entitlement_period\":{\"kind\":\"membership_year\",\"count\":1,\"anchor\":\"card_anniversary\",\"relative_offset\":0},\"qualifying_spend_inr\":600000,\"qualifying_period\":{\"kind\":\"membership_year\",\"count\":1,\"anchor\":\"card_anniversary\",\"relative_offset\":0},\"spend_basis\":{\"date_basis\":null,\"amount_basis\":\"net_of_reversals\"},\"excluded_transaction_types\":[],\"choice_group_id\":null,\"choice_limit\":null,\"prerequisites\":[\"Eligible spends within anniversary year, net of returns/refunds and excluding non-eligible transactions.\"],\"fulfillment\":{\"claim_channel\":null,\"delay\":null,\"claim_window\":null,\"usage_validity\":{\"value\":12,\"unit\":\"months\",\"anchor\":\"award_issuance\"},\"restrictions\":[\"Same 12-month validity, standard-room availability, nontransferability and additional-fee conditions as the annual Free Night Award.\"]},\"transfer_allowed\":false,\"gifting_allowed\":null,\"resale_allowed\":null,\"evidence_ids\":[]},\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":600000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":null}},{\"benefit_id\":\"marriott-milestone-900000\",\"benefit_name\":\"Additional Free Night Award at INR900,000 eligible anniversary-year spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"Free Night Award, up to 15,000 Marriott Bonvoy Points\",\"issuer_terms\":{\"entitlement_quantity\":1,\"entitlement_period\":{\"kind\":\"membership_year\",\"count\":1,\"anchor\":\"card_anniversary\",\"relative_offset\":0},\"qualifying_spend_inr\":900000,\"qualifying_period\":{\"kind\":\"membership_year\",\"count\":1,\"anchor\":\"card_anniversary\",\"relative_offset\":0},\"spend_basis\":{\"date_basis\":null,\"amount_basis\":\"net_of_reversals\"},\"excluded_transaction_types\":[],\"choice_group_id\":null,\"choice_limit\":null,\"prerequisites\":[\"Additional award on eligible anniversary-year spend.\"],\"fulfillment\":{\"claim_channel\":null,\"delay\":null,\"claim_window\":null,\"usage_validity\":{\"value\":12,\"unit\":\"months\",\"anchor\":\"award_issuance\"},\"restrictions\":[\"Same Free Night Award restrictions and fees.\"]},\"transfer_allowed\":false,\"gifting_allowed\":null,\"resale_allowed\":null,\"evidence_ids\":[]},\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":900000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":null}},{\"benefit_id\":\"marriott-milestone-1500000\",\"benefit_name\":\"Additional Free Night Award at INR1,500,000 eligible anniversary-year spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"Free Night Award, up to 15,000 Marriott Bonvoy Points\",\"issuer_terms\":{\"entitlement_quantity\":1,\"entitlement_period\":{\"kind\":\"membership_year\",\"count\":1,\"anchor\":\"card_anniversary\",\"relative_offset\":0},\"qualifying_spend_inr\":1500000,\"qualifying_period\":{\"kind\":\"membership_year\",\"count\":1,\"anchor\":\"card_anniversary\",\"relative_offset\":0},\"spend_basis\":{\"date_basis\":null,\"amount_basis\":\"net_of_reversals\"},\"excluded_transaction_types\":[],\"choice_group_id\":null,\"choice_limit\":null,\"prerequisites\":[\"Maximum three additional milestone awards per anniversary year.\"],\"fulfillment\":{\"claim_channel\":null,\"delay\":null,\"claim_window\":null,\"usage_validity\":{\"value\":12,\"unit\":\"months\",\"anchor\":\"award_issuance\"},\"restrictions\":[\"Same Free Night Award restrictions and fees.\"]},\"transfer_allowed\":false,\"gifting_allowed\":null,\"resale_allowed\":null,\"evidence_ids\":[]},\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":1500000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":null}}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\"}]; report evidence: [{\"path\":\"benefits_catalog\",\"value\":[{\"benefit_id\":\"marriott-annual-free-night\",\"benefit_name\":\"Welcome/renewal Free Night Award\",\"category\":\"hotel\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"one FNA up to15,000 Marriott Bonvoy Points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"For onboardings from1October2026, within6weeks of fee levy; earlier onboardings eligible INR500 transaction or fee levy whichever earlier. Renewal each anniversary after fee levy. Valid12months; standard room availability; breakfast excluded; resort/incidental charges extra; nontransferable.\"}},{\"benefit_id\":\"marriott-milestone-600000\",\"benefit_name\":\"FNA atINR600,000 eligible annual spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"FNA up to15,000points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":600000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Eligible anniversary-year spend net of returns/refunds; primary only; valid12months; account open/not default; standard-room availability.\"}},{\"benefit_id\":\"marriott-milestone-900000\",\"benefit_name\":\"Additional FNA atINR900,000 eligible annual spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"FNA up to15,000points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":900000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Additional to600,000 award; same anniversary-year and eligibility restrictions.\"}},{\"benefit_id\":\"marriott-milestone-1500000\",\"benefit_name\":\"Additional FNA atINR1,500,000 eligible annual spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"FNA up to15,000points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":1500000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Maximum3 additional milestone awards per anniversary year; same restrictions.\"}},{\"benefit_id\":\"marriott-elite-night-credits\",\"benefit_name\":\"Ten Elite Night Credits\",\"category\":\"loyalty status\",\"effective_from\":null,\"quantity_per_year\":10,\"unit\":\"Elite Night Credits\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"From1October2026 onboardings, credit within6weeks after fee levy; expire31December regardless of acquisition month. Primary active linked Marriott account only; maximum10/year; multiple qualifying cards do not automatically stack.\"}}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"FNA: from1October2026 ...within6weeks after Fee Levy; earlier ...Rs500 or levy ...whichever earlier; subsequent Anniversary Year ...one. Milestones:1FNA INR6lakh;1additional INR9lakh;1additional INR15lakh; maximum3additional. ENC:10 ...within6weeks ...Fee Levy; expire31December; primary only; maximum10 per year.\",\"checkedAt\":\"2026-12-29\"}]",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "Existing overlay differs from reviewed report",
+      "status": "conflicting",
+      "reason": "No automatic equivalence or precedence was inferred. Existing evidence: [{\"path\":\"lounge_access.domestic_airport.period\",\"value\":\"year; lounges within India, including international terminals\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\"}]; report evidence: [{\"path\":\"lounge_access.domestic_airport.period\",\"value\":\"year; within India including international terminals\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"within India (both at domestic and international terminals) ...each year\",\"checkedAt\":\"2026-12-29\"}]",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.international_airport.period"
+      ],
+      "topic": "Existing overlay differs from reviewed report",
+      "status": "conflicting",
+      "reason": "No automatic equivalence or precedence was inferred. Existing evidence: [{\"path\":\"lounge_access.international_airport.period\",\"value\":\"year; lounges outside India\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\"}]; report evidence: [{\"path\":\"lounge_access.international_airport.period\",\"value\":\"year; outside India\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"12 complimentary visits ...outside India ...each year\",\"checkedAt\":\"2026-12-29\"}]",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ]
+    },
+    {
+      "paths": [
+        "lifestyle_and_perks.golf.notes"
+      ],
+      "topic": "Existing overlay differs from reviewed report",
+      "status": "conflicting",
+      "reason": "No automatic equivalence or precedence was inferred. Existing evidence: [{\"path\":\"lifestyle_and_perks.golf.notes\",\"value\":\"2 lessons per quarter at selected Indian driving ranges and 2 golf-course accesses per quarter at selected Indian/international courses; minimum 30-minute lessons. Not converted to a monthly quota; detailed booking conditions apply.\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card\"}]; report evidence: [{\"path\":\"lifestyle_and_perks.golf.notes\",\"value\":\"Two lessons per quarter at Indian ranges, minimum30minutes, instructor and50balls included; two course accesses per quarter at selected domestic/international courses. Booking via concierge only, subject to availability; not transferable. Guests/equipment/caddies/food extra.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf\",\"quote\":\"A1:2lessons/quarter ...minimum30minutes ...instructor ...50golf balls. A2:2course access/quarter ...India ...internationally. FAQs:all bookings ...GolfConcierge; equipment,F&B,caddy extra. T&C:exclusive ...non-transferable.\",\"checkedAt\":\"2026-12-29\"}]",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-5"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_salaried\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card\",\"quote\":\"Salaried: Nationality Indian; Age21–60years; Net Monthly Income >Rs1,00,000\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-4"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_salaried\",\"value\":60,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card\",\"quote\":\"Salaried: Age21–60years\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_self_employed\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card\",\"quote\":\"Self Employed: Age21–65years\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-6"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_self_employed\",\"value\":65,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card\",\"quote\":\"Self Employed: Age21–65years\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-7"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_income_salaried_monthly_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_income_salaried_monthly_inr\",\"value\":100000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card\",\"quote\":\"Net Monthly Income >Rs1,00,000\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-8"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_income_self_employed_itr_inr"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_income_self_employed_itr_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_income_self_employed_itr_inr\",\"value\":1500000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card\",\"quote\":\"Annual ITR >₹15lakh per annum\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-9"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.income_disclosed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.income_disclosed\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card\",\"quote\":\"Net Monthly Income >Rs1,00,000; Annual ITR >₹15lakh\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.official_apply_url"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.official_apply_url",
+      "status": "unavailable",
+      "reason": "Untrusted source or URL target: not independently approved for this issuer/card. Retained as unmapped provenance only. Original claim: {\"path\":\"eligibility_and_application.official_apply_url\",\"value\":\"https://applyonline.hdfc.bank.in/cards/credit-cards.html?CHANNELSOURCE=MRTB&DEDUPE=N&LGcode=MKTG\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card\",\"quote\":\"Apply Now — Marriott Bonvoy HDFC Bank Credit Card\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.indian_citizen_only",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.indian_citizen_only\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Disclaimer: Valid for Indian Citizens and residents only.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-18"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"Hotel loyalty points\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Marriott Bonvoy Points will be awarded only in the Primary Cardmember’s Marriott Bonvoy Member Account.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-19"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"Marriott Bonvoy Point\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Marriott Bonvoy Points\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-20"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_points",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_points\",\"value\":2,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Non EMI Spends on all other Eligible Spend categories |2 Marriott Bonvoy Points per₹150\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-21"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_spend_unit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_spend_unit_inr\",\"value\":150,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"2 Marriott Bonvoy Points per₹150\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"2 Marriott Bonvoy Points per INR150 on other eligible non-EMI purchases. Grocery earns only up toINR150,000 monthly spend/2,000 points. Points automatically transfer after billing cycle; allow up to12weeks; only points in Marriott account redeemable. No fixed cash value.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Other Eligible Spend categories2Points/₹150; grocery thresholdINR1.5Lakh ... will not earn Points ... remainder month. Automatically transferred ... after end ... billing cycle; allow up to12weeks; Only Points reflecting ... Marriott ... may be redeemed.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "Unpromoted report claim: rewards.accelerated_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.accelerated_rules\",\"value\":[{\"category\":\"Direct participating Marriott properties/owned retail\",\"earn_rate_raw\":\"8points/INR150 up toINR1,000,000 monthly spend;2points thereafter\",\"period\":\"month\",\"conditions\":\"Non-EMI direct charges; excludes Homes&Villas, third-party-operated outlets/services; no stacking with4points category.\",\"reward_pct\":null,\"spend_min_inr\":null,\"spend_max_inr\":1000000,\"monthly_cap_inr\":null},{\"category\":\"Travel, dining, entertainment\",\"earn_rate_raw\":\"4points/INR150 up toINR500,000 monthly spend;2points thereafter\",\"period\":\"month\",\"conditions\":\"Non-EMI,MCC-defined; does not stack with8points Marriott earning.\",\"reward_pct\":null,\"spend_min_inr\":null,\"spend_max_inr\":500000,\"monthly_cap_inr\":null}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Earn table:8Points/₹150 ... monthlyINR10Lakh ... above2Points;4Points/₹150 ... monthlyINR5Lakh ... above2Points ... will not earn additional4 ... excluding Homes&Villas. Purchases third-party services ... not eligible8.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-24"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "Unpromoted report claim: rewards.redemption_options",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.redemption_options\",\"value\":[{\"method\":\"Marriott Bonvoy program awards\",\"value_per_point_inr\":null,\"min_points\":null,\"fee_inr\":null,\"notes\":\"Participating hotels,Moments,flights and merchandise under program rules; no exchange for cash/prizes/credit. Points earned by card may be ineligible for certain awards. Points remain valid with eligible activity at least once per24months; fixed earning-date expiry not asserted.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Redemption: Points will not expire ... qualifying earning or redemption ... at least once every24months. Redeem ... hotels,Moments,flights ... merchandise ... may not be exchanged ... cash,prizes,or credit. Card-earned ... may not be redeemable for certain Award Redemptions.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-25"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"EMI\",\"Online gaming\",\"Fuel\",\"Wallet/gift/prepaid card loads\",\"Voucher purchases\",\"Cash advances\",\"Outstanding-balance payments\",\"Card fees and charges\",\"Government\",\"Rent\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Exclusions: EMI payments; Online gaming; Fuel payments; Wallet ...gift or prepaid ...voucher purchases; Cash advances; outstanding balances; fees ...charges; Government-related; Rental\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-26"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_mccs",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_mccs\",\"value\":[\"6540\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"prepaid card/gift card/wallet load ...voucher purchases ...MCC6540 ... not ... Points\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.renewal_benefit_description"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.renewal_benefit_description",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.renewal_benefit_description\",\"value\":\"One15,000-point Free Night Award each subsequent anniversary year within6weeks after fee levy; valid12months; primary only. Standard room, availability restrictions, excludes breakfast; incidental/resort fees can remain payable. Nontransferable, no cash/point conversion.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"Renewal Benefit Every Anniversary Year: oneFNA within6weeks after Fee Levy ... valid12months ... up to15,000Points. FNA valid standard room only; Breakfast not included; ...resort fees ...incidental; primary ...not transferable ...not ...cash or converted intoPoints.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "benefits_catalog"
+      ],
+      "topic": "Unpromoted report claim: benefits_catalog",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"benefits_catalog\",\"value\":[{\"benefit_id\":\"marriott-annual-free-night\",\"benefit_name\":\"Welcome/renewal Free Night Award\",\"category\":\"hotel\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"one FNA up to15,000 Marriott Bonvoy Points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"For onboardings from1October2026, within6weeks of fee levy; earlier onboardings eligible INR500 transaction or fee levy whichever earlier. Renewal each anniversary after fee levy. Valid12months; standard room availability; breakfast excluded; resort/incidental charges extra; nontransferable.\"}},{\"benefit_id\":\"marriott-milestone-600000\",\"benefit_name\":\"FNA atINR600,000 eligible annual spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"FNA up to15,000points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":600000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Eligible anniversary-year spend net of returns/refunds; primary only; valid12months; account open/not default; standard-room availability.\"}},{\"benefit_id\":\"marriott-milestone-900000\",\"benefit_name\":\"Additional FNA atINR900,000 eligible annual spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"FNA up to15,000points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":900000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Additional to600,000 award; same anniversary-year and eligibility restrictions.\"}},{\"benefit_id\":\"marriott-milestone-1500000\",\"benefit_name\":\"Additional FNA atINR1,500,000 eligible annual spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"FNA up to15,000points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":1500000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Maximum3 additional milestone awards per anniversary year; same restrictions.\"}},{\"benefit_id\":\"marriott-elite-night-credits\",\"benefit_name\":\"Ten Elite Night Credits\",\"category\":\"loyalty status\",\"effective_from\":null,\"quantity_per_year\":10,\"unit\":\"Elite Night Credits\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"From1October2026 onboardings, credit within6weeks after fee levy; expire31December regardless of acquisition month. Primary active linked Marriott account only; maximum10/year; multiple qualifying cards do not automatically stack.\"}}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"FNA: from1October2026 ...within6weeks after Fee Levy; earlier ...Rs500 or levy ...whichever earlier; subsequent Anniversary Year ...one. Milestones:1FNA INR6lakh;1additional INR9lakh;1additional INR15lakh; maximum3additional. ENC:10 ...within6weeks ...Fee Levy; expire31December; primary only; maximum10 per year.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-29"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.period\",\"value\":\"year; within India including international terminals\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"within India (both at domestic and international terminals) ...each year\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-33"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.international_airport.period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.international_airport.period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.international_airport.period\",\"value\":\"year; outside India\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"12 complimentary visits ...outside India ...each year\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-37"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Free Night Award is standard-room only, excludes breakfast, subject to availability; Bulgari, Marriott Executive Apartments and Homes&Villas excluded. Unused award value not refunded; cannot combine with cash; HDFC terms permit up to15,000 extra points; expiry cannot be extended.\",\"Silver Elite status primary only; allow8weeks after approval; higher earned status takes precedence; active/good-standing account required. No INR valuation for points/status/awards or hypothetical resale.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\",\"quote\":\"FNA: standard room only; Breakfast not included; not combined with cash ...up to15,000 additionalPoints; cannot ...extended ...unusedPoints not recredited; cannot redeemed Bulgari,MarriottExecutiveApartments,Homes&Villas. SilverElite:primary only,allow8weeks, higher status precedence.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-39"
+      ]
+    },
+    {
+      "paths": [
+        "lifestyle_and_perks.golf.enabled"
+      ],
+      "topic": "Unpromoted report claim: lifestyle_and_perks.golf.enabled",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lifestyle_and_perks.golf.enabled\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf\",\"quote\":\"2Complimentary golf lessons per quarter ...2Complimentary Golf course access per quarter\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-44"
+      ]
+    },
+    {
+      "paths": [
+        "lifestyle_and_perks.golf.notes"
+      ],
+      "topic": "Unpromoted report claim: lifestyle_and_perks.golf.notes",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lifestyle_and_perks.golf.notes\",\"value\":\"Two lessons per quarter at Indian ranges, minimum30minutes, instructor and50balls included; two course accesses per quarter at selected domestic/international courses. Booking via concierge only, subject to availability; not transferable. Guests/equipment/caddies/food extra.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf\",\"quote\":\"A1:2lessons/quarter ...minimum30minutes ...instructor ...50golf balls. A2:2course access/quarter ...India ...internationally. FAQs:all bookings ...GolfConcierge; equipment,F&B,caddy extra. T&C:exclusive ...non-transferable.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-45"
+      ]
+    },
+    {
+      "paths": [
+        "operational_and_friction.perk_booking_lead_time_notes"
+      ],
+      "topic": "Unpromoted report claim: operational_and_friction.perk_booking_lead_time_notes",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"operational_and_friction.perk_booking_lead_time_notes\",\"value\":\"Golf: domestic booking4clear days, international15clear days; document also caps advance bookings at14days—unresolved. Domestic cancel>=1clear day, international>=4clear days; otherwise INR500/person. One booking at a time; handicap certificate mandatory internationally.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf\",\"quote\":\"FAQs:Domestic4clear days; International15clear days; cancellationONE/FOURclear days ...INR500/person; mandatory valid handicap ...international. T&C:max14days in advance ...one booking at a time.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-46"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.rent_fee_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.rent_fee_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(k): 1% fee on transaction amount ... rental transactions ... Fee capped at Rs 4999 per transaction.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-marriott-bonvoy-credit-card-doc-7"
+      ],
+      "claim_ids": [
+        "hdfc-marriott-bonvoy-credit-card-claim-57"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card\"",
+      "quotation": "Marriott Bonvoy HDFC Bank Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-2",
+      "paths": [
+        "identity.co_brand_partner"
+      ],
+      "topic": "identity.co_brand_partner",
+      "reported_value_json": "\"Marriott Bonvoy\"",
+      "quotation": "Marriott Bonvoy HDFC Bank Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-3",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "The HDFC Bank Marriott Bonvoy Credit Card is enabled for contactless payments",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-4",
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "eligibility_and_application.min_age_salaried",
+      "reported_value_json": "21",
+      "quotation": "Salaried: Nationality Indian; Age21–60years; Net Monthly Income >Rs1,00,000",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-5",
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "eligibility_and_application.max_age_salaried",
+      "reported_value_json": "60",
+      "quotation": "Salaried: Age21–60years",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-6",
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.min_age_self_employed",
+      "reported_value_json": "21",
+      "quotation": "Self Employed: Age21–65years",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-7",
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.max_age_self_employed",
+      "reported_value_json": "65",
+      "quotation": "Self Employed: Age21–65years",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-8",
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "reported_value_json": "100000",
+      "quotation": "Net Monthly Income >Rs1,00,000",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-9",
+      "paths": [
+        "eligibility_and_application.min_income_self_employed_itr_inr"
+      ],
+      "topic": "eligibility_and_application.min_income_self_employed_itr_inr",
+      "reported_value_json": "1500000",
+      "quotation": "Annual ITR >₹15lakh per annum",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-10",
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "eligibility_and_application.income_disclosed",
+      "reported_value_json": "true",
+      "quotation": "Net Monthly Income >Rs1,00,000; Annual ITR >₹15lakh",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-11",
+      "paths": [
+        "eligibility_and_application.official_apply_url"
+      ],
+      "topic": "eligibility_and_application.official_apply_url",
+      "reported_value_json": "\"https://applyonline.hdfc.bank.in/cards/credit-cards.html?CHANNELSOURCE=MRTB&DEDUPE=N&LGcode=MKTG\"",
+      "quotation": "Apply Now — Marriott Bonvoy HDFC Bank Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Untrusted source or URL target: not independently approved for this issuer/card. Retained as unmapped provenance only."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-12",
+      "paths": [
+        "operational_and_friction.customer_care_phone"
+      ],
+      "topic": "operational_and_friction.customer_care_phone",
+      "reported_value_json": "\"1800 266 3310; overseas 022-6171 7606\"",
+      "quotation": "HDFC Bank Customer Service:24*7 Helpline-Toll-Free1800 266 3310; Landline022-6171 7606",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-13",
+      "paths": [
+        "insurance_and_protection.lost_card_cover_inr"
+      ],
+      "topic": "insurance_and_protection.lost_card_cover_inr",
+      "reported_value_json": "900000",
+      "quotation": "Insurance Benefits: Loss liability cover of up to INR900,000",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-14",
+      "paths": [
+        "insurance_and_protection.insurance_claim_conditions"
+      ],
+      "topic": "insurance_and_protection.insurance_claim_conditions",
+      "reported_value_json": "\"Product page lists baggage/documents/flight delay up toUSD250, air accidentUSD12,500 and medicalUSD18,750; policy conditions not verified. No conversion to INR or cash valuation. Credit shield up toINR100,000 and loss liability up toINR900,000 are distinct.\"",
+      "quotation": "Insurance Benefits: Delay or loss of checked-in baggage ...$250; Loss of travel documents ...$250; Flight delay ...$250; Air accidental ...$12,500; Emergency medical ...$18,750; Credit shield INR100,000; Loss liability INR900,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-15",
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_inr",
+      "reported_value_json": "3000",
+      "quotation": "joining or renewal membership fee of ₹3,000 plus applicable taxes",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-16",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "3000",
+      "quotation": "joining or renewal membership fee of ₹3,000 plus applicable taxes",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-17",
+      "paths": [
+        "audit_and_evidence.reward_terms_url"
+      ],
+      "topic": "audit_and_evidence.reward_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf\"",
+      "quotation": "Terms and Conditions-Marriott Bonvoy HDFC Bank Credit Card; Published as on19.10.2026",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-18",
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "eligibility_and_application.indian_citizen_only",
+      "reported_value_json": "true",
+      "quotation": "Disclaimer: Valid for Indian Citizens and residents only.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-19",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"Hotel loyalty points\"",
+      "quotation": "Marriott Bonvoy Points will be awarded only in the Primary Cardmember’s Marriott Bonvoy Member Account.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-20",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"Marriott Bonvoy Point\"",
+      "quotation": "Marriott Bonvoy Points",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-21",
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "rewards.base_earn_points",
+      "reported_value_json": "2",
+      "quotation": "Non EMI Spends on all other Eligible Spend categories |2 Marriott Bonvoy Points per₹150",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-22",
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "rewards.base_earn_spend_unit_inr",
+      "reported_value_json": "150",
+      "quotation": "2 Marriott Bonvoy Points per₹150",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-23",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"2 Marriott Bonvoy Points per INR150 on other eligible non-EMI purchases. Grocery earns only up toINR150,000 monthly spend/2,000 points. Points automatically transfer after billing cycle; allow up to12weeks; only points in Marriott account redeemable. No fixed cash value.\"",
+      "quotation": "Other Eligible Spend categories2Points/₹150; grocery thresholdINR1.5Lakh ... will not earn Points ... remainder month. Automatically transferred ... after end ... billing cycle; allow up to12weeks; Only Points reflecting ... Marriott ... may be redeemed.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-24",
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "rewards.accelerated_rules",
+      "reported_value_json": "[{\"category\":\"Direct participating Marriott properties/owned retail\",\"earn_rate_raw\":\"8points/INR150 up toINR1,000,000 monthly spend;2points thereafter\",\"period\":\"month\",\"conditions\":\"Non-EMI direct charges; excludes Homes&Villas, third-party-operated outlets/services; no stacking with4points category.\",\"reward_pct\":null,\"spend_min_inr\":null,\"spend_max_inr\":1000000,\"monthly_cap_inr\":null},{\"category\":\"Travel, dining, entertainment\",\"earn_rate_raw\":\"4points/INR150 up toINR500,000 monthly spend;2points thereafter\",\"period\":\"month\",\"conditions\":\"Non-EMI,MCC-defined; does not stack with8points Marriott earning.\",\"reward_pct\":null,\"spend_min_inr\":null,\"spend_max_inr\":500000,\"monthly_cap_inr\":null}]",
+      "quotation": "Earn table:8Points/₹150 ... monthlyINR10Lakh ... above2Points;4Points/₹150 ... monthlyINR5Lakh ... above2Points ... will not earn additional4 ... excluding Homes&Villas. Purchases third-party services ... not eligible8.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-25",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"method\":\"Marriott Bonvoy program awards\",\"value_per_point_inr\":null,\"min_points\":null,\"fee_inr\":null,\"notes\":\"Participating hotels,Moments,flights and merchandise under program rules; no exchange for cash/prizes/credit. Points earned by card may be ineligible for certain awards. Points remain valid with eligible activity at least once per24months; fixed earning-date expiry not asserted.\"}]",
+      "quotation": "Redemption: Points will not expire ... qualifying earning or redemption ... at least once every24months. Redeem ... hotels,Moments,flights ... merchandise ... may not be exchanged ... cash,prizes,or credit. Card-earned ... may not be redeemable for certain Award Redemptions.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-26",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"EMI\",\"Online gaming\",\"Fuel\",\"Wallet/gift/prepaid card loads\",\"Voucher purchases\",\"Cash advances\",\"Outstanding-balance payments\",\"Card fees and charges\",\"Government\",\"Rent\"]",
+      "quotation": "Exclusions: EMI payments; Online gaming; Fuel payments; Wallet ...gift or prepaid ...voucher purchases; Cash advances; outstanding balances; fees ...charges; Government-related; Rental",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-27",
+      "paths": [
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "exclusions.no_reward_mccs",
+      "reported_value_json": "[\"6540\"]",
+      "quotation": "prepaid card/gift card/wallet load ...voucher purchases ...MCC6540 ... not ... Points",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-28",
+      "paths": [
+        "fees_and_charges.renewal_benefit_description"
+      ],
+      "topic": "fees_and_charges.renewal_benefit_description",
+      "reported_value_json": "\"One15,000-point Free Night Award each subsequent anniversary year within6weeks after fee levy; valid12months; primary only. Standard room, availability restrictions, excludes breakfast; incidental/resort fees can remain payable. Nontransferable, no cash/point conversion.\"",
+      "quotation": "Renewal Benefit Every Anniversary Year: oneFNA within6weeks after Fee Levy ... valid12months ... up to15,000Points. FNA valid standard room only; Breakfast not included; ...resort fees ...incidental; primary ...not transferable ...not ...cash or converted intoPoints.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-29",
+      "paths": [
+        "benefits_catalog"
+      ],
+      "topic": "benefits_catalog",
+      "reported_value_json": "[{\"benefit_id\":\"marriott-annual-free-night\",\"benefit_name\":\"Welcome/renewal Free Night Award\",\"category\":\"hotel\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"one FNA up to15,000 Marriott Bonvoy Points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"For onboardings from1October2026, within6weeks of fee levy; earlier onboardings eligible INR500 transaction or fee levy whichever earlier. Renewal each anniversary after fee levy. Valid12months; standard room availability; breakfast excluded; resort/incidental charges extra; nontransferable.\"}},{\"benefit_id\":\"marriott-milestone-600000\",\"benefit_name\":\"FNA atINR600,000 eligible annual spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"FNA up to15,000points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":600000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Eligible anniversary-year spend net of returns/refunds; primary only; valid12months; account open/not default; standard-room availability.\"}},{\"benefit_id\":\"marriott-milestone-900000\",\"benefit_name\":\"Additional FNA atINR900,000 eligible annual spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"FNA up to15,000points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":900000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Additional to600,000 award; same anniversary-year and eligibility restrictions.\"}},{\"benefit_id\":\"marriott-milestone-1500000\",\"benefit_name\":\"Additional FNA atINR1,500,000 eligible annual spend\",\"category\":\"hotel milestone\",\"effective_from\":null,\"quantity_per_year\":1,\"unit\":\"FNA up to15,000points\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":1500000,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Maximum3 additional milestone awards per anniversary year; same restrictions.\"}},{\"benefit_id\":\"marriott-elite-night-credits\",\"benefit_name\":\"Ten Elite Night Credits\",\"category\":\"loyalty status\",\"effective_from\":null,\"quantity_per_year\":10,\"unit\":\"Elite Night Credits\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":false,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"From1October2026 onboardings, credit within6weeks after fee levy; expire31December regardless of acquisition month. Primary active linked Marriott account only; maximum10/year; multiple qualifying cards do not automatically stack.\"}}]",
+      "quotation": "FNA: from1October2026 ...within6weeks after Fee Levy; earlier ...Rs500 or levy ...whichever earlier; subsequent Anniversary Year ...one. Milestones:1FNA INR6lakh;1additional INR9lakh;1additional INR15lakh; maximum3additional. ENC:10 ...within6weeks ...Fee Levy; expire31December; primary only; maximum10 per year.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-30",
+      "paths": [
+        "operational_and_friction.co_brand_lock_in_risk"
+      ],
+      "topic": "operational_and_friction.co_brand_lock_in_risk",
+      "reported_value_json": "\"Card points credit only primary Marriott account, including supplementary spends; bank allows up to12weeks. FNA/ENC/status tied to active linked membership, fee and card good standing; closure can remove awards/status.\"",
+      "quotation": "Points ...only Primary ...supplementary spending ...credited Primary. allow up to12weeks. If ...closes ...after Fee Realisation ...Free Night Awards removed ...Silver Elite Status removed ...Elite Night Credit ...removed within60days.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-31",
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "lounge_access.domestic_airport.enabled",
+      "reported_value_json": "true",
+      "quotation": "12 complimentary visits to domestic lounges within India ...each year",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-32",
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "lounge_access.domestic_airport.visits_count",
+      "reported_value_json": "12",
+      "quotation": "12 complimentary visits ...within India ...each year",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-33",
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "lounge_access.domestic_airport.period",
+      "reported_value_json": "\"year; within India including international terminals\"",
+      "quotation": "within India (both at domestic and international terminals) ...each year",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-34",
+      "paths": [
+        "lounge_access.domestic_airport.addon_eligible"
+      ],
+      "topic": "lounge_access.domestic_airport.addon_eligible",
+      "reported_value_json": "true",
+      "quotation": "Primary Cardmember and Supplementary Cardmembers can utilize ...guests ...not eligible",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-35",
+      "paths": [
+        "lounge_access.international_airport.enabled"
+      ],
+      "topic": "lounge_access.international_airport.enabled",
+      "reported_value_json": "true",
+      "quotation": "12 complimentary visits to international lounges outside India ...each year",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-36",
+      "paths": [
+        "lounge_access.international_airport.visits_count"
+      ],
+      "topic": "lounge_access.international_airport.visits_count",
+      "reported_value_json": "12",
+      "quotation": "12 complimentary visits ...outside India ...each year",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-37",
+      "paths": [
+        "lounge_access.international_airport.period"
+      ],
+      "topic": "lounge_access.international_airport.period",
+      "reported_value_json": "\"year; outside India\"",
+      "quotation": "12 complimentary visits ...outside India ...each year",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-38",
+      "paths": [
+        "lounge_access.international_airport.addon_eligible"
+      ],
+      "topic": "lounge_access.international_airport.addon_eligible",
+      "reported_value_json": "true",
+      "quotation": "Primary ...Supplementary ...utilize ...guests ...not eligible",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-39",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Free Night Award is standard-room only, excludes breakfast, subject to availability; Bulgari, Marriott Executive Apartments and Homes&Villas excluded. Unused award value not refunded; cannot combine with cash; HDFC terms permit up to15,000 extra points; expiry cannot be extended.\",\"Silver Elite status primary only; allow8weeks after approval; higher earned status takes precedence; active/good-standing account required. No INR valuation for points/status/awards or hypothetical resale.\"]",
+      "quotation": "FNA: standard room only; Breakfast not included; not combined with cash ...up to15,000 additionalPoints; cannot ...extended ...unusedPoints not recredited; cannot redeemed Bulgari,MarriottExecutiveApartments,Homes&Villas. SilverElite:primary only,allow8weeks, higher status precedence.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-40",
+      "paths": [
+        "audit_and_evidence.lounge_terms_url"
+      ],
+      "topic": "audit_and_evidence.lounge_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf\"",
+      "quotation": "MARRIOTT BONVOY HDFC BANK CREDIT CARD; Published06.10.2025",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-41",
+      "paths": [
+        "lounge_access.domestic_airport.network_program"
+      ],
+      "topic": "lounge_access.domestic_airport.network_program",
+      "reported_value_json": "\"Diners lounge access\"",
+      "quotation": "24 Airport lounge access to all the Diners Lounges in India and worldwide for primary and add-on card members.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-42",
+      "paths": [
+        "lounge_access.international_airport.network_program"
+      ],
+      "topic": "lounge_access.international_airport.network_program",
+      "reported_value_json": "\"Diners lounge access\"",
+      "quotation": "24 Airport lounge access to all the Diners Lounges in India and worldwide",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-43",
+      "paths": [
+        "operational_and_friction.lounge_redemption_method"
+      ],
+      "topic": "operational_and_friction.lounge_redemption_method",
+      "reported_value_json": "\"Present own valid card; nominal validation swipe required; excess quota may decline. Primary/add-on present individual cards. Extras and extended stays can cost; lounge may limit stay to2–3hours; not transferable or encashable.\"",
+      "quotation": "card ...validated ...nominal charge ...exceeded quota ...declined. Primary Card and Add on ...individual cards ...additional charge ...maximum stay ...2-3hours ...not transferable ...cannot be encashed.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/lounge-terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-44",
+      "paths": [
+        "lifestyle_and_perks.golf.enabled"
+      ],
+      "topic": "lifestyle_and_perks.golf.enabled",
+      "reported_value_json": "true",
+      "quotation": "2Complimentary golf lessons per quarter ...2Complimentary Golf course access per quarter",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-5",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-45",
+      "paths": [
+        "lifestyle_and_perks.golf.notes"
+      ],
+      "topic": "lifestyle_and_perks.golf.notes",
+      "reported_value_json": "\"Two lessons per quarter at Indian ranges, minimum30minutes, instructor and50balls included; two course accesses per quarter at selected domestic/international courses. Booking via concierge only, subject to availability; not transferable. Guests/equipment/caddies/food extra.\"",
+      "quotation": "A1:2lessons/quarter ...minimum30minutes ...instructor ...50golf balls. A2:2course access/quarter ...India ...internationally. FAQs:all bookings ...GolfConcierge; equipment,F&B,caddy extra. T&C:exclusive ...non-transferable.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-5",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-46",
+      "paths": [
+        "operational_and_friction.perk_booking_lead_time_notes"
+      ],
+      "topic": "operational_and_friction.perk_booking_lead_time_notes",
+      "reported_value_json": "\"Golf: domestic booking4clear days, international15clear days; document also caps advance bookings at14days—unresolved. Domestic cancel>=1clear day, international>=4clear days; otherwise INR500/person. One booking at a time; handicap certificate mandatory internationally.\"",
+      "quotation": "FAQs:Domestic4clear days; International15clear days; cancellationONE/FOURclear days ...INR500/person; mandatory valid handicap ...international. T&C:max14days in advance ...one booking at a time.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/golf-access-terms-and-conditions.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-5",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-47",
+      "paths": [
+        "audit_and_evidence.co_brand_url"
+      ],
+      "topic": "audit_and_evidence.co_brand_url",
+      "reported_value_json": "\"https://www.marriott.com/credit-cards/india-credit-cards.mi\"",
+      "quotation": "Marriott Bonvoy HDFC Bank Credit Card",
+      "locator": null,
+      "source_url": "https://www.marriott.com/credit-cards/india-credit-cards.mi",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-48",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; Updated on 21th December’26",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-49",
+      "paths": [
+        "fees_and_charges.interest_rate_monthly_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "A(v), finance charge table: All other variants | 3.75% | 45.0%",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-50",
+      "paths": [
+        "fees_and_charges.interest_rate_apr_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_apr_pct",
+      "reported_value_json": "45",
+      "quotation": "A(v), finance charge table: All other variants | 3.75% | 45.0%",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-51",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher would be levied on the amount withdrawn.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-52",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-53",
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_min_days",
+      "reported_value_json": "20",
+      "quotation": "A(iv): The interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-54",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "A(iv): The interest free credit period could range from 20 to 50 days.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-55",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1.75",
+      "quotation": "A(p): With effect from 15th May 2026, a Markup fee of 1.75% ... transactions carried out in Indian Currency at an international location or at merchants ... located in India but registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-56",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "199",
+      "quotation": "A(o): Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-57",
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "fees_and_charges.rent_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(k): 1% fee on transaction amount ... rental transactions ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-58",
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_pct",
+      "reported_value_json": "1",
+      "quotation": "A(s): 1% fee ... utility spends exceeding Rs 50,000 per Calendar month for consumer cards ... total Utility spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-59",
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_threshold_inr",
+      "reported_value_json": "50000",
+      "quotation": "A(s): utility spends exceeding Rs 50,000 per Calendar month for consumer cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-60",
+      "paths": [
+        "fees_and_charges.education_fee_pct"
+      ],
+      "topic": "fees_and_charges.education_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(t): 1% fee ... Education transactions done through third party applications ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-61",
+      "paths": [
+        "fees_and_charges.education_fee_third_party_only"
+      ],
+      "topic": "fees_and_charges.education_fee_third_party_only",
+      "reported_value_json": "true",
+      "quotation": "A(t): Education transactions done directly through college / school websites or through POS machines at their premises will not be charged. International Education transactions will not be charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-62",
+      "paths": [
+        "fees_and_charges.wallet_load_fee_pct"
+      ],
+      "topic": "fees_and_charges.wallet_load_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(w): Wallet Loading (excl PayZapp) ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... total wallet loading spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-63",
+      "paths": [
+        "fees_and_charges.wallet_load_threshold_inr"
+      ],
+      "topic": "fees_and_charges.wallet_load_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "A(w): Wallet loading spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-64",
+      "paths": [
+        "fees_and_charges.gaming_fee_pct"
+      ],
+      "topic": "fees_and_charges.gaming_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(v): Online Skill based Gaming ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... capped at Rs 4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-65",
+      "paths": [
+        "fees_and_charges.gaming_threshold_inr"
+      ],
+      "topic": "fees_and_charges.gaming_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "A(v): Online Skill based Gaming spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-66",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(r): Fuel Charges: 1% fee ... Fuel transaction exceeding Rs 15,000 for consumer cards ... total transacted amount ... capped at Rs 4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-67",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "reported_value_json": "15000",
+      "quotation": "A(r): Fuel transaction exceeding Rs 15,000 for consumer cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-68",
+      "paths": [
+        "fees_and_charges.overlimit_fee_pct"
+      ],
+      "topic": "fees_and_charges.overlimit_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A(b): Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-69",
+      "paths": [
+        "fees_and_charges.overlimit_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.overlimit_min_fee_inr",
+      "reported_value_json": "550",
+      "quotation": "A(b): subject to a minimum of ₹550.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-70",
+      "paths": [
+        "fees_and_charges.cheque_bounce_or_autodebit_fee_pct"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "reported_value_json": "2",
+      "quotation": "A(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-71",
+      "paths": [
+        "fees_and_charges.cheque_bounce_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "reported_value_json": "450",
+      "quotation": "A(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-72",
+      "paths": [
+        "fees_and_charges.cash_payment_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_payment_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "A(e): Cash Processing Fee: ₹100 ... card payments made by depositing in HDFC Bank branches or ATMs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-73",
+      "paths": [
+        "fees_and_charges.addon_joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_joining_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "A(q): Add-on Card Fee: Lifetime Free",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-74",
+      "paths": [
+        "fees_and_charges.addon_annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_annual_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "A(q): Add-on Card Fee: Lifetime Free",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-7",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-marriott-bonvoy-credit-card-claim-75",
+      "paths": [
+        "identity.is_addon_available"
+      ],
+      "topic": "identity.is_addon_available",
+      "reported_value_json": "true",
+      "quotation": "Primary Cardmember and Supplementary Cardmembers can utilize the lounge access benefit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/marriott-bonvoy-credit/terms-and-condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-marriott-bonvoy-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    }
+  ]
+}

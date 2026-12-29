@@ -1,0 +1,2064 @@
+{
+  "cardId": "hdfc-easyshop-platinum-debit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "title": "Platinum Debit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "title": "HDFC Bank Debit / ATM Card Terms and Conditions"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/Swiggy-Terms-and-Condition.pdf",
+      "title": "Terms and Conditions: Swiggy Cashback on the New Platinum Debit card; published 5 February 2025"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/BookMyShow-Terms-and-Condition.pdf",
+      "title": "Terms and Conditions: BookMyShow Cashback on the New Platinum Debit card; published 5 February 2025"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/International-Transactions-Terms-and-Conditions.pdf",
+      "title": "Terms and Conditions: International Transactions; published 5 February 2025"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "title": "Airport Lounge access on Debit Cards"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "title": "Key Fact Sheet; as on 4 April 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-1",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Product page heading: Platinum Debit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-2",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.reissue_damaged_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-3",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-4",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-5",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-6",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.railway_ticket_surcharge_rule",
+      "value": "Railway stations: Rs30 per ticket plus 1.8% transaction amount; IRCTC: 1.8% transaction amount.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-7",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "quotation": "Other Charges p.2: Railway Stations: Flat charge of Rs30 per ticket + 1.8% of the transaction amount. IRCTC: Transaction charge of 1.8% of the transaction amount.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_required",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-8",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-3",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "MyCards",
+        "NetBanking",
+        "Mobile Banking",
+        "WhatsApp Banking",
+        "EVA Chatbot",
+        "PhoneBanking"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-9",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-3",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.customer_care_phone",
+      "value": "1800 1600 / 1800 2600; overseas 022-61606160",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-10",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-3",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.card_type",
+      "value": "debit",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-12",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "HDFC EasyShop Platinum Debit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 850,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-13",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Fees & Charges: Annual fees: ₹850 + taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-14",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Fees & Charges: Annual fees: ₹850 + taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-15",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Contactless Payment: The HDFC Bank Debit Card is enabled for contactless payments.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_names",
+      "value": [
+        "Savings Account",
+        "Current Account",
+        "Salary Account"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-16",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Eligibility & Documentation: Resident Indians should hold Savings Account, Current Account, Salary Account.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.nri_eligible",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-17",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Eligibility & Documentation: Both Residents and NREs can apply for the Platinum Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 12,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-18",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Product feature Cashback points ... redemption for 12 months ... Promotional Cashback Points ... expire in 3 months.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Cashback points",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-19",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Cashback points Terms and Conditions",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "Only Swiggy, BookMyShow and qualifying international shopping earn the specified cashback points; no general purchase rate established.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-20",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Cashback points are only available for the above specified categories.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-21",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Airport Lounge Benefits: Get 2 complimentary lounge visits per calendar quarter at select airports across India.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.visits_count",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-22",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Get 2 complimentary lounge visits per calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.period",
+      "value": "calendar quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-23",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Get 2 complimentary lounge visits per calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.spend_condition_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-24",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Effective 10th January 2026 ... complimentary lounge benefit only if you spend ₹10,000 or more in calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.spend_condition_period",
+      "value": "calendar quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-25",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Effective 10th January 2026 ... ₹10,000 or more in calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.zero_liability_cover",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-26",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Security Benefits: Zero liability on lost card after reporting the loss.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.accelerated_rules",
+      "value": [
+        {
+          "reward_pct": 5,
+          "spend_min_inr": null,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "Swiggy",
+          "earn_rate_raw": "5% discount as cashback points, maximum 150 points/calendar month",
+          "period": "calendar month",
+          "conditions": "Eligible Swiggy app/website debit-card purchase; excludes wallets, Liquor, Minis and non-card payment modes."
+        },
+        {
+          "reward_pct": 25,
+          "spend_min_inr": null,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "BookMyShow",
+          "earn_rate_raw": "25% discount as cashback points, maximum 250 points/calendar month",
+          "period": "calendar month",
+          "conditions": "Direct BookMyShow app/website only, not individual cinema sites."
+        },
+        {
+          "reward_pct": null,
+          "spend_min_inr": 200,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "International shopping",
+          "earn_rate_raw": "5 cashback points on international spends above ₹200; maximum 350 points/calendar month",
+          "period": "calendar month",
+          "conditions": "Shopping outside India/Nepal/Bhutan in non-INR currency; ATM excluded; minimum threshold wording differs between product page and terms."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-27",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Cashback Benefits: 5% discount on Swiggy up to 150 cashback points per calendar month; 25% discount ... BookMyShow up to 250 ...; 5 cashback points on International spends above Rs200 ... 350 ... per calendar month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "value_per_point_inr": null,
+          "min_points": 250,
+          "fee_inr": null,
+          "method": "NetBanking or MobileBanking cashback redemption",
+          "notes": "Minimum 250 points; no maximum subject to balance. Account-level combined earning cap 750 points/month. Standard expiry 12 months; promotional points 3 months; no redemption after closure; no transfer on upgrade."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-28",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Minimum redemption: 250 points. No maximum limit, based on available points. Cashback posting ... account level ... capped at 750 points per month. Customer is not eligible for redemption ... account closure. Cashback points ... will not be transferred if ... upgraded.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.excluded_merchants",
+      "value": [
+        "Swiggy Wallet Reload",
+        "Swiggy Liquor",
+        "Swiggy Minis"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/Swiggy-Terms-and-Condition.pdf",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-4",
+      "quotation": "Transactions done on Swiggy Wallet Reload, Swiggy Liquor and Swiggy Minis will not be considered for cashback.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.lounge_redemption_method",
+      "value": "After ₹10,000 eligible card purchases in a calendar quarter, claim SMS/email-linked voucher using registered-mobile OTP; present voucher/QR rather than swiping card. Valid from generation to next quarter-end.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-32",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-7",
+      "quotation": "Effective 10th January 2026 ... SMS/Email ... within 2-3 working days ... link to claim ... physical debit card-based lounge access will no longer be accepted (Except for RuPay Debit Cards). Validity ... date of generation to the next quarter end.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_lounge_spend_categories",
+      "value": [
+        "ATM cash withdrawals",
+        "UPI",
+        "wallet-based spends",
+        "Credit Card bill payments",
+        "Debit Card EMI",
+        "MCC 6012",
+        "MCC 6211",
+        "MCC 6010",
+        "MCC 6011",
+        "MCC 7995"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-33",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-7",
+      "quotation": "ATM cash withdrawals will not be considered. No UPI or wallet based spends ... Credit Card bill payments ... MCC 6012,6211,6010,6011,7995 ... form factor ... full swipe/Non EMI spends only.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.lounge_list_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-34",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-7",
+      "quotation": "Airport Lounge access on Debit Cards: participating lounge table and voucher programme.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "value": 100000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-35",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-8",
+      "quotation": "Withdrawal Limit: Platinum / Gold Debit Card ATM ₹1 Lac.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "value": 500000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-36",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-8",
+      "quotation": "Withdrawal Limit: Platinum / Gold Debit Card POS/E-com ₹5 Lacs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_ecom_limit_inr",
+      "value": 500000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-37",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-8",
+      "quotation": "Withdrawal Limit: Platinum / Gold Debit Card POS/E-com ₹5 Lacs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-38",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Golf Offer: 4 complimentary rounds ... per calendar year ... 12 complimentary golf lessons per calendar year.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.spend_condition_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-39",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Eligible ... Platinum Mastercard World Debit and ... Platinum Visa Signature ... spend ₹10,000 and above ... previous quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.spend_condition_period",
+      "value": "previous calendar quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-40",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Spend criteria ... quarterly spends ₹10,000 and above in previous calendar quarter; not a prerequisite within 90 days of card issuance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.golf.notes",
+      "value": "4 green-fee rounds/year, max one/month; 12 lessons/year, one/month. Eligible Platinum Mastercard World/Visa Signature only. Book five clear days ahead; cancellation within three clear days fully charged. Nontransferable; extra services payable.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "evidence_id": "hdfc-easyshop-platinum-debit-card-claim-41",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "quotation": "Golf Offer ... 4 ... rounds ... not more than 1 ... month; 12 ... lessons ... 1 ... month; Golf booking must be made 5 clear days in advance ... no cancellation ... within 3 ... Golf Program is completely non-transferrable.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "title": "Platinum Debit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "title": "HDFC Bank Debit / ATM Card Terms and Conditions",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/Swiggy-Terms-and-Condition.pdf",
+      "title": "Terms and Conditions: Swiggy Cashback on the New Platinum Debit card; published 5 February 2025",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-5",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/BookMyShow-Terms-and-Condition.pdf",
+      "title": "Terms and Conditions: BookMyShow Cashback on the New Platinum Debit card; published 5 February 2025",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-6",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/International-Transactions-Terms-and-Conditions.pdf",
+      "title": "Terms and Conditions: International Transactions; published 5 February 2025",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-7",
+      "url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "title": "Airport Lounge access on Debit Cards",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-8",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "title": "Key Fact Sheet; as on 4 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product FAQ says annual ₹750 and shopping ₹2.75 lakh; Fees & Charges and dated KFS/SOC say annual ₹850 plus taxes and POS/e-com ₹5 lakh. Use dated/current sections, do not silently combine.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "FAQ mentions old ₹5,000 previous-quarter lounge gate; current Added Delights and official lounge page state ₹10,000 per quarter and voucher-only process effective 10-Jan-2026.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "New Platinum reward sections restrict cashback to three categories, unlike older general telecom/utilities/grocery earning narratives. Legacy rate claims not imported.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "exclusions.no_fee_waiver_categories",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "GST percentage for debit-card charges was not unambiguously stated in checked product/KFS/SOC; taxes are extra but no assumed rate is inserted. Account-specific waivers and configured limits require the account relationship; neither blanket zero fees nor maximum usable limit is guaranteed.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Cashback-point INR conversion not explicitly verified in checked cashback terms; caps retained as points, not silently converted to INR. Insurance sums and policy-specific exceptions not fully established for this exact variant.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Debit cards are enabled only for domestic contact-based ATM/PoS at issuance/reissuance; e-commerce, contactless and international usage must be enabled. NRO cards remain domestic-only. Insurance is conditional: at least one PoS/Ecom/SI transaction in 90 days before loss (SI excluded for RuPay); active card/account and policy conditions apply.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/terms-and-conditions\",\"quote\":\"Validity and Insurance Benefits: all cards at issuance/reissuance are enabled only at contact base points within India; NRO cards valid domestic only. Cardholder needs at least 1 PoS/Ecom/SI transaction (excluding SI on RuPay) 90 days prior to date of loss; cover only while card remains active.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.nri_eligible"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.nri_eligible",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.nri_eligible\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Eligibility & Documentation: Both Residents and NREs can apply for the Platinum Debit Card.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-17"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":12,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Product feature Cashback points ... redemption for 12 months ... Promotional Cashback Points ... expire in 3 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-18"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"Cashback points\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Cashback points Terms and Conditions\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-19"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"Only Swiggy, BookMyShow and qualifying international shopping earn the specified cashback points; no general purchase rate established.\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Cashback points are only available for the above specified categories.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-20"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.enabled",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.enabled\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Airport Lounge Benefits: Get 2 complimentary lounge visits per calendar quarter at select airports across India.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-21"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.visits_count",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.visits_count\",\"value\":2,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Get 2 complimentary lounge visits per calendar quarter.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.period\",\"value\":\"calendar quarter\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Get 2 complimentary lounge visits per calendar quarter.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_inr"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.spend_condition_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.spend_condition_inr\",\"value\":10000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Effective 10th January 2026 ... complimentary lounge benefit only if you spend ₹10,000 or more in calendar quarter.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-24"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.spend_condition_period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.spend_condition_period\",\"value\":\"calendar quarter\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Effective 10th January 2026 ... ₹10,000 or more in calendar quarter.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-25"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "Unpromoted report claim: rewards.accelerated_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.accelerated_rules\",\"value\":[{\"reward_pct\":5,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"Swiggy\",\"earn_rate_raw\":\"5% discount as cashback points, maximum 150 points/calendar month\",\"period\":\"calendar month\",\"conditions\":\"Eligible Swiggy app/website debit-card purchase; excludes wallets, Liquor, Minis and non-card payment modes.\"},{\"reward_pct\":25,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"BookMyShow\",\"earn_rate_raw\":\"25% discount as cashback points, maximum 250 points/calendar month\",\"period\":\"calendar month\",\"conditions\":\"Direct BookMyShow app/website only, not individual cinema sites.\"},{\"reward_pct\":null,\"spend_min_inr\":200,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"International shopping\",\"earn_rate_raw\":\"5 cashback points on international spends above ₹200; maximum 350 points/calendar month\",\"period\":\"calendar month\",\"conditions\":\"Shopping outside India/Nepal/Bhutan in non-INR currency; ATM excluded; minimum threshold wording differs between product page and terms.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Cashback Benefits: 5% discount on Swiggy up to 150 cashback points per calendar month; 25% discount ... BookMyShow up to 250 ...; 5 cashback points on International spends above Rs200 ... 350 ... per calendar month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "Unpromoted report claim: rewards.redemption_options",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.redemption_options\",\"value\":[{\"value_per_point_inr\":null,\"min_points\":250,\"fee_inr\":null,\"method\":\"NetBanking or MobileBanking cashback redemption\",\"notes\":\"Minimum 250 points; no maximum subject to balance. Account-level combined earning cap 750 points/month. Standard expiry 12 months; promotional points 3 months; no redemption after closure; no transfer on upgrade.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\",\"quote\":\"Minimum redemption: 250 points. No maximum limit, based on available points. Cashback posting ... account level ... capped at 750 points per month. Customer is not eligible for redemption ... account closure. Cashback points ... will not be transferred if ... upgraded.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"BookMyShow cashback requires direct app/site entry, not individual cinema sites; wallet, MobileBanking, NetBanking, UPI, gift/prepaid and credit-card payments excluded.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/BookMyShow-Terms-and-Condition.pdf\",\"quote\":\"Offer ... only for users coming directly to the BookMyShow website/app and not via individual cinema sites. Payments done using Wallets, Mobile Banking, Net Banking, UPI, Gift card, Prepaid card, and Credit Card will not be considered.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-30"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"International cashback excludes ATM withdrawals; only foreign-currency shopping outside India/Nepal/Bhutan qualifies; INR200 minimum stated by the terms.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/International-Transactions-Terms-and-Conditions.pdf\",\"quote\":\"Minimum shopping transaction amount is INR 200 ... any country other than India/Nepal/Bhutan ... currency other than INR ... ATM withdrawal ... will not qualify.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-31"
+      ]
+    },
+    {
+      "paths": [
+        "operational_and_friction.lounge_redemption_method"
+      ],
+      "topic": "Unpromoted report claim: operational_and_friction.lounge_redemption_method",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"operational_and_friction.lounge_redemption_method\",\"value\":\"After ₹10,000 eligible card purchases in a calendar quarter, claim SMS/email-linked voucher using registered-mobile OTP; present voucher/QR rather than swiping card. Valid from generation to next quarter-end.\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\",\"quote\":\"Effective 10th January 2026 ... SMS/Email ... within 2-3 working days ... link to claim ... physical debit card-based lounge access will no longer be accepted (Except for RuPay Debit Cards). Validity ... date of generation to the next quarter end.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-7"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-32"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_lounge_spend_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_lounge_spend_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_lounge_spend_categories\",\"value\":[\"ATM cash withdrawals\",\"UPI\",\"wallet-based spends\",\"Credit Card bill payments\",\"Debit Card EMI\",\"MCC 6012\",\"MCC 6211\",\"MCC 6010\",\"MCC 6011\",\"MCC 7995\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\",\"quote\":\"ATM cash withdrawals will not be considered. No UPI or wallet based spends ... Credit Card bill payments ... MCC 6012,6211,6010,6011,7995 ... form factor ... full swipe/Non EMI spends only.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-7"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-33"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.lounge_list_url"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.lounge_list_url",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.lounge_list_url\",\"value\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\",\"quote\":\"Airport Lounge access on Debit Cards: participating lounge table and voucher programme.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-7"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-34"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_atm_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_atm_limit_inr\",\"value\":100000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Withdrawal Limit: Platinum / Gold Debit Card ATM ₹1 Lac.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-8"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-35"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_pos_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_pos_limit_inr\",\"value\":500000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Withdrawal Limit: Platinum / Gold Debit Card POS/E-com ₹5 Lacs.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-8"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-36"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_ecom_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_ecom_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_ecom_limit_inr\",\"value\":500000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf\",\"quote\":\"Withdrawal Limit: Platinum / Gold Debit Card POS/E-com ₹5 Lacs.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-easyshop-platinum-debit-card-doc-8"
+      ],
+      "claim_ids": [
+        "hdfc-easyshop-platinum-debit-card-claim-37"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/platinum-debit-card\"",
+      "quotation": "Product page heading: Platinum Debit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-2",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-3",
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "fees_and_charges.reissue_damaged_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-4",
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "fees_and_charges.forex_markup_pct",
+      "reported_value_json": "3.5",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-5",
+      "paths": [
+        "fees_and_charges.forex_gst_extra"
+      ],
+      "topic": "fees_and_charges.forex_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-6",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1",
+      "quotation": "Schedule of Charges pp.1,3: Replacement/Reissuance Charges for Debit Cards Rs240 + applicable taxes effective 1 May 2026; cross-currency mark-up 3.5% + applicable taxes; DCC markup fee 1%+taxes effective February 2025.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-7",
+      "paths": [
+        "fees_and_charges.railway_ticket_surcharge_rule"
+      ],
+      "topic": "fees_and_charges.railway_ticket_surcharge_rule",
+      "reported_value_json": "\"Railway stations: Rs30 per ticket plus 1.8% transaction amount; IRCTC: 1.8% transaction amount.\"",
+      "quotation": "Other Charges p.2: Railway Stations: Flat charge of Rs30 per ticket + 1.8% of the transaction amount. IRCTC: Transaction charge of 1.8% of the transaction amount.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-8",
+      "paths": [
+        "identity.linked_account_required"
+      ],
+      "topic": "identity.linked_account_required",
+      "reported_value_json": "true",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-9",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"MyCards\",\"NetBanking\",\"Mobile Banking\",\"WhatsApp Banking\",\"EVA Chatbot\",\"PhoneBanking\"]",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-10",
+      "paths": [
+        "operational_and_friction.customer_care_phone"
+      ],
+      "topic": "operational_and_friction.customer_care_phone",
+      "reported_value_json": "\"1800 1600 / 1800 2600; overseas 022-61606160\"",
+      "quotation": "Definitions: A Debit Card is a physical or virtual payment instrument linked to a Saving/Current Account. Validity: enable/disable usage and manage limits through MyCards / NetBanking / Mobile Banking / WhatsApp Banking / EVA Chatbot / toll-free 1800 1600 / 1800 2600; overseas 022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-11",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Debit cards are enabled only for domestic contact-based ATM/PoS at issuance/reissuance; e-commerce, contactless and international usage must be enabled. NRO cards remain domestic-only. Insurance is conditional: at least one PoS/Ecom/SI transaction in 90 days before loss (SI excluded for RuPay); active card/account and policy conditions apply.\"]",
+      "quotation": "Validity and Insurance Benefits: all cards at issuance/reissuance are enabled only at contact base points within India; NRO cards valid domestic only. Cardholder needs at least 1 PoS/Ecom/SI transaction (excluding SI on RuPay) 90 days prior to date of loss; cover only while card remains active.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-12",
+      "paths": [
+        "identity.card_type"
+      ],
+      "topic": "identity.card_type",
+      "reported_value_json": "\"debit\"",
+      "quotation": "HDFC EasyShop Platinum Debit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-13",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "850",
+      "quotation": "Fees & Charges: Annual fees: ₹850 + taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-14",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Fees & Charges: Annual fees: ₹850 + taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-15",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Contactless Payment: The HDFC Bank Debit Card is enabled for contactless payments.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-16",
+      "paths": [
+        "identity.linked_account_names"
+      ],
+      "topic": "identity.linked_account_names",
+      "reported_value_json": "[\"Savings Account\",\"Current Account\",\"Salary Account\"]",
+      "quotation": "Eligibility & Documentation: Resident Indians should hold Savings Account, Current Account, Salary Account.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-17",
+      "paths": [
+        "eligibility_and_application.nri_eligible"
+      ],
+      "topic": "eligibility_and_application.nri_eligible",
+      "reported_value_json": "true",
+      "quotation": "Eligibility & Documentation: Both Residents and NREs can apply for the Platinum Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-18",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "12",
+      "quotation": "Product feature Cashback points ... redemption for 12 months ... Promotional Cashback Points ... expire in 3 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-19",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"Cashback points\"",
+      "quotation": "Cashback points Terms and Conditions",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-20",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"Only Swiggy, BookMyShow and qualifying international shopping earn the specified cashback points; no general purchase rate established.\"",
+      "quotation": "Cashback points are only available for the above specified categories.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-21",
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "lounge_access.domestic_airport.enabled",
+      "reported_value_json": "true",
+      "quotation": "Airport Lounge Benefits: Get 2 complimentary lounge visits per calendar quarter at select airports across India.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-22",
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "lounge_access.domestic_airport.visits_count",
+      "reported_value_json": "2",
+      "quotation": "Get 2 complimentary lounge visits per calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-23",
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "lounge_access.domestic_airport.period",
+      "reported_value_json": "\"calendar quarter\"",
+      "quotation": "Get 2 complimentary lounge visits per calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-24",
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_inr"
+      ],
+      "topic": "lounge_access.domestic_airport.spend_condition_inr",
+      "reported_value_json": "10000",
+      "quotation": "Effective 10th January 2026 ... complimentary lounge benefit only if you spend ₹10,000 or more in calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-25",
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_period"
+      ],
+      "topic": "lounge_access.domestic_airport.spend_condition_period",
+      "reported_value_json": "\"calendar quarter\"",
+      "quotation": "Effective 10th January 2026 ... ₹10,000 or more in calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-26",
+      "paths": [
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "insurance_and_protection.zero_liability_cover",
+      "reported_value_json": "true",
+      "quotation": "Security Benefits: Zero liability on lost card after reporting the loss.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-27",
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "rewards.accelerated_rules",
+      "reported_value_json": "[{\"reward_pct\":5,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"Swiggy\",\"earn_rate_raw\":\"5% discount as cashback points, maximum 150 points/calendar month\",\"period\":\"calendar month\",\"conditions\":\"Eligible Swiggy app/website debit-card purchase; excludes wallets, Liquor, Minis and non-card payment modes.\"},{\"reward_pct\":25,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"BookMyShow\",\"earn_rate_raw\":\"25% discount as cashback points, maximum 250 points/calendar month\",\"period\":\"calendar month\",\"conditions\":\"Direct BookMyShow app/website only, not individual cinema sites.\"},{\"reward_pct\":null,\"spend_min_inr\":200,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"International shopping\",\"earn_rate_raw\":\"5 cashback points on international spends above ₹200; maximum 350 points/calendar month\",\"period\":\"calendar month\",\"conditions\":\"Shopping outside India/Nepal/Bhutan in non-INR currency; ATM excluded; minimum threshold wording differs between product page and terms.\"}]",
+      "quotation": "Cashback Benefits: 5% discount on Swiggy up to 150 cashback points per calendar month; 25% discount ... BookMyShow up to 250 ...; 5 cashback points on International spends above Rs200 ... 350 ... per calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-28",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"value_per_point_inr\":null,\"min_points\":250,\"fee_inr\":null,\"method\":\"NetBanking or MobileBanking cashback redemption\",\"notes\":\"Minimum 250 points; no maximum subject to balance. Account-level combined earning cap 750 points/month. Standard expiry 12 months; promotional points 3 months; no redemption after closure; no transfer on upgrade.\"}]",
+      "quotation": "Minimum redemption: 250 points. No maximum limit, based on available points. Cashback posting ... account level ... capped at 750 points per month. Customer is not eligible for redemption ... account closure. Cashback points ... will not be transferred if ... upgraded.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-29",
+      "paths": [
+        "exclusions.excluded_merchants"
+      ],
+      "topic": "exclusions.excluded_merchants",
+      "reported_value_json": "[\"Swiggy Wallet Reload\",\"Swiggy Liquor\",\"Swiggy Minis\"]",
+      "quotation": "Transactions done on Swiggy Wallet Reload, Swiggy Liquor and Swiggy Minis will not be considered for cashback.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/Swiggy-Terms-and-Condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-30",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"BookMyShow cashback requires direct app/site entry, not individual cinema sites; wallet, MobileBanking, NetBanking, UPI, gift/prepaid and credit-card payments excluded.\"]",
+      "quotation": "Offer ... only for users coming directly to the BookMyShow website/app and not via individual cinema sites. Payments done using Wallets, Mobile Banking, Net Banking, UPI, Gift card, Prepaid card, and Credit Card will not be considered.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/BookMyShow-Terms-and-Condition.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-5",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-31",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"International cashback excludes ATM withdrawals; only foreign-currency shopping outside India/Nepal/Bhutan qualifies; INR200 minimum stated by the terms.\"]",
+      "quotation": "Minimum shopping transaction amount is INR 200 ... any country other than India/Nepal/Bhutan ... currency other than INR ... ATM withdrawal ... will not qualify.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/International-Transactions-Terms-and-Conditions.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-6",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-32",
+      "paths": [
+        "operational_and_friction.lounge_redemption_method"
+      ],
+      "topic": "operational_and_friction.lounge_redemption_method",
+      "reported_value_json": "\"After ₹10,000 eligible card purchases in a calendar quarter, claim SMS/email-linked voucher using registered-mobile OTP; present voucher/QR rather than swiping card. Valid from generation to next quarter-end.\"",
+      "quotation": "Effective 10th January 2026 ... SMS/Email ... within 2-3 working days ... link to claim ... physical debit card-based lounge access will no longer be accepted (Except for RuPay Debit Cards). Validity ... date of generation to the next quarter end.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-7",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-33",
+      "paths": [
+        "exclusions.no_lounge_spend_categories"
+      ],
+      "topic": "exclusions.no_lounge_spend_categories",
+      "reported_value_json": "[\"ATM cash withdrawals\",\"UPI\",\"wallet-based spends\",\"Credit Card bill payments\",\"Debit Card EMI\",\"MCC 6012\",\"MCC 6211\",\"MCC 6010\",\"MCC 6011\",\"MCC 7995\"]",
+      "quotation": "ATM cash withdrawals will not be considered. No UPI or wallet based spends ... Credit Card bill payments ... MCC 6012,6211,6010,6011,7995 ... form factor ... full swipe/Non EMI spends only.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-7",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-34",
+      "paths": [
+        "lounge_access.domestic_airport.lounge_list_url"
+      ],
+      "topic": "lounge_access.domestic_airport.lounge_list_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards\"",
+      "quotation": "Airport Lounge access on Debit Cards: participating lounge table and voucher programme.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/airport-lounge-access-on-debit-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-7",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-35",
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "reported_value_json": "100000",
+      "quotation": "Withdrawal Limit: Platinum / Gold Debit Card ATM ₹1 Lac.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-8",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-36",
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "reported_value_json": "500000",
+      "quotation": "Withdrawal Limit: Platinum / Gold Debit Card POS/E-com ₹5 Lacs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-8",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-37",
+      "paths": [
+        "limits_and_non_credit_fields.daily_ecom_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_ecom_limit_inr",
+      "reported_value_json": "500000",
+      "quotation": "Withdrawal Limit: Platinum / Gold Debit Card POS/E-com ₹5 Lacs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/key-fact-sheet.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-8",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-38",
+      "paths": [
+        "lifestyle_and_perks.golf.enabled"
+      ],
+      "topic": "lifestyle_and_perks.golf.enabled",
+      "reported_value_json": "true",
+      "quotation": "Golf Offer: 4 complimentary rounds ... per calendar year ... 12 complimentary golf lessons per calendar year.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-39",
+      "paths": [
+        "lifestyle_and_perks.golf.spend_condition_inr"
+      ],
+      "topic": "lifestyle_and_perks.golf.spend_condition_inr",
+      "reported_value_json": "10000",
+      "quotation": "Eligible ... Platinum Mastercard World Debit and ... Platinum Visa Signature ... spend ₹10,000 and above ... previous quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-40",
+      "paths": [
+        "lifestyle_and_perks.golf.spend_condition_period"
+      ],
+      "topic": "lifestyle_and_perks.golf.spend_condition_period",
+      "reported_value_json": "\"previous calendar quarter\"",
+      "quotation": "Spend criteria ... quarterly spends ₹10,000 and above in previous calendar quarter; not a prerequisite within 90 days of card issuance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-easyshop-platinum-debit-card-claim-41",
+      "paths": [
+        "lifestyle_and_perks.golf.notes"
+      ],
+      "topic": "lifestyle_and_perks.golf.notes",
+      "reported_value_json": "\"4 green-fee rounds/year, max one/month; 12 lessons/year, one/month. Eligible Platinum Mastercard World/Visa Signature only. Book five clear days ahead; cancellation within three clear days fully charged. Nontransferable; extra services payable.\"",
+      "quotation": "Golf Offer ... 4 ... rounds ... not more than 1 ... month; 12 ... lessons ... 1 ... month; Golf booking must be made 5 clear days in advance ... no cancellation ... within 3 ... Golf Program is completely non-transferrable.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-easyshop-platinum-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    }
+  ]
+}

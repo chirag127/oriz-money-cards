@@ -1,0 +1,41 @@
+{
+  "cardId": "sbi-card-bpcl-sbi-card-octane",
+  "category": "fuel_credit",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html", "title": "BPCL SBI Card OCTANE product page" },
+    { "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json", "title": "SBI Card official BPCL OCTANE product content" }
+  ],
+  "evidence": [
+    { "path": "audit_and_evidence.official_product_url", "value": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html", "sourceUrl": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html" },
+    { "path": "fees_and_charges.joining_fee_inr", "value": 1499, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "fees_and_charges.annual_fee_inr", "value": 1499, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "fees_and_charges.annual_fee_waiver_spend_inr", "value": 200000, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "fees_and_charges.annual_fee_waiver_period", "value": "Previous year; renewal fee reversible when annual spend is at least Rs.200,000; reversal within 30 days of annual-fee charge.", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "fees_and_charges.addon_annual_fee_inr", "value": 0, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "fees_and_charges.fuel_surcharge_waiver_pct", "value": 1, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "fees_and_charges.fuel_surcharge_max_txn_inr", "value": 4000, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "fees_and_charges.fuel_waiver_networks", "value": ["BPCL petrol pumps in India; card swiped at POS"], "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "rewards.reward_type", "value": "Reward points", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "rewards.unit_name", "value": "Reward Point", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "rewards.base_earn_points", "value": 1, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "rewards.base_earn_spend_unit_inr", "value": 100, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "rewards.base_earn_raw", "value": "1 Reward Point per Rs.100 on other retail purchases, excluding mobile-wallet uploads and non-BPCL fuel spends. 4 Reward Points = Re.1; redemption mode conditions apply.", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "rewards.accelerated_rules", "value": [
+      { "category": "BPCL fuel and lubricants", "earn_rate_raw": "25 Reward Points per Rs.100; 6.25% reward value", "reward_pct": 6.25, "spend_min_inr": null, "spend_max_inr": null, "monthly_cap_inr": null, "period": "billing cycle", "conditions": "Maximum 2,500 Reward Points per billing cycle on BPCL fuel purchases. The separate 1% fuel surcharge waiver is not part of this reward rate." },
+      { "category": "Bharat Gas", "earn_rate_raw": "25 Reward Points per Rs.100", "reward_pct": null, "spend_min_inr": null, "spend_max_inr": null, "monthly_cap_inr": null, "period": "billing cycle", "conditions": "Bharat Gas website and app only; capped at 500 Reward Points per billing cycle." },
+      { "category": "Dining, departmental stores, groceries and movies", "earn_rate_raw": "10 Reward Points per Rs.100", "reward_pct": null, "spend_min_inr": null, "spend_max_inr": null, "monthly_cap_inr": null, "period": "month", "conditions": "Combined cap of 7,500 Reward Points per month for these accelerated categories." }
+    ], "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "exclusions.no_reward_categories", "value": ["Mobile-wallet uploads", "Non-BPCL fuel spends"], "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "lounge_access.domestic_airport.enabled", "value": true, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "lounge_access.domestic_airport.visits_count", "value": 1, "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" },
+    { "path": "lounge_access.domestic_airport.period", "value": "quarter; maximum 4 per calendar year", "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json" }
+  ],
+  "notes": [
+    "Fuel is an editorial classification. Official HTML exposes a navigation shell; the issuer's official product JSON supplies the evidenced terms.",
+    "Joining and renewal fees are Rs.1,499 plus taxes; the tax rate and GST-specific flags are not assumed.",
+    "The marketed 7.25% combines 6.25% reward value and a separate 1% surcharge waiver. The waiver applies only at BPCL POS, up to Rs.4,000 per transaction, maximum Rs.100 per statement cycle, exclusive of GST and other charges. No calendar-month cap was inferred.",
+    "Welcome 6,000 points worth Rs.1,500 are credited within 30 days of fee payment. Annual spend of Rs.300,000 unlocks a Rs.2,000 specified-brand voucher; neither face value nor fraud-liability cover is recorded as realizable cash or resale value.",
+    "Product content does not establish complete exclusion lists, lounge spend qualification, reward-redemption charges or transfer/resale permission. These gaps remain unknown; unlisted fields are not verified."
+  ]
+}

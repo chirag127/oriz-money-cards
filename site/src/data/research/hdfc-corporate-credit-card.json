@@ -1,0 +1,1261 @@
+{
+  "cardId": "hdfc-corporate-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "title": "Corporate Premium Credit Card (official directory link labelled Corporate Credit Card)"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "title": "Corporate Credit Card MITC version 1.57 — 13 August 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/coverages-csp-comprehensive-insurance.pdf",
+      "title": "HDFC ERGO Comprehensive CardSure Package — Corporate & Business Cards"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards",
+      "title": "HDFC Bank Credit Cards directory"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "eligibility_and_application.employment_types",
+      "value": [
+        "Company-authorised employees; company applies"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "evidence_id": "hdfc-corporate-credit-card-claim-1",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "quotation": "FAQ: Companies can apply ... Private Limited, Public Limited and Partnership firms/LLP ... Minimum annual turnover ... ₹10 crore ... less ... secured collateral.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.required_documents",
+      "value": [
+        "Business proof",
+        "Adequate track record",
+        "Application signed by relevant company authorities"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "evidence_id": "hdfc-corporate-credit-card-claim-2",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "quotation": "FAQ: Companies can apply ... Private Limited, Public Limited and Partnership firms/LLP ... Minimum annual turnover ... ₹10 crore ... less ... secured collateral.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-4",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule: Cash Advance Charges 2.5% ... or ₹500 whichever is higher; all cash advances ... finance charge ... from withdrawal until full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-5",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule: Cash Advance Charges 2.5% ... or ₹500 whichever is higher; all cash advances ... finance charge ... from withdrawal until full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-6",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-7",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-8",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "value": 450,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-9",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-10",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.redemption_fee_inr",
+      "value": 99,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-11",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-12",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.charge_slip_retrieval_fee_inr",
+      "value": 125,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-13",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-14",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule: DCC markup fee ... 1% ... Indian Currency at international location or merchants ... India but registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-15",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Interest Free Period: 20 to50 days ... not applicable if Previous statement balance not cleared in full or cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-16",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Interest Free Period: 20 to50 days ... not applicable if Previous statement balance not cleared in full or cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.rent_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-17",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule: rent 1%, capped Rs4999 per transaction from July2025; gaming and wallet excluding PayZapp 1% above Rs10000 calendar month; fee cap Rs4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-18",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule: rent 1%, capped Rs4999 per transaction from July2025; gaming and wallet excluding PayZapp 1% above Rs10000 calendar month; fee cap Rs4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-19",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule: rent 1%, capped Rs4999 per transaction from July2025; gaming and wallet excluding PayZapp 1% above Rs10000 calendar month; fee cap Rs4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-20",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule: rent 1%, capped Rs4999 per transaction from July2025; gaming and wallet excluding PayZapp 1% above Rs10000 calendar month; fee cap Rs4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-21",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Schedule: rent 1%, capped Rs4999 per transaction from July2025; gaming and wallet excluding PayZapp 1% above Rs10000 calendar month; fee cap Rs4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "MyCards",
+        "Corporate Card Assist Portal",
+        "Authorised-signatory email"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "evidence_id": "hdfc-corporate-credit-card-claim-23",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "quotation": "MyCards ... enable/disable Online, Contactless, International ... Authorized Signatory request by email corporateassist@hdfc.bank.in or CCAP; payment options cheque, auto debit, NEFT,RTGS.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.payment_rails_supported",
+      "value": [
+        "Cheque",
+        "Auto debit",
+        "NEFT",
+        "RTGS"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "evidence_id": "hdfc-corporate-credit-card-claim-24",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "quotation": "MyCards ... enable/disable Online, Contactless, International ... Authorized Signatory request by email corporateassist@hdfc.bank.in or CCAP; payment options cheque, auto debit, NEFT,RTGS.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.customer_care_phone",
+      "value": "1800 1600 / 1800 2600; overseas +91 22 61606160",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-25",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Phonebanking numbers 1800 1600/1800 2600; overseas022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "evidence_id": "hdfc-corporate-credit-card-claim-26",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "quotation": "Phonebanking numbers 1800 1600/1800 2600; overseas022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "title": "Corporate Premium Credit Card (official directory link labelled Corporate Credit Card)",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "title": "Corporate Credit Card MITC version 1.57 — 13 August 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-corporate-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/coverages-csp-comprehensive-insurance.pdf",
+      "title": "HDFC ERGO Comprehensive CardSure Package — Corporate & Business Cards",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-corporate-credit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/credit-cards",
+      "title": "HDFC Bank Credit Cards directory",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Corporate insurance amounts",
+      "status": "conflicting",
+      "reason": "{\"topic\":\"Corporate insurance amounts\",\"detail\":\"Product says emergency medical up to ₹1 lakh; linked policy says USD1,250, and baggage/flight limits differ by domestic/international travel. No currency conversion invented; no generic INR medical amount assigned.\",\"sources\":[\"https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card\",\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/coverages-csp-comprehensive-insurance.pdf\"]}",
+      "document_ids": [
+        "hdfc-corporate-credit-card-doc-1",
+        "hdfc-corporate-credit-card-doc-3"
+      ]
+    },
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "identity.is_ltf",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.forex_markup_pct",
+        "fees_and_charges.interest_rate_monthly_pct",
+        "fees_and_charges.interest_rate_apr_pct",
+        "fees_and_charges.interest_free_period_min_days",
+        "fees_and_charges.interest_free_period_max_days",
+        "fees_and_charges.cash_advance_interest_monthly_pct",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra",
+        "fees_and_charges.forex_gst_extra",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Generic catalog identity cannot be conclusively equated to current Premium; preserve ID/name and do not merge Corporate Platinum/Business Corporate variants. Joining/annual fee, exact interest, forex, lounge quota and earn profile remain variant-dependent.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No guaranteed credit limit or universal income/age requirement. Linked insurance policy does not display a current policy period; current policy validity remains to confirm.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.employment_types",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.employment_types\",\"value\":[\"Company-authorised employees; company applies\"],\"sourceUrl\":\"https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card\",\"quote\":\"FAQ: Companies can apply ... Private Limited, Public Limited and Partnership firms/LLP ... Minimum annual turnover ... ₹10 crore ... less ... secured collateral.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-corporate-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-corporate-credit-card-claim-1"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.required_documents",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.required_documents\",\"value\":[\"Business proof\",\"Adequate track record\",\"Application signed by relevant company authorities\"],\"sourceUrl\":\"https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card\",\"quote\":\"FAQ: Companies can apply ... Private Limited, Public Limited and Partnership firms/LLP ... Minimum annual turnover ... ₹10 crore ... less ... secured collateral.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-corporate-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-corporate-credit-card-claim-2"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Identity ambiguity: official menu calls this Corporate Credit Card but destination is Corporate Premium. This catalog ID remains the generic Corporate Credit Card; Premium-specific rewards, fees, lounge quotas, forex and rates are not silently substituted. Corporate Platinum is a separate variant.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card\",\"quote\":\"FAQ: Corporate Platinum minimum credit limit INR30 thousand (30K to2Lac); Corporate Premium minimum INR2 lakhs; minimum turnover ₹10crore; less turnover basis secured collateral.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-corporate-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-corporate-credit-card-claim-3"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Cash limits are percentages of assigned credit limit, not fixed INR ATM limits. Sole liability requires full total amount due; individual/J&S MAD uses conditional finance-charge formula. Commercial EMI payments not applicable. Corporate MITC, not personal MITC, governs shared charges.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf\",\"quote\":\"Schedule pp1–3: Under Corporate Liability cash advance40% of credit limit; Individual30%; Sole Liability100% TAD. EMI Payments are not applicable on commercial cards.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-corporate-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-corporate-credit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Corporate can choose sole, joint/several or individual liability. Corporate plus personal card allowed subject to dual-carding policy for declaration program. MCC restrictions and ERP transaction-data integration are available; corporate-level reward consolidation only for turnover greater than ₹200 crore per FAQ.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card\",\"quote\":\"FAQ: sole corporate liability; joint and several; declaration/individual liability; dual carding conditional under declaration; MCC restriction possible; ERP integration no cost.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-corporate-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-corporate-credit-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Premium-only context, not generic-ID facts: 5RP/₹150,10000-cycle cap, ₹0.30 flight/hotel redemption,24-month expiry, nil joining/renewal,5 domestic/quarter and6 international/year; do not transfer these to unspecified Corporate or Platinum.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card\",\"quote\":\"Premium product: 5RP/₹150, maximum10000/statement; points2years; flights/hotels₹0.30; joining/renewal nil; domestic5/quarter; international6/calendar year outside India.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-corporate-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-corporate-credit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Corporate insurance is conditional, not cash value: policy requires activation and card-paid travel; primary only; maximum insured age70; claims directly to insurer within30days, documents60days. Travel cover not valid for visa procurement.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/coverages-csp-comprehensive-insurance.pdf\",\"quote\":\"Sections II,V–VIII and T&C: primary only; activated by POS/online transaction excluding disputed within six months; tickets purchased with card; claim intimation30days, documents60days; terrorism excluded; max age70.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-corporate-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-corporate-credit-card-claim-29"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-1",
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "eligibility_and_application.employment_types",
+      "reported_value_json": "[\"Company-authorised employees; company applies\"]",
+      "quotation": "FAQ: Companies can apply ... Private Limited, Public Limited and Partnership firms/LLP ... Minimum annual turnover ... ₹10 crore ... less ... secured collateral.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-2",
+      "paths": [
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "eligibility_and_application.required_documents",
+      "reported_value_json": "[\"Business proof\",\"Adequate track record\",\"Application signed by relevant company authorities\"]",
+      "quotation": "FAQ: Companies can apply ... Private Limited, Public Limited and Partnership firms/LLP ... Minimum annual turnover ... ₹10 crore ... less ... secured collateral.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-3",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Identity ambiguity: official menu calls this Corporate Credit Card but destination is Corporate Premium. This catalog ID remains the generic Corporate Credit Card; Premium-specific rewards, fees, lounge quotas, forex and rates are not silently substituted. Corporate Platinum is a separate variant.\"]",
+      "quotation": "FAQ: Corporate Platinum minimum credit limit INR30 thousand (30K to2Lac); Corporate Premium minimum INR2 lakhs; minimum turnover ₹10crore; less turnover basis secured collateral.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-4",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Schedule: Cash Advance Charges 2.5% ... or ₹500 whichever is higher; all cash advances ... finance charge ... from withdrawal until full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-5",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Schedule: Cash Advance Charges 2.5% ... or ₹500 whichever is higher; all cash advances ... finance charge ... from withdrawal until full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-6",
+      "paths": [
+        "fees_and_charges.overlimit_fee_pct"
+      ],
+      "topic": "fees_and_charges.overlimit_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-7",
+      "paths": [
+        "fees_and_charges.overlimit_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.overlimit_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-8",
+      "paths": [
+        "fees_and_charges.cheque_bounce_or_autodebit_fee_pct"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "reported_value_json": "2",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-9",
+      "paths": [
+        "fees_and_charges.cheque_bounce_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "reported_value_json": "450",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-10",
+      "paths": [
+        "fees_and_charges.cash_payment_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_payment_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-11",
+      "paths": [
+        "fees_and_charges.redemption_fee_inr"
+      ],
+      "topic": "fees_and_charges.redemption_fee_inr",
+      "reported_value_json": "99",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-12",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-13",
+      "paths": [
+        "fees_and_charges.charge_slip_retrieval_fee_inr"
+      ],
+      "topic": "fees_and_charges.charge_slip_retrieval_fee_inr",
+      "reported_value_json": "125",
+      "quotation": "Schedule pp1–3: overlimit 2.5%, minimum ₹500; payment return 2%, minimum ₹450; cash processing ₹100; redemption ₹99/request; reissue ₹100; charge-slip ₹125.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-14",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1",
+      "quotation": "Schedule: DCC markup fee ... 1% ... Indian Currency at international location or merchants ... India but registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-15",
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_min_days",
+      "reported_value_json": "20",
+      "quotation": "Interest Free Period: 20 to50 days ... not applicable if Previous statement balance not cleared in full or cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-16",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "Interest Free Period: 20 to50 days ... not applicable if Previous statement balance not cleared in full or cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-17",
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "fees_and_charges.rent_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Schedule: rent 1%, capped Rs4999 per transaction from July2025; gaming and wallet excluding PayZapp 1% above Rs10000 calendar month; fee cap Rs4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-18",
+      "paths": [
+        "fees_and_charges.gaming_fee_pct"
+      ],
+      "topic": "fees_and_charges.gaming_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Schedule: rent 1%, capped Rs4999 per transaction from July2025; gaming and wallet excluding PayZapp 1% above Rs10000 calendar month; fee cap Rs4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-19",
+      "paths": [
+        "fees_and_charges.gaming_threshold_inr"
+      ],
+      "topic": "fees_and_charges.gaming_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "Schedule: rent 1%, capped Rs4999 per transaction from July2025; gaming and wallet excluding PayZapp 1% above Rs10000 calendar month; fee cap Rs4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-20",
+      "paths": [
+        "fees_and_charges.wallet_load_fee_pct"
+      ],
+      "topic": "fees_and_charges.wallet_load_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Schedule: rent 1%, capped Rs4999 per transaction from July2025; gaming and wallet excluding PayZapp 1% above Rs10000 calendar month; fee cap Rs4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-21",
+      "paths": [
+        "fees_and_charges.wallet_load_threshold_inr"
+      ],
+      "topic": "fees_and_charges.wallet_load_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "Schedule: rent 1%, capped Rs4999 per transaction from July2025; gaming and wallet excluding PayZapp 1% above Rs10000 calendar month; fee cap Rs4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-22",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Cash limits are percentages of assigned credit limit, not fixed INR ATM limits. Sole liability requires full total amount due; individual/J&S MAD uses conditional finance-charge formula. Commercial EMI payments not applicable. Corporate MITC, not personal MITC, governs shared charges.\"]",
+      "quotation": "Schedule pp1–3: Under Corporate Liability cash advance40% of credit limit; Individual30%; Sole Liability100% TAD. EMI Payments are not applicable on commercial cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-23",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"MyCards\",\"Corporate Card Assist Portal\",\"Authorised-signatory email\"]",
+      "quotation": "MyCards ... enable/disable Online, Contactless, International ... Authorized Signatory request by email corporateassist@hdfc.bank.in or CCAP; payment options cheque, auto debit, NEFT,RTGS.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-24",
+      "paths": [
+        "operational_and_friction.payment_rails_supported"
+      ],
+      "topic": "operational_and_friction.payment_rails_supported",
+      "reported_value_json": "[\"Cheque\",\"Auto debit\",\"NEFT\",\"RTGS\"]",
+      "quotation": "MyCards ... enable/disable Online, Contactless, International ... Authorized Signatory request by email corporateassist@hdfc.bank.in or CCAP; payment options cheque, auto debit, NEFT,RTGS.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-25",
+      "paths": [
+        "operational_and_friction.customer_care_phone"
+      ],
+      "topic": "operational_and_friction.customer_care_phone",
+      "reported_value_json": "\"1800 1600 / 1800 2600; overseas +91 22 61606160\"",
+      "quotation": "Phonebanking numbers 1800 1600/1800 2600; overseas022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-26",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf\"",
+      "quotation": "Phonebanking numbers 1800 1600/1800 2600; overseas022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/commercial-credit-cards/corporate-mitc-changes-v-1-57.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-27",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Corporate can choose sole, joint/several or individual liability. Corporate plus personal card allowed subject to dual-carding policy for declaration program. MCC restrictions and ERP transaction-data integration are available; corporate-level reward consolidation only for turnover greater than ₹200 crore per FAQ.\"]",
+      "quotation": "FAQ: sole corporate liability; joint and several; declaration/individual liability; dual carding conditional under declaration; MCC restriction possible; ERP integration no cost.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-28",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Premium-only context, not generic-ID facts: 5RP/₹150,10000-cycle cap, ₹0.30 flight/hotel redemption,24-month expiry, nil joining/renewal,5 domestic/quarter and6 international/year; do not transfer these to unspecified Corporate or Platinum.\"]",
+      "quotation": "Premium product: 5RP/₹150, maximum10000/statement; points2years; flights/hotels₹0.30; joining/renewal nil; domestic5/quarter; international6/calendar year outside India.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-corporate-credit-card-claim-29",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Corporate insurance is conditional, not cash value: policy requires activation and card-paid travel; primary only; maximum insured age70; claims directly to insurer within30days, documents60days. Travel cover not valid for visa procurement.\"]",
+      "quotation": "Sections II,V–VIII and T&C: primary only; activated by POS/online transaction excluding disputed within six months; tickets purchased with card; claim intimation30days, documents60days; terrorism excluded; max age70.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/coverages-csp-comprehensive-insurance.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-corporate-credit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    }
+  ]
+}

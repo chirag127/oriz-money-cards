@@ -1,0 +1,252 @@
+{
+  "cardId": "sbi-card-simply-save",
+  "category": "core_credit_entry",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json",
+      "title": "SBI Card official SimplySAVE product JSON"
+    },
+    {
+      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+      "title": "SBI Card Most Important Terms and Conditions"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 499,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 499,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 100000,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "preceding year",
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.gst_rate_pct",
+      "value": 18,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 250,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 600,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.missed_mad_extra_penalty_inr",
+      "value": 100,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "points",
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Reward Points",
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "1 Reward Point per Rs.150 on all other spends; 10X Reward Points per Rs.150 on dining, movies, departmental stores and grocery.",
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    },
+    {
+      "path": "rewards.base_earn_points",
+      "value": 1,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    },
+    {
+      "path": "rewards.base_earn_spend_unit_inr",
+      "value": 150,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    },
+    {
+      "path": "rewards.statement_credit_value_inr",
+      "value": 0.25,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "value": 1,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "value": 500,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "value": 3000,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    },
+    {
+      "path": "benefits_catalog",
+      "value": [
+        {
+          "benefit_id": "simplysave-welcome-points",
+          "benefit_name": "2,000 bonus Reward Points after spending Rs.2,000 or more in the first 60 days",
+          "category": "welcome",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "simplysave-fuel-waiver",
+          "benefit_name": "1% fuel surcharge waiver on Rs.500–3,000 fuel transactions; maximum Rs.100 per statement cycle per card account",
+          "category": "fuel",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "simplysave-accelerated-points",
+          "benefit_name": "10X Reward Points per Rs.150 on dining, movies, departmental stores and grocery",
+          "category": "rewards",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        }
+      ],
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+    }
+  ],
+  "notes": [
+    "Category assignment is editorial, not an issuer statement or eligibility tier. Only the cited evidence fields were checked; all other fields remain unknown. No whole-card verification, confidence upgrade or valuation is claimed.",
+    "Selected the existing SimplySAVE SBI Card ID as the entry-tier editorial starter. No income, age, credit-score or issuance-status field was verified; the product JSON monthly-income filter is not an eligibility rule.",
+    "Reward earn rates are recorded as points, not a fabricated uniform cashback percentage. The fuel-waiver cap is per statement cycle, not an unconditional annual saving. Benefits have no assigned cash or resale valuation.",
+    "SBI MITC defines Annual Fee as the one-time first-year charge and Renewal Fee as the yearly charge. Its applicable-tax clause explicitly states GST totaling 18%; this is source evidence, not a default. The interest-free period applies only to retail purchases when the previous statement balance was paid in full. The extra Rs.100 penalty starts after missing MAD for two consecutive cycles and continues until MAD is cleared. Cash advances accrue interest from withdrawal; a fee is not an interest-free entitlement.",
+    "The MITC page retains an information-date footer of 22 July 2025 while also displaying later effective-date amendments. CheckedAt is the retrieval date, not an issuer effective date. Personal pricing and current issuance eligibility still require issuer confirmation."
+  ]
+}

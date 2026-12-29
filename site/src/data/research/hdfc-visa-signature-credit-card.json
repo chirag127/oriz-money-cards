@@ -1,0 +1,901 @@
+{
+  "cardId": "hdfc-visa-signature-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "title": "Visa Signature Credit Card — HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "title": "Visa Signature Credit Card Fees and Charges"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/visa-signature-credit-card/most-important-terms-and-conditions.pdf",
+      "title": "Most Important Terms & Conditions — MITC_Ver 1.53 MAR 2018"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-1",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "quotation": "Visa Signature Credit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.status",
+      "value": "Sourcing stopped; existing customers retain benefits",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-2",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "quotation": "Sourcing of this Credit Card has been stopped. Existing customers of this card will continue to enjoy the benefits.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_points",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-3",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "quotation": "2 Reward Points for every ₹200 spent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_spend_unit_inr",
+      "value": 200,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-4",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "quotation": "2 Reward Points for every ₹200 spent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "2 Reward Points per INR200 on the retained product page; redemption value not established.",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-5",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "quotation": "2 Reward Points for every ₹200 spent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.max_addon_cards",
+      "value": 3,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-6",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "quotation": "Up to 3 free add-on cards for your family",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_addon_available",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-7",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "quotation": "Up to 3 free add-on cards for your family",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-8",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "quotation": "Visa Signature Credit Card is enabled for Contactless Payments at retail outlets.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-9",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "quotation": "Get Up to 50 days of interest-free credit period from the date of purchase ... subject to submission of the charge by the merchant.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.zero_liability_cover",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-10",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "quotation": "Zero liability for fraudulent transactions if reported immediately to HDFC Bank’s 24/7 Call Centre",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_waiver_spend_inr",
+      "value": 15000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-11",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "quotation": "First-year membership fee waiver on spending ₹15,000 within the initial 90 days.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_waiver_days",
+      "value": 90,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-12",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "quotation": "First-year membership fee waiver on spending ₹15,000 within the initial 90 days.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 75000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-13",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "quotation": "Renewal fee waiver on spending ₹75,000 within one year",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "one year",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-14",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "quotation": "Renewal fee waiver on spending ₹75,000 within one year",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-15",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "quotation": "Cash advance fees of 2.5%, with a minimum of ₹500",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-visa-signature-credit-card-claim-16",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "quotation": "Cash advance fees of 2.5%, with a minimum of ₹500",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "title": "Visa Signature Credit Card — HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "title": "Visa Signature Credit Card Fees and Charges",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-visa-signature-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/visa-signature-credit-card/most-important-terms-and-conditions.pdf",
+      "title": "Most Important Terms & Conditions — MITC_Ver 1.53 MAR 2018",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "fees_and_charges.interest_rate_monthly_pct",
+        "fees_and_charges.interest_rate_apr_pct",
+        "fees_and_charges.interest_free_period_min_days",
+        "fees_and_charges.interest_free_period_max_days",
+        "fees_and_charges.cash_advance_interest_monthly_pct",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product/fees page quotes interest 3.49% and linked March 2018 MITC says 3.49% monthly/41.88% annual; current general MITC says all other variants 3.75%/45%. Product-specific current applicability not resolved; no current interest field asserted.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.is_ltf",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Neither product nor fees page quantifies joining/annual fee; fee amounts remain unknown.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Current redemption rate, exclusions, lounge free-visit allowance, current eligibility, sourcing-stop date and benefit valuations unverified.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "Unpromoted report claim: identity.status",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"identity.status\",\"value\":\"Sourcing stopped; existing customers retain benefits\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card\",\"quote\":\"Sourcing of this Credit Card has been stopped. Existing customers of this card will continue to enjoy the benefits.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-visa-signature-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-visa-signature-credit-card-claim-2"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_points",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_points\",\"value\":2,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card\",\"quote\":\"2 Reward Points for every ₹200 spent.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-visa-signature-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-visa-signature-credit-card-claim-3"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_spend_unit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_spend_unit_inr\",\"value\":200,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card\",\"quote\":\"2 Reward Points for every ₹200 spent.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-visa-signature-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-visa-signature-credit-card-claim-4"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"2 Reward Points per INR200 on the retained product page; redemption value not established.\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card\",\"quote\":\"2 Reward Points for every ₹200 spent.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-visa-signature-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-visa-signature-credit-card-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.interest_free_period_max_days",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.interest_free_period_max_days\",\"value\":50,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card\",\"quote\":\"Get Up to 50 days of interest-free credit period from the date of purchase ... subject to submission of the charge by the merchant.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-visa-signature-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-visa-signature-credit-card-claim-9"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Historical or expired wording is retained as provenance, not a current field. Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Linked MITC is explicitly MITC_Ver 1.53 MAR18; treat fees/interest/rewards therein as historical rather than current. Issuer page advertises Priority Pass membership savings, not a quantified complimentary-visit entitlement.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/visa-signature-credit-card/most-important-terms-and-conditions.pdf\",\"quote\":\"MITC_Ver 1.53 MAR’18; section 2: Bank ... determine ... credit limit and cash withdrawal limit (Add-on Cardmembers share the same limit).\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-visa-signature-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-visa-signature-credit-card-claim-17"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card\"",
+      "quotation": "Visa Signature Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-2",
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "identity.status",
+      "reported_value_json": "\"Sourcing stopped; existing customers retain benefits\"",
+      "quotation": "Sourcing of this Credit Card has been stopped. Existing customers of this card will continue to enjoy the benefits.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-3",
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "rewards.base_earn_points",
+      "reported_value_json": "2",
+      "quotation": "2 Reward Points for every ₹200 spent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-4",
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "rewards.base_earn_spend_unit_inr",
+      "reported_value_json": "200",
+      "quotation": "2 Reward Points for every ₹200 spent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-5",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"2 Reward Points per INR200 on the retained product page; redemption value not established.\"",
+      "quotation": "2 Reward Points for every ₹200 spent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-6",
+      "paths": [
+        "identity.max_addon_cards"
+      ],
+      "topic": "identity.max_addon_cards",
+      "reported_value_json": "3",
+      "quotation": "Up to 3 free add-on cards for your family",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-7",
+      "paths": [
+        "identity.is_addon_available"
+      ],
+      "topic": "identity.is_addon_available",
+      "reported_value_json": "true",
+      "quotation": "Up to 3 free add-on cards for your family",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-8",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Visa Signature Credit Card is enabled for Contactless Payments at retail outlets.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-9",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "Get Up to 50 days of interest-free credit period from the date of purchase ... subject to submission of the charge by the merchant.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-10",
+      "paths": [
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "insurance_and_protection.zero_liability_cover",
+      "reported_value_json": "true",
+      "quotation": "Zero liability for fraudulent transactions if reported immediately to HDFC Bank’s 24/7 Call Centre",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-11",
+      "paths": [
+        "fees_and_charges.joining_fee_waiver_spend_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_waiver_spend_inr",
+      "reported_value_json": "15000",
+      "quotation": "First-year membership fee waiver on spending ₹15,000 within the initial 90 days.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-12",
+      "paths": [
+        "fees_and_charges.joining_fee_waiver_days"
+      ],
+      "topic": "fees_and_charges.joining_fee_waiver_days",
+      "reported_value_json": "90",
+      "quotation": "First-year membership fee waiver on spending ₹15,000 within the initial 90 days.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-13",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "reported_value_json": "75000",
+      "quotation": "Renewal fee waiver on spending ₹75,000 within one year",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-14",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_period",
+      "reported_value_json": "\"one year\"",
+      "quotation": "Renewal fee waiver on spending ₹75,000 within one year",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-15",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Cash advance fees of 2.5%, with a minimum of ₹500",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-16",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Cash advance fees of 2.5%, with a minimum of ₹500",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-visa-signature-credit-card-claim-17",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Linked MITC is explicitly MITC_Ver 1.53 MAR18; treat fees/interest/rewards therein as historical rather than current. Issuer page advertises Priority Pass membership savings, not a quantified complimentary-visit entitlement.\"]",
+      "quotation": "MITC_Ver 1.53 MAR’18; section 2: Bank ... determine ... credit limit and cash withdrawal limit (Add-on Cardmembers share the same limit).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/visa-signature-credit-card/most-important-terms-and-conditions.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-visa-signature-credit-card-doc-3",
+      "status": "superseded",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Historical or expired wording is retained as provenance, not a current field."
+    }
+  ]
+}

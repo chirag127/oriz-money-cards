@@ -1,0 +1,14 @@
+---
+import Crumbs from '@/components/Crumbs.astro';
+import EstimateTool from '@/components/tools/EstimateTool';
+import CardsLayout from '@/layouts/CardsLayout.astro';
+import { withBase, YMYL_DISCLAIMER } from '@/lib/site';
+---
+<CardsLayout title="Estimate usable card value | Oriz Cards" description="Explore low-end, base-case and high-end card value using documented fees, benefit costs and conditions. Unknowns stay unknown; spend inputs remain on your device.">
+  <Crumbs items={[{ label: 'Cards', href: '/' }, { label: 'Estimate value', href: '/estimate/' }]} />
+  <header class="cards-page-header"><p class="cards-eyebrow">Value what you will use</p><h1>Beyond the headline perk.</h1><p>Explore a card’s costs and usable benefits across three scenarios. Missing values stay unavailable rather than becoming imaginary savings.</p></header>
+  <aside class="cards-note mb-6"><strong class="text-foreground">Private by design.</strong> Spend inputs stay in this browser—not in links or remote prompts. This is an estimate, not financial advice. <a class="underline" href={withBase('/methodology/#valuation')}>Read the valuation assumptions</a>.</aside>
+  <section aria-label="Card value estimator" class="rounded-xl border bg-card p-4 sm:p-6"><EstimateTool client:load /></section>
+  <section class="cards-section" aria-labelledby="estimate-guide"><div class="cards-section-head"><div><h2 id="estimate-guide">Three things to keep in view</h2></div></div><ol class="cards-grid cards-grid-three"><li class="cards-tool-tile cards-tone-violet"><p class="cards-eyebrow">01 · Costs</p><h3>Choose the right year</h3><p>Joining costs and renewal costs are not interchangeable. Waivers depend on documented spend conditions.</p></li><li class="cards-tool-tile cards-tone-blue"><p class="cards-eyebrow">02 · Conditions</p><h3>Unlock is not automatic</h3><p>Check caps, benefit periods and exclusions. An annual spend input cannot confirm every monthly or category gate.</p></li><li class="cards-tool-tile cards-tone-emerald"><p class="cards-eyebrow">03 · Evidence</p><h3>Leave room for unknowns</h3><p>Insurance face values are not cash. Resale is unavailable without supported transferability and pricing.</p></li></ol></section>
+  <p role="note" class="cards-note mt-8">{YMYL_DISCLAIMER}</p>
+</CardsLayout>

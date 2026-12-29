@@ -41,6 +41,48 @@ export function fetchIssuerCards(issuerId: string): Promise<readonly CardDoc[]> 
   return req;
 }
 
+/** Loads only selected issuers. Shared promises are cached; obsolete selection results stay hidden. */
+export function useSelectedCards(selected: readonly IndexCard[]): {
+  readonly cards: readonly CardDoc[];
+  readonly loading: boolean;
+  readonly error: string | null;
+} {
+  const key = JSON.stringify(selected.map((card) => [card.issuerId, card.id]));
+  const [result, setResult] = useState<{
+    key: string;
+    cards: readonly CardDoc[];
+    error: string | null;
+  } | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    const selection = JSON.parse(key) as [string, string][];
+    if (selection.length === 0) return;
+    const issuers = [...new Set(selection.map(([issuer]) => issuer))];
+    Promise.all(issuers.map(fetchIssuerCards))
+      .then((groups) => {
+        const docs = new Map<string, CardDoc>();
+        for (const group of groups) {
+          for (const card of group) docs.set(`${card.issuerId}/${card.id}`, card);
+        }
+        const cards = selection.map(([issuer, id]) => {
+          const card = docs.get(`${issuer}/${id}`);
+          if (!card) throw new Error('A selected card is missing from its issuer data. Please reload the page.');
+          return card;
+        });
+        if (active) setResult({ key, cards, error: null });
+      })
+      .catch((err: unknown) => {
+        if (active) setResult({ key, cards: [], error: err instanceof Error ? err.message : String(err) });
+      });
+    return () => { active = false; };
+  }, [key]);
+
+  if (selected.length === 0) return { cards: [], loading: false, error: null };
+  if (result?.key !== key) return { cards: [], loading: true, error: null };
+  return { cards: result.cards, loading: false, error: result.error };
+}
+
 export function useCardIndex(): {
   readonly cards: readonly IndexCard[] | null;
   readonly error: string | null;

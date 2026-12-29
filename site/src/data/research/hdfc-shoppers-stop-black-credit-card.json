@@ -1,0 +1,3131 @@
+{
+  "cardId": "hdfc-shoppers-stop-black-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "title": "Shoppers Stop Black HDFC Bank Credit Card — HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card/fees-and-charges",
+      "title": "Shoppers Stop Black HDFC Bank Credit Card Fees & Charges"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "title": "Terms & Conditions — Shoppers Stop Black HDFC Bank Credit Card"
+    },
+    {
+      "url": "https://www.shoppersstop.com/account/membership",
+      "title": "Benefits — Shoppers Stop official membership page"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "HDFC Bank Part I Key Fact Statement cum Most Important Terms & Conditions — updated 21 December 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-1",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Shoppers Stop Black HDFC Bank Credit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.co_brand_partner",
+      "value": "Shoppers Stop",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-2",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Shoppers Stop Black HDFC Bank Credit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-3",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Banking Benefits:Contactless payments to improve your purchase experience",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-4",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "1% fuel surcharge waiver",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "Reward points",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-5",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Reward Points on every Shoppers Stop purchase",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Reward Point",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-6",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "1 Reward Point =₹1 ... Shoppers Stop vouchers",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_salaried",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-7",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Salaried:Nationality Indian; Age21–60years",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_salaried",
+      "value": 60,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-8",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Salaried:Age21–60years",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_self_employed",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-9",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Self Employed:Age21–65years",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_self_employed",
+      "value": 65,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-10",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Self Employed:Age21–65years",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "value": 70000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-11",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Income(Monthly):₹70,000",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.indian_citizen_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-12",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Salaried and Self Employed:Nationality Indian",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.income_disclosed",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-13",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Income(Monthly):₹70,000; Annual Income >₹8,40,000",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "NetBanking",
+        "HDFC Bank App",
+        "MyCards",
+        "PayZapp",
+        "WhatsApp Banking",
+        "IVR"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-15",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Credit Card Management & Controls:Netbanking,HDFC Bank App,MyCards,PayZapp,WhatsApp Banking,IVR",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.zero_liability_cover",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-16",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Zero Lost Card Liability:Available on any fraudulent transactions ...if reported immediately ...24-hour Call Centre",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 4500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-17",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-2",
+      "quotation": "Joining Fee:₹4500 plus Applicable Taxes",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 4500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-18",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-2",
+      "quotation": "Renewal Fee:₹4500 plus Applicable Taxes",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.reward_terms_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-19",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "Terms & Conditions – Shoppers Stop Black HDFC Bank Credit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "Table1.1:2% of eligible non-Shoppers-Stop spend as Reward Points, cap2,000points/month, minimumINR150 transaction. Section2.4 instead says1%; unresolved internal conflict. Do not present2% as cash cashback.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-20",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "Table1.1:Non-Shoppers Stop spends2%,2000RP,MinTransactionINR150. Section2.4:1% Reward Points on Non-Shoppers Stop Spends.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.accelerated_rules",
+      "value": [
+        {
+          "category": "Shoppers Stop stores and official website",
+          "earn_rate_raw": "7% as Reward Points; cap2,000points/month",
+          "period": "calendar month",
+          "conditions": "MinimumINR150 transaction; Shoppers Stop supplied TID/MID matching required; online and offline. First Citizen points are separate.",
+          "reward_pct": null,
+          "spend_min_inr": null,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-21",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "Table1.1:Shoppers Stop7%,2000RP,minimumINR150; section2.3:TIDs&MIDs ...missing ...not qualify.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.statement_credit_value_inr",
+      "value": 0.2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-22",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "3.2:statement balance ...1Reward Point=₹0.2",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 24,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-23",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "Unredeemed Reward Points will expire/lapse after2years of accumulation.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "method": "Shoppers Stop vouchers",
+          "value_per_point_inr": 1,
+          "min_points": null,
+          "fee_inr": null,
+          "notes": "NetBanking/SmartBuy. Up to70% of select product/voucher value payable in points; balance via card; catalogue handlingINR99+taxes may apply."
+        },
+        {
+          "method": "Statement credit",
+          "value_per_point_inr": 0.2,
+          "min_points": 500,
+          "fee_inr": 50,
+          "notes": "Product terms minimum500points; INR50 redemption fee plus GST under current MITC. Shared MITC minimum-cash table ambiguous; verify before redemption."
+        },
+        {
+          "method": "Catalogue",
+          "value_per_point_inr": null,
+          "min_points": null,
+          "fee_inr": 99,
+          "notes": "Up toINR0.35/point, not fixed; INR99+taxes handling."
+        },
+        {
+          "method": "SmartBuy flights/hotels",
+          "value_per_point_inr": 0.5,
+          "min_points": null,
+          "fee_inr": null,
+          "notes": "Maximum50% booking value in points, rest HDFCcard; cap50,000points/calendar month."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-24",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "3.2:1Reward point=1Re against Shoppers Stop vouchers; statement1RP=₹0.2,minimum500RP,₹50fee. Catalogue upto0.35; SmartBuy0.5; max50% booking;50,000calendar-month cap; catalogue₹99+Taxes; select products/vouchers70%.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Wallet",
+        "Rent",
+        "Government",
+        "Fuel",
+        "Tax",
+        "EMI (all types)",
+        "Miscellaneous-food vending machines",
+        "Beer/wine/liquor package stores",
+        "Cash advances",
+        "Traveller cheque purchases",
+        "Jewellery on non-partner base spend"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-25",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "Section2.2:Wallet,Rent,Government,Fuel,Supermarkets,TAX,EMI(all type),Vending Machine–Miscellaneous foods,Package Stores beer wine liquor,Bakeries,Cash advances Purchase of travelers’cheques,Insurance. Section2.4:Jewellery exclusion.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.co_brand_lock_in_risk",
+      "value": "Partner-store earning requires supplied TID/MID match. Bank Reward Points and Shoppers Stop First Citizen points are separate. Welcome voucher arrives byWhatsApp; show message at store billing and pay using this card.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-26",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "2.1:First Citizen Reward Points ...over and above ...credit card.2.3:TID/MID ...not available ...not qualify.2.5:welcome message WhatsApp ...show ...counter ...voucher ...only ...payment using ...card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-28",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "2.7:Get16 complimentary domestic lounge access per calendar year(4per quarter)",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.visits_count",
+      "value": 16,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "16 complimentary domestic lounge access per calendar year",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.period",
+      "value": "calendar year; maximum4 per quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-30",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "16 ...per calendar year(4per quarter)",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-31",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "8 complimentary international lounge access per calendar year(2per quarter)",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.visits_count",
+      "value": 8,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-32",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "8 complimentary international lounge access per calendar year",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.period",
+      "value": "calendar year; maximum2 per quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-33",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "quotation": "8 ...per calendar year(2per quarter)",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.air_accident_cover_inr",
+      "value": 30000000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-34",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Accidental air death cover worth₹3crore",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.medical_emergency_cover_inr",
+      "value": 5000000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-35",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Emergency overseas hospitalisation up to₹50lakh",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.insurance_claim_conditions",
+      "value": "Headline cover amounts only; detailed policy prerequisites not verified. Credit liability cover up toINR900,000 is distinct from air accident and medical insurance.",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-36",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "quotation": "Insurance Benefits:Accidental air death₹3crore; Emergency overseas hospitalisation₹50lakh; Banking:Credit liability cover up to₹9lakh",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-37",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; Updated on 21th December’26",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-38",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(v), finance charge table: All other variants | 3.75% | 45.0%",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_apr_pct",
+      "value": 45,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-39",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(v), finance charge table: All other variants | 3.75% | 45.0%",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-40",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher would be levied on the amount withdrawn.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-41",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-42",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(iv): The interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-43",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(iv): The interest free credit period could range from 20 to 50 days.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-44",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(p): With effect from 15th May 2026, a Markup fee of 1.75% ... transactions carried out in Indian Currency at an international location or at merchants ... located in India but registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-45",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(o): Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.rent_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-46",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(k): 1% fee on transaction amount ... rental transactions ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-47",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(s): 1% fee ... utility spends exceeding Rs 50,000 per Calendar month for consumer cards ... total Utility spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_threshold_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-48",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(s): utility spends exceeding Rs 50,000 per Calendar month for consumer cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-49",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(t): 1% fee ... Education transactions done through third party applications ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_third_party_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-50",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(t): Education transactions done directly through college / school websites or through POS machines at their premises will not be charged. International Education transactions will not be charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-51",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(w): Wallet Loading (excl PayZapp) ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... total wallet loading spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-52",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(w): Wallet loading spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-53",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(v): Online Skill based Gaming ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... capped at Rs 4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-54",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(v): Online Skill based Gaming spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-55",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(r): Fuel Charges: 1% fee ... Fuel transaction exceeding Rs 15,000 for consumer cards ... total transacted amount ... capped at Rs 4999 per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "value": 15000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-56",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(r): Fuel transaction exceeding Rs 15,000 for consumer cards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-57",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(b): Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 550,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-58",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(b): subject to a minimum of ₹550.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-59",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "value": 450,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-60",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-61",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(e): Cash Processing Fee: ₹100 ... card payments made by depositing in HDFC Bank branches or ATMs.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_joining_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-62",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(q): Add-on Card Fee: Lifetime Free",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-shoppers-stop-black-credit-card-claim-63",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "quotation": "A(q): Add-on Card Fee: Lifetime Free",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "title": "Shoppers Stop Black HDFC Bank Credit Card — HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card/fees-and-charges",
+      "title": "Shoppers Stop Black HDFC Bank Credit Card Fees & Charges",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "title": "Terms & Conditions — Shoppers Stop Black HDFC Bank Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-4",
+      "url": "https://www.shoppersstop.com/account/membership",
+      "title": "Benefits — Shoppers Stop official membership page",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "HDFC Bank Part I Key Fact Statement cum Most Important Terms & Conditions — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Weekend offer:product page and terms illustration say2,000Reward Points forINR50,000 single weekend purchase, but terms2.6 saysINR1,500; once/month and5times/year. Unresolved, no fixed weekend benefit valuation.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Non-partner earn:Table1.1/product says2%, section2.4 says1%; the table/illustration favours2% but conflict retained.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.renewal_benefit_value_inr",
+        "fees_and_charges.renewal_benefit_description",
+        "benefits_catalog",
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "lifestyle_and_perks.movies.max_discount_inr",
+        "lifestyle_and_perks.movies.uses_per_month",
+        "lifestyle_and_perks.movies.min_tickets",
+        "lifestyle_and_perks.movies.spend_condition_inr",
+        "lifestyle_and_perks.movies.platform",
+        "lifestyle_and_perks.movies.offer_type",
+        "lifestyle_and_perks.movies.spend_condition_period",
+        "lifestyle_and_perks.movies.enabled",
+        "lifestyle_and_perks.dining.discount_pct",
+        "lifestyle_and_perks.dining.monthly_cap_inr",
+        "lifestyle_and_perks.dining.min_bill_inr",
+        "lifestyle_and_perks.dining.program",
+        "lifestyle_and_perks.dining.notes",
+        "lifestyle_and_perks.dining.enabled",
+        "lifestyle_and_perks.rupay_select_and_wellness.spa_sessions",
+        "lifestyle_and_perks.rupay_select_and_wellness.gym_membership",
+        "lifestyle_and_perks.rupay_select_and_wellness.health_checkup",
+        "lifestyle_and_perks.rupay_select_and_wellness.pharmacy_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_memberships",
+        "lifestyle_and_perks.rupay_select_and_wellness.cab_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.concierge_24x7",
+        "lifestyle_and_perks.rupay_select_and_wellness.airport_meet_and_greet",
+        "lifestyle_and_perks.rupay_select_and_wellness.roadside_assistance",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_membership_names"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Issuer Black terms mistakenly link text saying Silver Edge membership; Black membership itself consistently advertised; no substitution.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product savings illustration labels nonpartner2% but calculates1%, and uses assumed lounge prices. Savings example not used as valuation.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Terms exclude supermarkets/bakeries/insurance, whereas product page saysgrocery cap1,000/month and current general MITC saysinsurance cap2,000/month. Category-specific eligibility remains unresolved.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Older product copy DCC1% and rent fee fromsecond transaction superseded byDecember2026 MITC DCC1.75% andrent fee on all applicable transactions.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Terms cashback minimum500points(INR100), whereas current shared MITC cashback minimum amount table includesShoppers Stop but extraction groups are unclear; no inferred reconciled minimum.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.is_ltf",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra",
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No spend-based annual fee waiver verified. Taxes extra; no genericGST rate asserted.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.renewal_benefit_value_inr",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "fees_and_charges.renewal_benefit_description",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "lifestyle_and_perks.movies.max_discount_inr",
+        "lifestyle_and_perks.movies.uses_per_month",
+        "lifestyle_and_perks.movies.min_tickets",
+        "lifestyle_and_perks.movies.spend_condition_inr",
+        "lifestyle_and_perks.movies.platform",
+        "lifestyle_and_perks.movies.offer_type",
+        "lifestyle_and_perks.movies.spend_condition_period",
+        "lifestyle_and_perks.movies.enabled",
+        "lifestyle_and_perks.dining.discount_pct",
+        "lifestyle_and_perks.dining.monthly_cap_inr",
+        "lifestyle_and_perks.dining.min_bill_inr",
+        "lifestyle_and_perks.dining.program",
+        "lifestyle_and_perks.dining.notes",
+        "lifestyle_and_perks.dining.enabled",
+        "lifestyle_and_perks.rupay_select_and_wellness.spa_sessions",
+        "lifestyle_and_perks.rupay_select_and_wellness.gym_membership",
+        "lifestyle_and_perks.rupay_select_and_wellness.health_checkup",
+        "lifestyle_and_perks.rupay_select_and_wellness.pharmacy_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_memberships",
+        "lifestyle_and_perks.rupay_select_and_wellness.cab_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.concierge_24x7",
+        "lifestyle_and_perks.rupay_select_and_wellness.airport_meet_and_greet",
+        "lifestyle_and_perks.rupay_select_and_wellness.roadside_assistance",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_membership_names",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Partner membership page returned navigation only; membership terms, current partner benefit details and transfer/resale rules unverified.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Lounge spend/add-on/guest conditions and current eligible lounge list unverified; absence not modelled as zero.",
+      "document_ids": []
+    },
+    {
+      "paths": [],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Publicly linked product terms bear Classification-Internal in BlackPDF; used only public issuer URL.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Self-employed page saysannual income greater thanINR840,000 but does not explicitly label itITR; ITR numeric field leftunknown.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"Reward points\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Reward Points on every Shoppers Stop purchase\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"Reward Point\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"1 Reward Point =₹1 ... Shoppers Stop vouchers\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-6"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_salaried\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Salaried:Nationality Indian; Age21–60years\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-7"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_salaried\",\"value\":60,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Salaried:Age21–60years\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-8"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_self_employed\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Self Employed:Age21–65years\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-9"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_self_employed\",\"value\":65,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Self Employed:Age21–65years\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_income_salaried_monthly_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_income_salaried_monthly_inr\",\"value\":70000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Income(Monthly):₹70,000\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.indian_citizen_only",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.indian_citizen_only\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Salaried and Self Employed:Nationality Indian\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-12"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.income_disclosed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.income_disclosed\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Income(Monthly):₹70,000; Annual Income >₹8,40,000\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-13"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.official_apply_url"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.official_apply_url",
+      "status": "unavailable",
+      "reason": "Untrusted source or URL target: not independently approved for this issuer/card. Retained as unmapped provenance only. Original claim: {\"path\":\"eligibility_and_application.official_apply_url\",\"value\":\"https://applyonline.hdfc.bank.in/cards/credit-cards.html?CHANNELSOURCE=FCBH&DEDUPE=N&LGcode=MKTG&mc_id=website_catpage&icid=website_catpage#nbb\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Apply Now — Shoppers Stop Black HDFC Bank Credit Card\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-14"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.zero_liability_cover",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.zero_liability_cover\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Zero Lost Card Liability:Available on any fraudulent transactions ...if reported immediately ...24-hour Call Centre\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-16"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"Table1.1:2% of eligible non-Shoppers-Stop spend as Reward Points, cap2,000points/month, minimumINR150 transaction. Section2.4 instead says1%; unresolved internal conflict. Do not present2% as cash cashback.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"Table1.1:Non-Shoppers Stop spends2%,2000RP,MinTransactionINR150. Section2.4:1% Reward Points on Non-Shoppers Stop Spends.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-20"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "Unpromoted report claim: rewards.accelerated_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.accelerated_rules\",\"value\":[{\"category\":\"Shoppers Stop stores and official website\",\"earn_rate_raw\":\"7% as Reward Points; cap2,000points/month\",\"period\":\"calendar month\",\"conditions\":\"MinimumINR150 transaction; Shoppers Stop supplied TID/MID matching required; online and offline. First Citizen points are separate.\",\"reward_pct\":null,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":null}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"Table1.1:Shoppers Stop7%,2000RP,minimumINR150; section2.3:TIDs&MIDs ...missing ...not qualify.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-21"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.statement_credit_value_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.statement_credit_value_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.statement_credit_value_inr\",\"value\":0.2,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"3.2:statement balance ...1Reward Point=₹0.2\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":24,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"Unredeemed Reward Points will expire/lapse after2years of accumulation.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "Unpromoted report claim: rewards.redemption_options",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.redemption_options\",\"value\":[{\"method\":\"Shoppers Stop vouchers\",\"value_per_point_inr\":1,\"min_points\":null,\"fee_inr\":null,\"notes\":\"NetBanking/SmartBuy. Up to70% of select product/voucher value payable in points; balance via card; catalogue handlingINR99+taxes may apply.\"},{\"method\":\"Statement credit\",\"value_per_point_inr\":0.2,\"min_points\":500,\"fee_inr\":50,\"notes\":\"Product terms minimum500points; INR50 redemption fee plus GST under current MITC. Shared MITC minimum-cash table ambiguous; verify before redemption.\"},{\"method\":\"Catalogue\",\"value_per_point_inr\":null,\"min_points\":null,\"fee_inr\":99,\"notes\":\"Up toINR0.35/point, not fixed; INR99+taxes handling.\"},{\"method\":\"SmartBuy flights/hotels\",\"value_per_point_inr\":0.5,\"min_points\":null,\"fee_inr\":null,\"notes\":\"Maximum50% booking value in points, rest HDFCcard; cap50,000points/calendar month.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"3.2:1Reward point=1Re against Shoppers Stop vouchers; statement1RP=₹0.2,minimum500RP,₹50fee. Catalogue upto0.35; SmartBuy0.5; max50% booking;50,000calendar-month cap; catalogue₹99+Taxes; select products/vouchers70%.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-24"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"Wallet\",\"Rent\",\"Government\",\"Fuel\",\"Tax\",\"EMI (all types)\",\"Miscellaneous-food vending machines\",\"Beer/wine/liquor package stores\",\"Cash advances\",\"Traveller cheque purchases\",\"Jewellery on non-partner base spend\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"Section2.2:Wallet,Rent,Government,Fuel,Supermarkets,TAX,EMI(all type),Vending Machine–Miscellaneous foods,Package Stores beer wine liquor,Bakeries,Cash advances Purchase of travelers’cheques,Insurance. Section2.4:Jewellery exclusion.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-25"
+      ]
+    },
+    {
+      "paths": [
+        "benefits_catalog"
+      ],
+      "topic": "Unpromoted report claim: benefits_catalog",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"benefits_catalog\",\"value\":[{\"benefit_id\":\"shoppers-black-welcome\",\"benefit_name\":\"Shoppers Stop welcome voucher\",\"category\":\"welcome\",\"effective_from\":null,\"quantity_per_year\":null,\"unit\":\"INR1,500 face-value voucher\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":null,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"WhatsApp message within3working days after onboarding; show at store billing; must pay with corresponding Shoppers Stop HDFCcard. Face value not market/cash valuation.\"}},{\"benefit_id\":\"shoppers-black-membership\",\"benefit_name\":\"Complimentary Shoppers Stop Black membership\",\"category\":\"membership\",\"effective_from\":null,\"quantity_per_year\":null,\"unit\":\"membership\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":null,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Issuer advertises membership on card receipt and separate First Citizen earning. Partner page exposes no substantive terms in static reader; precise member benefits/renewal unknown.\"}}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"2.5:Rs1500 ShoppersStop voucher ...WhatsApp ...within3working days ...only ...ShoppersStopBlack card.2.1:Complimentary ShoppersStopBlack membership ...as soon ...receive card.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.enabled",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.enabled\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"2.7:Get16 complimentary domestic lounge access per calendar year(4per quarter)\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.visits_count",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.visits_count\",\"value\":16,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"16 complimentary domestic lounge access per calendar year\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-29"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.period\",\"value\":\"calendar year; maximum4 per quarter\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"16 ...per calendar year(4per quarter)\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-30"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.international_airport.enabled"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.international_airport.enabled",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.international_airport.enabled\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"8 complimentary international lounge access per calendar year(2per quarter)\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-31"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.international_airport.visits_count"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.international_airport.visits_count",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.international_airport.visits_count\",\"value\":8,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"8 complimentary international lounge access per calendar year\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-32"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.international_airport.period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.international_airport.period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.international_airport.period\",\"value\":\"calendar year; maximum2 per quarter\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\",\"quote\":\"8 ...per calendar year(2per quarter)\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-33"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.air_accident_cover_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.air_accident_cover_inr\",\"value\":30000000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Accidental air death cover worth₹3crore\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-34"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.medical_emergency_cover_inr"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.medical_emergency_cover_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.medical_emergency_cover_inr\",\"value\":5000000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Emergency overseas hospitalisation up to₹50lakh\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-35"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.insurance_claim_conditions"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.insurance_claim_conditions",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.insurance_claim_conditions\",\"value\":\"Headline cover amounts only; detailed policy prerequisites not verified. Credit liability cover up toINR900,000 is distinct from air accident and medical insurance.\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\",\"quote\":\"Insurance Benefits:Accidental air death₹3crore; Emergency overseas hospitalisation₹50lakh; Banking:Credit liability cover up to₹9lakh\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-36"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.rent_fee_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.rent_fee_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"A(k): 1% fee on transaction amount ... rental transactions ... Fee capped at Rs 4999 per transaction.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-shoppers-stop-black-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-shoppers-stop-black-credit-card-claim-46"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card\"",
+      "quotation": "Shoppers Stop Black HDFC Bank Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-2",
+      "paths": [
+        "identity.co_brand_partner"
+      ],
+      "topic": "identity.co_brand_partner",
+      "reported_value_json": "\"Shoppers Stop\"",
+      "quotation": "Shoppers Stop Black HDFC Bank Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-3",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Banking Benefits:Contactless payments to improve your purchase experience",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-4",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_waiver_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "reported_value_json": "1",
+      "quotation": "1% fuel surcharge waiver",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-5",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"Reward points\"",
+      "quotation": "Reward Points on every Shoppers Stop purchase",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-6",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"Reward Point\"",
+      "quotation": "1 Reward Point =₹1 ... Shoppers Stop vouchers",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-7",
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "eligibility_and_application.min_age_salaried",
+      "reported_value_json": "21",
+      "quotation": "Salaried:Nationality Indian; Age21–60years",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-8",
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "eligibility_and_application.max_age_salaried",
+      "reported_value_json": "60",
+      "quotation": "Salaried:Age21–60years",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-9",
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.min_age_self_employed",
+      "reported_value_json": "21",
+      "quotation": "Self Employed:Age21–65years",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-10",
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.max_age_self_employed",
+      "reported_value_json": "65",
+      "quotation": "Self Employed:Age21–65years",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-11",
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "reported_value_json": "70000",
+      "quotation": "Income(Monthly):₹70,000",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-12",
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "eligibility_and_application.indian_citizen_only",
+      "reported_value_json": "true",
+      "quotation": "Salaried and Self Employed:Nationality Indian",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-13",
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "eligibility_and_application.income_disclosed",
+      "reported_value_json": "true",
+      "quotation": "Income(Monthly):₹70,000; Annual Income >₹8,40,000",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-14",
+      "paths": [
+        "eligibility_and_application.official_apply_url"
+      ],
+      "topic": "eligibility_and_application.official_apply_url",
+      "reported_value_json": "\"https://applyonline.hdfc.bank.in/cards/credit-cards.html?CHANNELSOURCE=FCBH&DEDUPE=N&LGcode=MKTG&mc_id=website_catpage&icid=website_catpage#nbb\"",
+      "quotation": "Apply Now — Shoppers Stop Black HDFC Bank Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Untrusted source or URL target: not independently approved for this issuer/card. Retained as unmapped provenance only."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-15",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"NetBanking\",\"HDFC Bank App\",\"MyCards\",\"PayZapp\",\"WhatsApp Banking\",\"IVR\"]",
+      "quotation": "Credit Card Management & Controls:Netbanking,HDFC Bank App,MyCards,PayZapp,WhatsApp Banking,IVR",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-16",
+      "paths": [
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "insurance_and_protection.zero_liability_cover",
+      "reported_value_json": "true",
+      "quotation": "Zero Lost Card Liability:Available on any fraudulent transactions ...if reported immediately ...24-hour Call Centre",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-17",
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_inr",
+      "reported_value_json": "4500",
+      "quotation": "Joining Fee:₹4500 plus Applicable Taxes",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-18",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "4500",
+      "quotation": "Renewal Fee:₹4500 plus Applicable Taxes",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-19",
+      "paths": [
+        "audit_and_evidence.reward_terms_url"
+      ],
+      "topic": "audit_and_evidence.reward_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf\"",
+      "quotation": "Terms & Conditions – Shoppers Stop Black HDFC Bank Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-20",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"Table1.1:2% of eligible non-Shoppers-Stop spend as Reward Points, cap2,000points/month, minimumINR150 transaction. Section2.4 instead says1%; unresolved internal conflict. Do not present2% as cash cashback.\"",
+      "quotation": "Table1.1:Non-Shoppers Stop spends2%,2000RP,MinTransactionINR150. Section2.4:1% Reward Points on Non-Shoppers Stop Spends.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-21",
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "rewards.accelerated_rules",
+      "reported_value_json": "[{\"category\":\"Shoppers Stop stores and official website\",\"earn_rate_raw\":\"7% as Reward Points; cap2,000points/month\",\"period\":\"calendar month\",\"conditions\":\"MinimumINR150 transaction; Shoppers Stop supplied TID/MID matching required; online and offline. First Citizen points are separate.\",\"reward_pct\":null,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":null}]",
+      "quotation": "Table1.1:Shoppers Stop7%,2000RP,minimumINR150; section2.3:TIDs&MIDs ...missing ...not qualify.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-22",
+      "paths": [
+        "rewards.statement_credit_value_inr"
+      ],
+      "topic": "rewards.statement_credit_value_inr",
+      "reported_value_json": "0.2",
+      "quotation": "3.2:statement balance ...1Reward Point=₹0.2",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-23",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "24",
+      "quotation": "Unredeemed Reward Points will expire/lapse after2years of accumulation.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-24",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"method\":\"Shoppers Stop vouchers\",\"value_per_point_inr\":1,\"min_points\":null,\"fee_inr\":null,\"notes\":\"NetBanking/SmartBuy. Up to70% of select product/voucher value payable in points; balance via card; catalogue handlingINR99+taxes may apply.\"},{\"method\":\"Statement credit\",\"value_per_point_inr\":0.2,\"min_points\":500,\"fee_inr\":50,\"notes\":\"Product terms minimum500points; INR50 redemption fee plus GST under current MITC. Shared MITC minimum-cash table ambiguous; verify before redemption.\"},{\"method\":\"Catalogue\",\"value_per_point_inr\":null,\"min_points\":null,\"fee_inr\":99,\"notes\":\"Up toINR0.35/point, not fixed; INR99+taxes handling.\"},{\"method\":\"SmartBuy flights/hotels\",\"value_per_point_inr\":0.5,\"min_points\":null,\"fee_inr\":null,\"notes\":\"Maximum50% booking value in points, rest HDFCcard; cap50,000points/calendar month.\"}]",
+      "quotation": "3.2:1Reward point=1Re against Shoppers Stop vouchers; statement1RP=₹0.2,minimum500RP,₹50fee. Catalogue upto0.35; SmartBuy0.5; max50% booking;50,000calendar-month cap; catalogue₹99+Taxes; select products/vouchers70%.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-25",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"Wallet\",\"Rent\",\"Government\",\"Fuel\",\"Tax\",\"EMI (all types)\",\"Miscellaneous-food vending machines\",\"Beer/wine/liquor package stores\",\"Cash advances\",\"Traveller cheque purchases\",\"Jewellery on non-partner base spend\"]",
+      "quotation": "Section2.2:Wallet,Rent,Government,Fuel,Supermarkets,TAX,EMI(all type),Vending Machine–Miscellaneous foods,Package Stores beer wine liquor,Bakeries,Cash advances Purchase of travelers’cheques,Insurance. Section2.4:Jewellery exclusion.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-26",
+      "paths": [
+        "operational_and_friction.co_brand_lock_in_risk"
+      ],
+      "topic": "operational_and_friction.co_brand_lock_in_risk",
+      "reported_value_json": "\"Partner-store earning requires supplied TID/MID match. Bank Reward Points and Shoppers Stop First Citizen points are separate. Welcome voucher arrives byWhatsApp; show message at store billing and pay using this card.\"",
+      "quotation": "2.1:First Citizen Reward Points ...over and above ...credit card.2.3:TID/MID ...not available ...not qualify.2.5:welcome message WhatsApp ...show ...counter ...voucher ...only ...payment using ...card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-27",
+      "paths": [
+        "benefits_catalog"
+      ],
+      "topic": "benefits_catalog",
+      "reported_value_json": "[{\"benefit_id\":\"shoppers-black-welcome\",\"benefit_name\":\"Shoppers Stop welcome voucher\",\"category\":\"welcome\",\"effective_from\":null,\"quantity_per_year\":null,\"unit\":\"INR1,500 face-value voucher\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":null,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"WhatsApp message within3working days after onboarding; show at store billing; must pay with corresponding Shoppers Stop HDFCcard. Face value not market/cash valuation.\"}},{\"benefit_id\":\"shoppers-black-membership\",\"benefit_name\":\"Complimentary Shoppers Stop Black membership\",\"category\":\"membership\",\"effective_from\":null,\"quantity_per_year\":null,\"unit\":\"membership\",\"pricing\":{\"benefit_cost_inr\":null,\"spend_required_to_unlock_inr\":null,\"low_end_value_inr\":null,\"base_case_value_inr\":null,\"high_end_value_inr\":null,\"resale_haircut_pct\":null,\"resale_low_end_inr\":null,\"resale_base_case_inr\":null,\"resale_high_end_inr\":null,\"is_transferable_or_resellable\":null,\"liquidity_rating\":null,\"valuation_confidence\":null,\"last_price_check_date\":null,\"valuation_assumption\":\"Issuer advertises membership on card receipt and separate First Citizen earning. Partner page exposes no substantive terms in static reader; precise member benefits/renewal unknown.\"}}]",
+      "quotation": "2.5:Rs1500 ShoppersStop voucher ...WhatsApp ...within3working days ...only ...ShoppersStopBlack card.2.1:Complimentary ShoppersStopBlack membership ...as soon ...receive card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-28",
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "lounge_access.domestic_airport.enabled",
+      "reported_value_json": "true",
+      "quotation": "2.7:Get16 complimentary domestic lounge access per calendar year(4per quarter)",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-29",
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "lounge_access.domestic_airport.visits_count",
+      "reported_value_json": "16",
+      "quotation": "16 complimentary domestic lounge access per calendar year",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-30",
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "lounge_access.domestic_airport.period",
+      "reported_value_json": "\"calendar year; maximum4 per quarter\"",
+      "quotation": "16 ...per calendar year(4per quarter)",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-31",
+      "paths": [
+        "lounge_access.international_airport.enabled"
+      ],
+      "topic": "lounge_access.international_airport.enabled",
+      "reported_value_json": "true",
+      "quotation": "8 complimentary international lounge access per calendar year(2per quarter)",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-32",
+      "paths": [
+        "lounge_access.international_airport.visits_count"
+      ],
+      "topic": "lounge_access.international_airport.visits_count",
+      "reported_value_json": "8",
+      "quotation": "8 complimentary international lounge access per calendar year",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-33",
+      "paths": [
+        "lounge_access.international_airport.period"
+      ],
+      "topic": "lounge_access.international_airport.period",
+      "reported_value_json": "\"calendar year; maximum2 per quarter\"",
+      "quotation": "8 ...per calendar year(2per quarter)",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/shoppers-stop-black-credit-card/pdfs/SS-Black-T-and-C-latest.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-34",
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr"
+      ],
+      "topic": "insurance_and_protection.air_accident_cover_inr",
+      "reported_value_json": "30000000",
+      "quotation": "Accidental air death cover worth₹3crore",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-35",
+      "paths": [
+        "insurance_and_protection.medical_emergency_cover_inr"
+      ],
+      "topic": "insurance_and_protection.medical_emergency_cover_inr",
+      "reported_value_json": "5000000",
+      "quotation": "Emergency overseas hospitalisation up to₹50lakh",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-36",
+      "paths": [
+        "insurance_and_protection.insurance_claim_conditions"
+      ],
+      "topic": "insurance_and_protection.insurance_claim_conditions",
+      "reported_value_json": "\"Headline cover amounts only; detailed policy prerequisites not verified. Credit liability cover up toINR900,000 is distinct from air accident and medical insurance.\"",
+      "quotation": "Insurance Benefits:Accidental air death₹3crore; Emergency overseas hospitalisation₹50lakh; Banking:Credit liability cover up to₹9lakh",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-37",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; Updated on 21th December’26",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-38",
+      "paths": [
+        "fees_and_charges.interest_rate_monthly_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "A(v), finance charge table: All other variants | 3.75% | 45.0%",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-39",
+      "paths": [
+        "fees_and_charges.interest_rate_apr_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_apr_pct",
+      "reported_value_json": "45",
+      "quotation": "A(v), finance charge table: All other variants | 3.75% | 45.0%",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-40",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher would be levied on the amount withdrawn.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-41",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-42",
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_min_days",
+      "reported_value_json": "20",
+      "quotation": "A(iv): The interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-43",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "A(iv): The interest free credit period could range from 20 to 50 days.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-44",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1.75",
+      "quotation": "A(p): With effect from 15th May 2026, a Markup fee of 1.75% ... transactions carried out in Indian Currency at an international location or at merchants ... located in India but registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-45",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "199",
+      "quotation": "A(o): Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-46",
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "fees_and_charges.rent_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(k): 1% fee on transaction amount ... rental transactions ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-47",
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_pct",
+      "reported_value_json": "1",
+      "quotation": "A(s): 1% fee ... utility spends exceeding Rs 50,000 per Calendar month for consumer cards ... total Utility spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-48",
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_threshold_inr",
+      "reported_value_json": "50000",
+      "quotation": "A(s): utility spends exceeding Rs 50,000 per Calendar month for consumer cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-49",
+      "paths": [
+        "fees_and_charges.education_fee_pct"
+      ],
+      "topic": "fees_and_charges.education_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(t): 1% fee ... Education transactions done through third party applications ... Fee capped at Rs 4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-50",
+      "paths": [
+        "fees_and_charges.education_fee_third_party_only"
+      ],
+      "topic": "fees_and_charges.education_fee_third_party_only",
+      "reported_value_json": "true",
+      "quotation": "A(t): Education transactions done directly through college / school websites or through POS machines at their premises will not be charged. International Education transactions will not be charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-51",
+      "paths": [
+        "fees_and_charges.wallet_load_fee_pct"
+      ],
+      "topic": "fees_and_charges.wallet_load_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(w): Wallet Loading (excl PayZapp) ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... total wallet loading spends ... capped at Rs 4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-52",
+      "paths": [
+        "fees_and_charges.wallet_load_threshold_inr"
+      ],
+      "topic": "fees_and_charges.wallet_load_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "A(w): Wallet loading spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-53",
+      "paths": [
+        "fees_and_charges.gaming_fee_pct"
+      ],
+      "topic": "fees_and_charges.gaming_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(v): Online Skill based Gaming ... 1% fee ... spends exceeding Rs 10,000 in a calendar month ... capped at Rs 4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-54",
+      "paths": [
+        "fees_and_charges.gaming_threshold_inr"
+      ],
+      "topic": "fees_and_charges.gaming_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "A(v): Online Skill based Gaming spends exceeding Rs 10,000 in a calendar month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-55",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "A(r): Fuel Charges: 1% fee ... Fuel transaction exceeding Rs 15,000 for consumer cards ... total transacted amount ... capped at Rs 4999 per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-56",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "reported_value_json": "15000",
+      "quotation": "A(r): Fuel transaction exceeding Rs 15,000 for consumer cards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-57",
+      "paths": [
+        "fees_and_charges.overlimit_fee_pct"
+      ],
+      "topic": "fees_and_charges.overlimit_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A(b): Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-58",
+      "paths": [
+        "fees_and_charges.overlimit_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.overlimit_min_fee_inr",
+      "reported_value_json": "550",
+      "quotation": "A(b): subject to a minimum of ₹550.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-59",
+      "paths": [
+        "fees_and_charges.cheque_bounce_or_autodebit_fee_pct"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "reported_value_json": "2",
+      "quotation": "A(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-60",
+      "paths": [
+        "fees_and_charges.cheque_bounce_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "reported_value_json": "450",
+      "quotation": "A(c): Payment Return Charges: 2% of Payment amount subject to minimum of ₹450.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-61",
+      "paths": [
+        "fees_and_charges.cash_payment_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_payment_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "A(e): Cash Processing Fee: ₹100 ... card payments made by depositing in HDFC Bank branches or ATMs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-62",
+      "paths": [
+        "fees_and_charges.addon_joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_joining_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "A(q): Add-on Card Fee: Lifetime Free",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-shoppers-stop-black-credit-card-claim-63",
+      "paths": [
+        "fees_and_charges.addon_annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_annual_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "A(q): Add-on Card Fee: Lifetime Free",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-shoppers-stop-black-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "cardId": "hdfc-forex-plus",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/forex-cards",
+      "title": "Forex Card — Buy Forex Travel Card and Avail Offers"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "title": "Multicurrency Platinum ForexPlus Chip Card T&C — includes common Forex Card terms and variant table"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/sitemap",
+      "title": "HDFC Bank Sitemap"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "Prepaid Card NetBanking / portal"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "evidence_id": "hdfc-forex-plus-claim-6",
+      "document_id": "hdfc-forex-plus-doc-2",
+      "quotation": "CommonDefinitions/Conditions:issuedcard nottransferable;validoutsideIndia,Nepal,Bhutan;notvalidformerchantsregisteredinthesecountries.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-forex-plus-doc-1",
+      "url": "https://www.hdfc.bank.in/forex-cards",
+      "title": "Forex Card — Buy Forex Travel Card and Avail Offers",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-forex-plus-doc-2",
+      "url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "title": "Multicurrency Platinum ForexPlus Chip Card T&C — includes common Forex Card terms and variant table",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-forex-plus-doc-3",
+      "url": "https://www.hdfc.bank.in/sitemap",
+      "title": "HDFC Bank Sitemap",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.material",
+        "identity.status",
+        "fees_and_charges.forex_markup_pct",
+        "fees_and_charges.forex_gst_extra",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "Generic ForexPlus marketing vs variant terms",
+      "status": "conflicting",
+      "reason": "{\"topic\":\"Generic ForexPlus marketing vs variant terms\",\"detail\":\"Directory describes22currencies/zero-crosscurrencygenerically; varianttable limits22toMulticurrency andcharges2% there vs0%Regalia. Family identity not resolved tovariant. Directoryatleast12 vs T&Cover12. Directoryfeeslink returns14Feb2025treasuryrates rather than fees; no staleexchange rates adopted.\",\"sources\":[\"https://www.hdfc.bank.in/forex-cards\",\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\"]}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-1",
+        "hdfc-forex-plus-doc-2"
+      ]
+    },
+    {
+      "paths": [
+        "identity.variant_group_id",
+        "identity.predecessor_card_id",
+        "identity.successor_card_id",
+        "identity.network_tier",
+        "identity.material",
+        "identity.status",
+        "identity.is_ltf",
+        "identity.network",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.forex_markup_pct",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra",
+        "fees_and_charges.forex_gst_extra",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Exact ForexPlus version unresolved; no status, issuance/annualfee, supported-currency list, lounge quota, contactless network, current insurance amount or expiry assigned from a different variant.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.forex_markup_pct",
+        "fees_and_charges.forex_gst_extra"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Generic directory claims22currencies andzero crosscurrency in FAQs, but detailed table shows22onlyMulticurrency,2%markup exceptRegalia; those generic claims cannot be mapped wholesale.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Legacyage18–70 and20+currencies unsupported. Official source minimum age wording at least12 vs terms over12 retained as ambiguity; no salaried-age schema misuse.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Generic ForexPlus identity unresolved: original forexplus-card candidate and sitemap forex-plus-card link resolve to family directory. Keep ID; do not rename to MulticurrencyPlatinum or Regalia. No single variant fee/currency count applied.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards\",\"quote\":\"Types ofForexCards:MulticurrencyPlatinumForexPlusChip;RegaliaForexPlus;ISICStudent;HajjUmrah. ForexPlus application choosecard/currency.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-forex-plus-claim-1"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.nri_eligible"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.nri_eligible",
+      "status": "unavailable",
+      "reason": "Generic navigation is not product-specific field evidence. Original claim: {\"path\":\"eligibility_and_application.nri_eligible\",\"value\":false,\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards\",\"quote\":\"EligibilityCriteriaforForexPlus:residentIndia;atleast12;validIndianpassport;guardian signature12–18;KYCverifiedbeforeactivation.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-forex-plus-claim-2"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.required_documents",
+      "status": "unavailable",
+      "reason": "Generic navigation is not product-specific field evidence. Original claim: {\"path\":\"eligibility_and_application.required_documents\",\"value\":[\"Signed application form\",\"Self-attested valid Indian passport\",\"PAN (existing account if not updated)\",\"For non-account holders: international ticket OR visa and passbook OR one-year funding-account statement\",\"Guardian signature if aged12–18\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards\",\"quote\":\"EligibilityCriteriaforForexPlus:residentIndia;atleast12;validIndianpassport;guardian signature12–18;KYCverifiedbeforeactivation.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-forex-plus-claim-3"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.international_usage_allowed"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.international_usage_allowed",
+      "status": "unavailable",
+      "reason": "Generic navigation is not product-specific field evidence. Original claim: {\"path\":\"limits_and_non_credit_fields.international_usage_allowed\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards\",\"quote\":\"EligibilityCriteriaforForexPlus:residentIndia;atleast12;validIndianpassport;guardian signature12–18;KYCverifiedbeforeactivation.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-forex-plus-claim-4"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"ForexPlus family is prepaid travel money loaded in foreign currency, with exchange-rate protection for loaded currency; prepaid portal supports balance/statements/PIN/block. No credit-card finance charge or credit limit inferred.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards\",\"quote\":\"FeaturesandBenefits:locked-inexchangerate;prepaidNetBankingbalance/statement/PIN/block;globalATM/POS/online;applicationrequiresKYCverification.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-forex-plus-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Operational constraints: funding name must match applicant, otherwise reversal in2workingdays; no overseas delivery; activation after successful KYC. ExistingForexcard closed/balance transferred on new request; conversion charges may apply if wallet currency unavailable.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"Delivery:Nooverseasdeliveryorunservedlocations;fundingaccountholder/applicantnamesame;mismatch rejected reversed2workingdays;cardinactiveuntilKYC.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-forex-plus-claim-7"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Common published limits are USD-denominated: ATMup toUSD5000/day;online reloadUSD25000/day,USD10000/transaction,USD100000/FY;total subjectLRSUSD250000/FY(April–March)permissiblepurposes. No INRconversion guessed. One currency wallet must cover transaction, even if combined total sufficient.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"Intelligenceacrosswallets:nonecurrencyhasenough->declinedevenifsufficientcollectively. LRSup toUSD250000/FY;online reloadUSD25000/day,USD10000/transaction,USD100000/FY;ATMup toUSD5000/equivalent.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-forex-plus-claim-8"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Variant-specific fee illustration only, not generic-ID fields: Multicurrency₹500+GST/2%crosscurrency/$2ATM;Regalia₹1000+GST/0%/$4ATM;ISIC₹300+GST/2%/$2ATM;all three reload₹75+GST. Fee differs fundamentally; exact variant required.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"Varianttable:Multicurrencyissuance₹500+GST,crosscurrency2%,ATM$2;Regalia₹1000+GST,0%,$4;ISIC₹300+GST,2%,$2;reload₹75+GST.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-forex-plus-claim-9"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"TCS distinct from bank fees/GST: terms show effective1April2026 educationloan NIL, othereducation/medical over₹10lakh2%(normalPAN)or5%(inoperative),otherLRS20%over₹10lakh. Threshold aggregates allLRS acrossauthoriseddealers byPAN. No assumed individual tax liability.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"TCS1April2026:LRSeducationloanNIL;othereducation/medicalabove₹10lakh2%normalPAN/5%inoperative;otherpurposeabove₹10lakh20%;combinedPANthresholdallADs.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-forex-plus-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "identity.linked_account_required"
+      ],
+      "topic": "Unpromoted report claim: identity.linked_account_required",
+      "status": "unavailable",
+      "reason": "Generic navigation is not product-specific field evidence. Original claim: {\"path\":\"identity.linked_account_required\",\"value\":false,\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards\",\"quote\":\"Documents required: If you do not hold an account with us ... valid passport, PAN, international travel ticket OR visa, passbook OR one year Account Statement used for funding.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-forex-plus-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-forex-plus-claim-11"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-forex-plus-claim-1",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Generic ForexPlus identity unresolved: original forexplus-card candidate and sitemap forex-plus-card link resolve to family directory. Keep ID; do not rename to MulticurrencyPlatinum or Regalia. No single variant fee/currency count applied.\"]",
+      "quotation": "Types ofForexCards:MulticurrencyPlatinumForexPlusChip;RegaliaForexPlus;ISICStudent;HajjUmrah. ForexPlus application choosecard/currency.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-forex-plus-claim-2",
+      "paths": [
+        "eligibility_and_application.nri_eligible"
+      ],
+      "topic": "eligibility_and_application.nri_eligible",
+      "reported_value_json": "false",
+      "quotation": "EligibilityCriteriaforForexPlus:residentIndia;atleast12;validIndianpassport;guardian signature12–18;KYCverifiedbeforeactivation.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Generic navigation is not product-specific field evidence."
+    },
+    {
+      "claim_id": "hdfc-forex-plus-claim-3",
+      "paths": [
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "eligibility_and_application.required_documents",
+      "reported_value_json": "[\"Signed application form\",\"Self-attested valid Indian passport\",\"PAN (existing account if not updated)\",\"For non-account holders: international ticket OR visa and passbook OR one-year funding-account statement\",\"Guardian signature if aged12–18\"]",
+      "quotation": "EligibilityCriteriaforForexPlus:residentIndia;atleast12;validIndianpassport;guardian signature12–18;KYCverifiedbeforeactivation.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Generic navigation is not product-specific field evidence."
+    },
+    {
+      "claim_id": "hdfc-forex-plus-claim-4",
+      "paths": [
+        "limits_and_non_credit_fields.international_usage_allowed"
+      ],
+      "topic": "limits_and_non_credit_fields.international_usage_allowed",
+      "reported_value_json": "true",
+      "quotation": "EligibilityCriteriaforForexPlus:residentIndia;atleast12;validIndianpassport;guardian signature12–18;KYCverifiedbeforeactivation.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Generic navigation is not product-specific field evidence."
+    },
+    {
+      "claim_id": "hdfc-forex-plus-claim-5",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"ForexPlus family is prepaid travel money loaded in foreign currency, with exchange-rate protection for loaded currency; prepaid portal supports balance/statements/PIN/block. No credit-card finance charge or credit limit inferred.\"]",
+      "quotation": "FeaturesandBenefits:locked-inexchangerate;prepaidNetBankingbalance/statement/PIN/block;globalATM/POS/online;applicationrequiresKYCverification.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-forex-plus-claim-6",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"Prepaid Card NetBanking / portal\"]",
+      "quotation": "CommonDefinitions/Conditions:issuedcard nottransferable;validoutsideIndia,Nepal,Bhutan;notvalidformerchantsregisteredinthesecountries.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-forex-plus-claim-7",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Operational constraints: funding name must match applicant, otherwise reversal in2workingdays; no overseas delivery; activation after successful KYC. ExistingForexcard closed/balance transferred on new request; conversion charges may apply if wallet currency unavailable.\"]",
+      "quotation": "Delivery:Nooverseasdeliveryorunservedlocations;fundingaccountholder/applicantnamesame;mismatch rejected reversed2workingdays;cardinactiveuntilKYC.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-forex-plus-claim-8",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Common published limits are USD-denominated: ATMup toUSD5000/day;online reloadUSD25000/day,USD10000/transaction,USD100000/FY;total subjectLRSUSD250000/FY(April–March)permissiblepurposes. No INRconversion guessed. One currency wallet must cover transaction, even if combined total sufficient.\"]",
+      "quotation": "Intelligenceacrosswallets:nonecurrencyhasenough->declinedevenifsufficientcollectively. LRSup toUSD250000/FY;online reloadUSD25000/day,USD10000/transaction,USD100000/FY;ATMup toUSD5000/equivalent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-forex-plus-claim-9",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Variant-specific fee illustration only, not generic-ID fields: Multicurrency₹500+GST/2%crosscurrency/$2ATM;Regalia₹1000+GST/0%/$4ATM;ISIC₹300+GST/2%/$2ATM;all three reload₹75+GST. Fee differs fundamentally; exact variant required.\"]",
+      "quotation": "Varianttable:Multicurrencyissuance₹500+GST,crosscurrency2%,ATM$2;Regalia₹1000+GST,0%,$4;ISIC₹300+GST,2%,$2;reload₹75+GST.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-forex-plus-claim-10",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"TCS distinct from bank fees/GST: terms show effective1April2026 educationloan NIL, othereducation/medical over₹10lakh2%(normalPAN)or5%(inoperative),otherLRS20%over₹10lakh. Threshold aggregates allLRS acrossauthoriseddealers byPAN. No assumed individual tax liability.\"]",
+      "quotation": "TCS1April2026:LRSeducationloanNIL;othereducation/medicalabove₹10lakh2%normalPAN/5%inoperative;otherpurposeabove₹10lakh20%;combinedPANthresholdallADs.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-forex-plus-claim-11",
+      "paths": [
+        "identity.linked_account_required"
+      ],
+      "topic": "identity.linked_account_required",
+      "reported_value_json": "false",
+      "quotation": "Documents required: If you do not hold an account with us ... valid passport, PAN, international travel ticket OR visa, passbook OR one year Account Statement used for funding.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-forex-plus-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Generic navigation is not product-specific field evidence."
+    }
+  ]
+}

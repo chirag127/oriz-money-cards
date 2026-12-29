@@ -1,0 +1,1784 @@
+{
+  "cardId": "hdfc-multicurrency-forex-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "title": "Multicurrency Platinum ForexPlus Chip Card | HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "title": "Multicurrency Forex Card Fees & Charges"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "title": "Multicurrency Platinum ForexPlus Chip Card Terms & Conditions"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-1",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "Official product page: Multicurrency Platinum ForexPlus Chip Card | HDFC Bank",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.card_type",
+      "value": "forex",
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-2",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-3",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.network",
+      "value": [
+        "Visa",
+        "Mastercard"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-4",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-5",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-6",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.international_usage_allowed",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-7",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.supported_currencies",
+      "value": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CHF",
+        "CAD",
+        "AUD",
+        "JPY",
+        "SGD",
+        "AED",
+        "SEK",
+        "HKD",
+        "THB",
+        "ZAR",
+        "NZD",
+        "OMR",
+        "DKK",
+        "NOK",
+        "SAR",
+        "KRW",
+        "BHD",
+        "QAR",
+        "KWD"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-8",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "quotation": "Wallet Currency: USD, EUR, GBP, CHF, CAD, AUD, JPY, SGD, AED, SEK, HKD, THB, ZAR, NZD, OMR, DKK, NOK, SAR, KRW, BHD, QAR, KWD. Card Replacement Charges Rs100 + gst. Back-up Card Charges Rs100 + gst.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-9",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "quotation": "Wallet Currency: USD, EUR, GBP, CHF, CAD, AUD, JPY, SGD, AED, SEK, HKD, THB, ZAR, NZD, OMR, DKK, NOK, SAR, KRW, BHD, QAR, KWD. Card Replacement Charges Rs100 + gst. Back-up Card Charges Rs100 + gst.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-10",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "quotation": "Wallet Currency: USD, EUR, GBP, CHF, CAD, AUD, JPY, SGD, AED, SEK, HKD, THB, ZAR, NZD, OMR, DKK, NOK, SAR, KRW, BHD, QAR, KWD. Card Replacement Charges Rs100 + gst. Back-up Card Charges Rs100 + gst.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-11",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "quotation": "Wallet Currency: USD, EUR, GBP, CHF, CAD, AUD, JPY, SGD, AED, SEK, HKD, THB, ZAR, NZD, OMR, DKK, NOK, SAR, KRW, BHD, QAR, KWD. Card Replacement Charges Rs100 + gst. Back-up Card Charges Rs100 + gst.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_required",
+      "value": false,
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-16",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "For Non-HDFC Bank Customers ... fill application ... Visit nearest HDFC Bank branch, verify KYC documents, and collect Forex Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.required_documents",
+      "value": [
+        "Existing account holder: self-attested valid passport; self-attested PAN if not updated in account",
+        "Non-account holder: self-attested passport, PAN, international travel ticket or visa, and funding-account passbook or one-year statement"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-17",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "Documents Required: If already holding an account ... passport ... PAN (if PAN not updated). If do not hold account ... passport ... PAN ... international travel ticket OR visa ... Passbook OR one year Account Statement used for funding.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "Prepaid Card NetBanking: block/hotlist, reset ATM PIN, set transaction limits, enable contactless/online, transfer wallets, reload",
+        "Branch for mailing-address or passport-number changes"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-19",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "Card Management & Control: Forex Cards can be managed on Prepaid Card NetBanking ... Track transactions ... Transfer currency ... Set ATM PIN, Block Card ... Enable Contactless and online ... Set transaction limits. Mailing Address or Passport Number: visit branch.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.enabled",
+      "value": false,
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-21",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "The Multicurrency ForexPlus Card does not include lounge access as a standard feature.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.enabled",
+      "value": false,
+      "sourceUrl": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "evidence_id": "hdfc-multicurrency-forex-card-claim-22",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "quotation": "The Multicurrency ForexPlus Card does not include lounge access as a standard feature.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "title": "Multicurrency Platinum ForexPlus Chip Card | HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "title": "Multicurrency Forex Card Fees & Charges",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "title": "Multicurrency Platinum ForexPlus Chip Card Terms & Conditions",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "identity.is_ltf",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.forex_markup_pct",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra",
+        "fees_and_charges.forex_gst_extra",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Generic T&C gives reload INR75+GST without online exemption; product page explicitly exempts prepaid/forex online portal reload. Keep channel-specific product exception and generic tariff distinct.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product describes validity from indenting; T&C says five years from printing/expiry printed on card. Actual printed expiry governs, no date inferred.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Page exchange-rate wording references both wholesale and mid-rate without clarifying selection. Exact applied exchange rate unknown.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Foreign-denominated ATM fees/limits intentionally remain in notes, not INR-only schema fields.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Insurance T&C link exposes non-public-looking HTTP host and could not be treated as public reachable policy evidence; coverage claims retained only as advertised maxima.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.is_ltf",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra",
+        "exclusions.no_fee_waiver_categories",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Annual/inactivity/refund fees and standard joining fee waiver eligibility not established; temporary offers not treated as enduring benefits.",
+      "document_ids": []
+    },
+    {
+      "paths": [],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No valuation, resale permission or guessed FX rate.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.joining_fee_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.joining_fee_inr\",\"value\":500,\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card\",\"quote\":\"Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.joining_fee_gst_extra"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.joining_fee_gst_extra",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.joining_fee_gst_extra\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card\",\"quote\":\"Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-6"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.forex_markup_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.forex_markup_pct\",\"value\":2,\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"Wallet Currency: USD, EUR, GBP, CHF, CAD, AUD, JPY, SGD, AED, SEK, HKD, THB, ZAR, NZD, OMR, DKK, NOK, SAR, KRW, BHD, QAR, KWD. Card Replacement Charges Rs100 + gst. Back-up Card Charges Rs100 + gst.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.forex_gst_extra"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.forex_gst_extra",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.forex_gst_extra\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"Wallet Currency: USD, EUR, GBP, CHF, CAD, AUD, JPY, SGD, AED, SEK, HKD, THB, ZAR, NZD, OMR, DKK, NOK, SAR, KRW, BHD, QAR, KWD. Card Replacement Charges Rs100 + gst. Back-up Card Charges Rs100 + gst.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Card issuance INR500+GST, backup INR100+GST and replacement INR100+GST. Cross-currency charge 2% when transaction currency differs from available wallet; also 2% wallet-to-wallet transfer. Rate described as VISA/Mastercard wholesale rate and mid-rate at transaction time. GST on conversion and other fees debited next working day.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"Card issuance INR500+GST, backup INR100+GST and replacement INR100+GST. Cross-currency charge 2% when transaction currency differs from available wallet; also 2% wallet-to-wallet transfer. Rate described as VISA/Mastercard wholesale rate and mid-rate at transaction time. GST on conversion and other fees debited next working day.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-12"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Branch reload: INR75 + applicable GST per reload transaction currency-wise; no fees for reload done through Prepaid/Forex online portal. Online reload only for existing HDFC Bank customers; funding from NRO accounts / Debit Cards not allowed.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card\",\"quote\":\"Branch reload: INR75 + applicable GST per reload transaction currency-wise; no fees for reload done through Prepaid/Forex online portal. Online reload only for existing HDFC Bank customers; funding from NRO accounts / Debit Cards not allowed.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-13"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Daily online reload USD25000, online transaction reload USD10000, online annual reload USD100000 per financial year. Total load/reload within LRS USD250000 per financial year April–March across permissible purposes. Amounts retained in USD; no guessed INR conversion.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"Daily online reload USD25000, online transaction reload USD10000, online annual reload USD100000 per financial year. Total load/reload within LRS USD250000 per financial year April–March across permissible purposes. Amounts retained in USD; no guessed INR conversion.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-14"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Forex Card can only be issued to customers over 12 years of age. Funding account holder and applicant names must match; otherwise rejected and funds reversed in 2 working days. Any Indian National may apply subject to FEMA/RBI rules. Existing forex card closed on new issue and balance transferred; unavailable old wallet currency incurs conversion/taxes.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"Forex Card can only be issued to customers over 12 years of age. Funding account holder and applicant names must match; otherwise rejected and funds reversed in 2 working days. Any Indian National may apply subject to FEMA/RBI rules. Existing forex card closed on new issue and balance transferred; unavailable old wallet currency incurs conversion/taxes.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.required_documents",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.required_documents\",\"value\":[\"Existing account holder: self-attested valid passport; self-attested PAN if not updated in account\",\"Non-account holder: self-attested passport, PAN, international travel ticket or visa, and funding-account passbook or one-year statement\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card\",\"quote\":\"Documents Required: If already holding an account ... passport ... PAN (if PAN not updated). If do not hold account ... passport ... PAN ... international travel ticket OR visa ... Passbook OR one year Account Statement used for funding.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-17"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"No overseas delivery or unsupported-logistics delivery; home delivery requires KYC/OSV through channel partner, card inactive until verification. If selected wallet lacks balance, another single wallet must cover transaction; collectively sufficient balances across wallets do not prevent decline. Card expiry five years from printing; no overdraft/credit facility; funds earn no interest.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"No overseas delivery or unsupported-logistics delivery; home delivery requires KYC/OSV through channel partner, card inactive until verification. If selected wallet lacks balance, another single wallet must cover transaction; collectively sufficient balances across wallets do not prevent decline. Card expiry five years from printing; no overdraft/credit facility; funds earn no interest.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-18"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"No standard lounge access. Usage not allowed in India, Nepal and Bhutan. Avoid DCC and request transaction in loaded currency; no AVS support, some merchants therefore unavailable. Do not preauthorize at hotels/rental merchants. ATM acquirer may charge additional fee; lower ATM limits may apply.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card\",\"quote\":\"No standard lounge access. Usage not allowed in India, Nepal and Bhutan. Avoid DCC and request transaction in loaded currency; no AVS support, some merchants therefore unavailable. Do not preauthorize at hotels/rental merchants. ATM acquirer may charge additional fee; lower ATM limits may apply.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-20"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Insurance advertised: counterfeit/skimming misuse INR500000; road/rail accident death INR500000; air accident death INR2500000; checked baggage INR20000; passport reconstruction INR50000; cash in transit INR60000. Policy conditions not inferred from advertised maximums.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card\",\"quote\":\"Insurance advertised: counterfeit/skimming misuse INR500000; road/rail accident death INR500000; air accident death INR2500000; checked baggage INR20000; passport reconstruction INR50000; cash in transit INR60000. Policy conditions not inferred from advertised maximums.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: USD: ATM cash withdrawal fee USD 2; balance enquiry fee USD 0.5; daily ATM cash withdrawal limit USD 5000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: USD: ATM cash withdrawal fee USD 2; balance enquiry fee USD 0.5; daily ATM cash withdrawal limit USD 5000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-24"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: EUR: ATM cash withdrawal fee EUR 1.5; balance enquiry fee EUR 0.5; daily ATM cash withdrawal limit EUR 4700. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: EUR: ATM cash withdrawal fee EUR 1.5; balance enquiry fee EUR 0.5; daily ATM cash withdrawal limit EUR 4700. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-25"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: CHF: ATM cash withdrawal fee CHF 2.5; balance enquiry fee CHF 0.6; daily ATM cash withdrawal limit CHF 5000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: CHF: ATM cash withdrawal fee CHF 2.5; balance enquiry fee CHF 0.6; daily ATM cash withdrawal limit CHF 5000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-26"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: GBP: ATM cash withdrawal fee GBP 1; balance enquiry fee GBP 0.5; daily ATM cash withdrawal limit GBP 4000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: GBP: ATM cash withdrawal fee GBP 1; balance enquiry fee GBP 0.5; daily ATM cash withdrawal limit GBP 4000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: CAD: ATM cash withdrawal fee CAD 2; balance enquiry fee CAD 0.5; daily ATM cash withdrawal limit CAD 6600. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: CAD: ATM cash withdrawal fee CAD 2; balance enquiry fee CAD 0.5; daily ATM cash withdrawal limit CAD 6600. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: AUD: ATM cash withdrawal fee AUD 2; balance enquiry fee AUD 0.5; daily ATM cash withdrawal limit AUD 6800. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: AUD: ATM cash withdrawal fee AUD 2; balance enquiry fee AUD 0.5; daily ATM cash withdrawal limit AUD 6800. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-29"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: JPY: ATM cash withdrawal fee JPY 250; balance enquiry fee JPY 60; daily ATM cash withdrawal limit JPY 580000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: JPY: ATM cash withdrawal fee JPY 250; balance enquiry fee JPY 60; daily ATM cash withdrawal limit JPY 580000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-30"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: SGD: ATM cash withdrawal fee SGD 2.7; balance enquiry fee SGD 0.75; daily ATM cash withdrawal limit SGD 7000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: SGD: ATM cash withdrawal fee SGD 2.7; balance enquiry fee SGD 0.75; daily ATM cash withdrawal limit SGD 7000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-31"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: AED: ATM cash withdrawal fee AED 7; balance enquiry fee AED 2; daily ATM cash withdrawal limit AED 18000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: AED: ATM cash withdrawal fee AED 7; balance enquiry fee AED 2; daily ATM cash withdrawal limit AED 18000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-32"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: SEK: ATM cash withdrawal fee SEK 15; balance enquiry fee SEK 3.5; daily ATM cash withdrawal limit SEK 45000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: SEK: ATM cash withdrawal fee SEK 15; balance enquiry fee SEK 3.5; daily ATM cash withdrawal limit SEK 45000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-33"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: HKD: ATM cash withdrawal fee HKD 16; balance enquiry fee HKD 4; daily ATM cash withdrawal limit HKD 38000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: HKD: ATM cash withdrawal fee HKD 16; balance enquiry fee HKD 4; daily ATM cash withdrawal limit HKD 38000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-34"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: THB: ATM cash withdrawal fee THB 63; balance enquiry fee THB 16; daily ATM cash withdrawal limit THB 178000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: THB: ATM cash withdrawal fee THB 63; balance enquiry fee THB 16; daily ATM cash withdrawal limit THB 178000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-35"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: ZAR: ATM cash withdrawal fee ZAR 22; balance enquiry fee ZAR 5.5; daily ATM cash withdrawal limit ZAR 67000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: ZAR: ATM cash withdrawal fee ZAR 22; balance enquiry fee ZAR 5.5; daily ATM cash withdrawal limit ZAR 67000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-36"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: NZD: ATM cash withdrawal fee NZD 2.5; balance enquiry fee NZD 0.6; daily ATM cash withdrawal limit NZD 7100. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: NZD: ATM cash withdrawal fee NZD 2.5; balance enquiry fee NZD 0.6; daily ATM cash withdrawal limit NZD 7100. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-37"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: OMR: ATM cash withdrawal fee OMR 0.7; balance enquiry fee OMR 0.25; daily ATM cash withdrawal limit OMR 1900. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: OMR: ATM cash withdrawal fee OMR 0.7; balance enquiry fee OMR 0.25; daily ATM cash withdrawal limit OMR 1900. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-38"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: DKK: ATM cash withdrawal fee DKK 11; balance enquiry fee DKK 2.75; daily ATM cash withdrawal limit DKK 35000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: DKK: ATM cash withdrawal fee DKK 11; balance enquiry fee DKK 2.75; daily ATM cash withdrawal limit DKK 35000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-39"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: NOK: ATM cash withdrawal fee NOK 12.5; balance enquiry fee NOK 3.25; daily ATM cash withdrawal limit NOK 42000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: NOK: ATM cash withdrawal fee NOK 12.5; balance enquiry fee NOK 3.25; daily ATM cash withdrawal limit NOK 42000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-40"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: SAR: ATM cash withdrawal fee SAR 7.5; balance enquiry fee SAR 2; daily ATM cash withdrawal limit SAR 18600. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: SAR: ATM cash withdrawal fee SAR 7.5; balance enquiry fee SAR 2; daily ATM cash withdrawal limit SAR 18600. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-41"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: KRW: ATM cash withdrawal fee KRW 2400; balance enquiry fee KRW 600; daily ATM cash withdrawal limit KRW 5800000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: KRW: ATM cash withdrawal fee KRW 2400; balance enquiry fee KRW 600; daily ATM cash withdrawal limit KRW 5800000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-42"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: BHD: ATM cash withdrawal fee BHD 0.75; balance enquiry fee BHD 0.2; daily ATM cash withdrawal limit BHD 1800. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: BHD: ATM cash withdrawal fee BHD 0.75; balance enquiry fee BHD 0.2; daily ATM cash withdrawal limit BHD 1800. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-43"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: QAR: ATM cash withdrawal fee QAR 7.5; balance enquiry fee QAR 1.8; daily ATM cash withdrawal limit QAR 18000. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: QAR: ATM cash withdrawal fee QAR 7.5; balance enquiry fee QAR 1.8; daily ATM cash withdrawal limit QAR 18000. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-44"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees & Charges table: KWD: ATM cash withdrawal fee KWD 0.6; balance enquiry fee KWD 0.15; daily ATM cash withdrawal limit KWD 1500. GST as applicable; acquiring bank may impose lower limit.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges\",\"quote\":\"Fees & Charges table: KWD: ATM cash withdrawal fee KWD 0.6; balance enquiry fee KWD 0.15; daily ATM cash withdrawal limit KWD 1500. GST as applicable; acquiring bank may impose lower limit.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-45"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Currency conversion tax on load/reload/refund: up to INR1 lakh 0.18% gross or INR45 whichever higher; INR1–10 lakh INR180 +0.09% above INR1 lakh; above INR10 lakh INR990 +0.018% above INR10 lakh.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"Currency conversion tax on load/reload/refund: up to INR1 lakh 0.18% gross or INR45 whichever higher; INR1–10 lakh INR180 +0.09% above INR1 lakh; above INR10 lakh INR990 +0.018% above INR10 lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-46"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"TCS effective 1 April 2026: qualifying education loan remittances NIL; other education/medical NIL up to INR10 lakh, above threshold 2% normal PAN /5% inoperative PAN; other LRS purposes NIL up to INR10 lakh, above 20%. INR10 lakh FY threshold combined across purposes/modes/authorised dealers per PAN; forex-card holder PAN used for reporting.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions\",\"quote\":\"TCS effective 1 April 2026: qualifying education loan remittances NIL; other education/medical NIL up to INR10 lakh, above threshold 2% normal PAN /5% inoperative PAN; other LRS purposes NIL up to INR10 lakh, above 20%. INR10 lakh FY threshold combined across purposes/modes/authorised dealers per PAN; forex-card holder PAN used for reporting.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-multicurrency-forex-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-multicurrency-forex-card-claim-47"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card\"",
+      "quotation": "Official product page: Multicurrency Platinum ForexPlus Chip Card | HDFC Bank",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-2",
+      "paths": [
+        "identity.card_type"
+      ],
+      "topic": "identity.card_type",
+      "reported_value_json": "\"forex\"",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-3",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-4",
+      "paths": [
+        "identity.network"
+      ],
+      "topic": "identity.network",
+      "reported_value_json": "[\"Visa\",\"Mastercard\"]",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-5",
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-6",
+      "paths": [
+        "fees_and_charges.joining_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.joining_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-7",
+      "paths": [
+        "limits_and_non_credit_fields.international_usage_allowed"
+      ],
+      "topic": "limits_and_non_credit_fields.international_usage_allowed",
+      "reported_value_json": "true",
+      "quotation": "Card issuance Fee INR500 plus applicable GST per card. Forex card with 22 currency wallets ... accepted at VISA/Master affiliated merchants ... contactless PayWave.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-8",
+      "paths": [
+        "limits_and_non_credit_fields.supported_currencies"
+      ],
+      "topic": "limits_and_non_credit_fields.supported_currencies",
+      "reported_value_json": "[\"USD\",\"EUR\",\"GBP\",\"CHF\",\"CAD\",\"AUD\",\"JPY\",\"SGD\",\"AED\",\"SEK\",\"HKD\",\"THB\",\"ZAR\",\"NZD\",\"OMR\",\"DKK\",\"NOK\",\"SAR\",\"KRW\",\"BHD\",\"QAR\",\"KWD\"]",
+      "quotation": "Wallet Currency: USD, EUR, GBP, CHF, CAD, AUD, JPY, SGD, AED, SEK, HKD, THB, ZAR, NZD, OMR, DKK, NOK, SAR, KRW, BHD, QAR, KWD. Card Replacement Charges Rs100 + gst. Back-up Card Charges Rs100 + gst.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-9",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "Wallet Currency: USD, EUR, GBP, CHF, CAD, AUD, JPY, SGD, AED, SEK, HKD, THB, ZAR, NZD, OMR, DKK, NOK, SAR, KRW, BHD, QAR, KWD. Card Replacement Charges Rs100 + gst. Back-up Card Charges Rs100 + gst.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-10",
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "fees_and_charges.forex_markup_pct",
+      "reported_value_json": "2",
+      "quotation": "Wallet Currency: USD, EUR, GBP, CHF, CAD, AUD, JPY, SGD, AED, SEK, HKD, THB, ZAR, NZD, OMR, DKK, NOK, SAR, KRW, BHD, QAR, KWD. Card Replacement Charges Rs100 + gst. Back-up Card Charges Rs100 + gst.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-11",
+      "paths": [
+        "fees_and_charges.forex_gst_extra"
+      ],
+      "topic": "fees_and_charges.forex_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Wallet Currency: USD, EUR, GBP, CHF, CAD, AUD, JPY, SGD, AED, SEK, HKD, THB, ZAR, NZD, OMR, DKK, NOK, SAR, KRW, BHD, QAR, KWD. Card Replacement Charges Rs100 + gst. Back-up Card Charges Rs100 + gst.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-12",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Card issuance INR500+GST, backup INR100+GST and replacement INR100+GST. Cross-currency charge 2% when transaction currency differs from available wallet; also 2% wallet-to-wallet transfer. Rate described as VISA/Mastercard wholesale rate and mid-rate at transaction time. GST on conversion and other fees debited next working day.\"]",
+      "quotation": "Card issuance INR500+GST, backup INR100+GST and replacement INR100+GST. Cross-currency charge 2% when transaction currency differs from available wallet; also 2% wallet-to-wallet transfer. Rate described as VISA/Mastercard wholesale rate and mid-rate at transaction time. GST on conversion and other fees debited next working day.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-13",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Branch reload: INR75 + applicable GST per reload transaction currency-wise; no fees for reload done through Prepaid/Forex online portal. Online reload only for existing HDFC Bank customers; funding from NRO accounts / Debit Cards not allowed.\"]",
+      "quotation": "Branch reload: INR75 + applicable GST per reload transaction currency-wise; no fees for reload done through Prepaid/Forex online portal. Online reload only for existing HDFC Bank customers; funding from NRO accounts / Debit Cards not allowed.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-14",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Daily online reload USD25000, online transaction reload USD10000, online annual reload USD100000 per financial year. Total load/reload within LRS USD250000 per financial year April–March across permissible purposes. Amounts retained in USD; no guessed INR conversion.\"]",
+      "quotation": "Daily online reload USD25000, online transaction reload USD10000, online annual reload USD100000 per financial year. Total load/reload within LRS USD250000 per financial year April–March across permissible purposes. Amounts retained in USD; no guessed INR conversion.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-15",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Forex Card can only be issued to customers over 12 years of age. Funding account holder and applicant names must match; otherwise rejected and funds reversed in 2 working days. Any Indian National may apply subject to FEMA/RBI rules. Existing forex card closed on new issue and balance transferred; unavailable old wallet currency incurs conversion/taxes.\"]",
+      "quotation": "Forex Card can only be issued to customers over 12 years of age. Funding account holder and applicant names must match; otherwise rejected and funds reversed in 2 working days. Any Indian National may apply subject to FEMA/RBI rules. Existing forex card closed on new issue and balance transferred; unavailable old wallet currency incurs conversion/taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-16",
+      "paths": [
+        "identity.linked_account_required"
+      ],
+      "topic": "identity.linked_account_required",
+      "reported_value_json": "false",
+      "quotation": "For Non-HDFC Bank Customers ... fill application ... Visit nearest HDFC Bank branch, verify KYC documents, and collect Forex Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-17",
+      "paths": [
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "eligibility_and_application.required_documents",
+      "reported_value_json": "[\"Existing account holder: self-attested valid passport; self-attested PAN if not updated in account\",\"Non-account holder: self-attested passport, PAN, international travel ticket or visa, and funding-account passbook or one-year statement\"]",
+      "quotation": "Documents Required: If already holding an account ... passport ... PAN (if PAN not updated). If do not hold account ... passport ... PAN ... international travel ticket OR visa ... Passbook OR one year Account Statement used for funding.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-18",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"No overseas delivery or unsupported-logistics delivery; home delivery requires KYC/OSV through channel partner, card inactive until verification. If selected wallet lacks balance, another single wallet must cover transaction; collectively sufficient balances across wallets do not prevent decline. Card expiry five years from printing; no overdraft/credit facility; funds earn no interest.\"]",
+      "quotation": "No overseas delivery or unsupported-logistics delivery; home delivery requires KYC/OSV through channel partner, card inactive until verification. If selected wallet lacks balance, another single wallet must cover transaction; collectively sufficient balances across wallets do not prevent decline. Card expiry five years from printing; no overdraft/credit facility; funds earn no interest.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-19",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"Prepaid Card NetBanking: block/hotlist, reset ATM PIN, set transaction limits, enable contactless/online, transfer wallets, reload\",\"Branch for mailing-address or passport-number changes\"]",
+      "quotation": "Card Management & Control: Forex Cards can be managed on Prepaid Card NetBanking ... Track transactions ... Transfer currency ... Set ATM PIN, Block Card ... Enable Contactless and online ... Set transaction limits. Mailing Address or Passport Number: visit branch.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-20",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"No standard lounge access. Usage not allowed in India, Nepal and Bhutan. Avoid DCC and request transaction in loaded currency; no AVS support, some merchants therefore unavailable. Do not preauthorize at hotels/rental merchants. ATM acquirer may charge additional fee; lower ATM limits may apply.\"]",
+      "quotation": "No standard lounge access. Usage not allowed in India, Nepal and Bhutan. Avoid DCC and request transaction in loaded currency; no AVS support, some merchants therefore unavailable. Do not preauthorize at hotels/rental merchants. ATM acquirer may charge additional fee; lower ATM limits may apply.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-21",
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "lounge_access.domestic_airport.enabled",
+      "reported_value_json": "false",
+      "quotation": "The Multicurrency ForexPlus Card does not include lounge access as a standard feature.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-22",
+      "paths": [
+        "lounge_access.international_airport.enabled"
+      ],
+      "topic": "lounge_access.international_airport.enabled",
+      "reported_value_json": "false",
+      "quotation": "The Multicurrency ForexPlus Card does not include lounge access as a standard feature.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-23",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Insurance advertised: counterfeit/skimming misuse INR500000; road/rail accident death INR500000; air accident death INR2500000; checked baggage INR20000; passport reconstruction INR50000; cash in transit INR60000. Policy conditions not inferred from advertised maximums.\"]",
+      "quotation": "Insurance advertised: counterfeit/skimming misuse INR500000; road/rail accident death INR500000; air accident death INR2500000; checked baggage INR20000; passport reconstruction INR50000; cash in transit INR60000. Policy conditions not inferred from advertised maximums.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-24",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: USD: ATM cash withdrawal fee USD 2; balance enquiry fee USD 0.5; daily ATM cash withdrawal limit USD 5000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: USD: ATM cash withdrawal fee USD 2; balance enquiry fee USD 0.5; daily ATM cash withdrawal limit USD 5000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-25",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: EUR: ATM cash withdrawal fee EUR 1.5; balance enquiry fee EUR 0.5; daily ATM cash withdrawal limit EUR 4700. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: EUR: ATM cash withdrawal fee EUR 1.5; balance enquiry fee EUR 0.5; daily ATM cash withdrawal limit EUR 4700. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-26",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: CHF: ATM cash withdrawal fee CHF 2.5; balance enquiry fee CHF 0.6; daily ATM cash withdrawal limit CHF 5000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: CHF: ATM cash withdrawal fee CHF 2.5; balance enquiry fee CHF 0.6; daily ATM cash withdrawal limit CHF 5000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-27",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: GBP: ATM cash withdrawal fee GBP 1; balance enquiry fee GBP 0.5; daily ATM cash withdrawal limit GBP 4000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: GBP: ATM cash withdrawal fee GBP 1; balance enquiry fee GBP 0.5; daily ATM cash withdrawal limit GBP 4000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-28",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: CAD: ATM cash withdrawal fee CAD 2; balance enquiry fee CAD 0.5; daily ATM cash withdrawal limit CAD 6600. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: CAD: ATM cash withdrawal fee CAD 2; balance enquiry fee CAD 0.5; daily ATM cash withdrawal limit CAD 6600. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-29",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: AUD: ATM cash withdrawal fee AUD 2; balance enquiry fee AUD 0.5; daily ATM cash withdrawal limit AUD 6800. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: AUD: ATM cash withdrawal fee AUD 2; balance enquiry fee AUD 0.5; daily ATM cash withdrawal limit AUD 6800. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-30",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: JPY: ATM cash withdrawal fee JPY 250; balance enquiry fee JPY 60; daily ATM cash withdrawal limit JPY 580000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: JPY: ATM cash withdrawal fee JPY 250; balance enquiry fee JPY 60; daily ATM cash withdrawal limit JPY 580000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-31",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: SGD: ATM cash withdrawal fee SGD 2.7; balance enquiry fee SGD 0.75; daily ATM cash withdrawal limit SGD 7000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: SGD: ATM cash withdrawal fee SGD 2.7; balance enquiry fee SGD 0.75; daily ATM cash withdrawal limit SGD 7000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-32",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: AED: ATM cash withdrawal fee AED 7; balance enquiry fee AED 2; daily ATM cash withdrawal limit AED 18000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: AED: ATM cash withdrawal fee AED 7; balance enquiry fee AED 2; daily ATM cash withdrawal limit AED 18000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-33",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: SEK: ATM cash withdrawal fee SEK 15; balance enquiry fee SEK 3.5; daily ATM cash withdrawal limit SEK 45000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: SEK: ATM cash withdrawal fee SEK 15; balance enquiry fee SEK 3.5; daily ATM cash withdrawal limit SEK 45000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-34",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: HKD: ATM cash withdrawal fee HKD 16; balance enquiry fee HKD 4; daily ATM cash withdrawal limit HKD 38000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: HKD: ATM cash withdrawal fee HKD 16; balance enquiry fee HKD 4; daily ATM cash withdrawal limit HKD 38000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-35",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: THB: ATM cash withdrawal fee THB 63; balance enquiry fee THB 16; daily ATM cash withdrawal limit THB 178000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: THB: ATM cash withdrawal fee THB 63; balance enquiry fee THB 16; daily ATM cash withdrawal limit THB 178000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-36",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: ZAR: ATM cash withdrawal fee ZAR 22; balance enquiry fee ZAR 5.5; daily ATM cash withdrawal limit ZAR 67000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: ZAR: ATM cash withdrawal fee ZAR 22; balance enquiry fee ZAR 5.5; daily ATM cash withdrawal limit ZAR 67000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-37",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: NZD: ATM cash withdrawal fee NZD 2.5; balance enquiry fee NZD 0.6; daily ATM cash withdrawal limit NZD 7100. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: NZD: ATM cash withdrawal fee NZD 2.5; balance enquiry fee NZD 0.6; daily ATM cash withdrawal limit NZD 7100. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-38",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: OMR: ATM cash withdrawal fee OMR 0.7; balance enquiry fee OMR 0.25; daily ATM cash withdrawal limit OMR 1900. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: OMR: ATM cash withdrawal fee OMR 0.7; balance enquiry fee OMR 0.25; daily ATM cash withdrawal limit OMR 1900. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-39",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: DKK: ATM cash withdrawal fee DKK 11; balance enquiry fee DKK 2.75; daily ATM cash withdrawal limit DKK 35000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: DKK: ATM cash withdrawal fee DKK 11; balance enquiry fee DKK 2.75; daily ATM cash withdrawal limit DKK 35000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-40",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: NOK: ATM cash withdrawal fee NOK 12.5; balance enquiry fee NOK 3.25; daily ATM cash withdrawal limit NOK 42000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: NOK: ATM cash withdrawal fee NOK 12.5; balance enquiry fee NOK 3.25; daily ATM cash withdrawal limit NOK 42000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-41",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: SAR: ATM cash withdrawal fee SAR 7.5; balance enquiry fee SAR 2; daily ATM cash withdrawal limit SAR 18600. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: SAR: ATM cash withdrawal fee SAR 7.5; balance enquiry fee SAR 2; daily ATM cash withdrawal limit SAR 18600. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-42",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: KRW: ATM cash withdrawal fee KRW 2400; balance enquiry fee KRW 600; daily ATM cash withdrawal limit KRW 5800000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: KRW: ATM cash withdrawal fee KRW 2400; balance enquiry fee KRW 600; daily ATM cash withdrawal limit KRW 5800000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-43",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: BHD: ATM cash withdrawal fee BHD 0.75; balance enquiry fee BHD 0.2; daily ATM cash withdrawal limit BHD 1800. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: BHD: ATM cash withdrawal fee BHD 0.75; balance enquiry fee BHD 0.2; daily ATM cash withdrawal limit BHD 1800. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-44",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: QAR: ATM cash withdrawal fee QAR 7.5; balance enquiry fee QAR 1.8; daily ATM cash withdrawal limit QAR 18000. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: QAR: ATM cash withdrawal fee QAR 7.5; balance enquiry fee QAR 1.8; daily ATM cash withdrawal limit QAR 18000. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-45",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees & Charges table: KWD: ATM cash withdrawal fee KWD 0.6; balance enquiry fee KWD 0.15; daily ATM cash withdrawal limit KWD 1500. GST as applicable; acquiring bank may impose lower limit.\"]",
+      "quotation": "Fees & Charges table: KWD: ATM cash withdrawal fee KWD 0.6; balance enquiry fee KWD 0.15; daily ATM cash withdrawal limit KWD 1500. GST as applicable; acquiring bank may impose lower limit.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-46",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Currency conversion tax on load/reload/refund: up to INR1 lakh 0.18% gross or INR45 whichever higher; INR1–10 lakh INR180 +0.09% above INR1 lakh; above INR10 lakh INR990 +0.018% above INR10 lakh.\"]",
+      "quotation": "Currency conversion tax on load/reload/refund: up to INR1 lakh 0.18% gross or INR45 whichever higher; INR1–10 lakh INR180 +0.09% above INR1 lakh; above INR10 lakh INR990 +0.018% above INR10 lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-multicurrency-forex-card-claim-47",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"TCS effective 1 April 2026: qualifying education loan remittances NIL; other education/medical NIL up to INR10 lakh, above threshold 2% normal PAN /5% inoperative PAN; other LRS purposes NIL up to INR10 lakh, above 20%. INR10 lakh FY threshold combined across purposes/modes/authorised dealers per PAN; forex-card holder PAN used for reporting.\"]",
+      "quotation": "TCS effective 1 April 2026: qualifying education loan remittances NIL; other education/medical NIL up to INR10 lakh, above threshold 2% normal PAN /5% inoperative PAN; other LRS purposes NIL up to INR10 lakh, above 20%. INR10 lakh FY threshold combined across purposes/modes/authorised dealers per PAN; forex-card holder PAN used for reporting.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card/terms-and-conditions",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-multicurrency-forex-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    }
+  ]
+}

@@ -1,0 +1,1420 @@
+{
+  "cardId": "hdfc-rewards-debit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "title": "Rewards Debit Card | HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/debit-cards/services/rewards-debit-card/reward-points-value-proposition",
+      "title": "Rewards Debit Card — Reward Points Value Proposition"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-1",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "Official product page: Rewards Debit Card | HDFC Bank",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_required",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-2",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "Only HDFC Bank customers who open a Senior Citizen Savings Account are eligible ... card issued on Account Opening ... sole discretion of the bank. Rewards Debit Card is not issued to Speciale Sr Citizen A/C.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.linked_account_names",
+      "value": [
+        "Senior Citizen Savings Account"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-3",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "Only HDFC Bank customers who open a Senior Citizen Savings Account are eligible ... card issued on Account Opening ... sole discretion of the bank. Rewards Debit Card is not issued to Speciale Sr Citizen A/C.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.existing_card_rules",
+      "value": "Issued at Senior Citizen Savings Account opening at bank discretion; joint holders must independently meet senior-citizen age criteria in bank records. Not issued for Speciale Senior Citizen accounts.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-4",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "Only HDFC Bank customers who open a Senior Citizen Savings Account are eligible ... card issued on Account Opening ... sole discretion of the bank. Rewards Debit Card is not issued to Speciale Sr Citizen A/C.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-5",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "Daily Domestic ATM withdrawal limit of ₹50,000. Daily Domestic Shopping limits of ₹3.5 lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "value": 350000,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-6",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "Daily Domestic ATM withdrawal limit of ₹50,000. Daily Domestic Shopping limits of ₹3.5 lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "cashback points",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-7",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "5% savings ... partner merchants ... up to 2000 Reward points per month. Minimum transaction amount should be greater than ₹100. Product feature CashBack points valid ... 12 months.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 12,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-8",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "5% savings ... partner merchants ... up to 2000 Reward points per month. Minimum transaction amount should be greater than ₹100. Product feature CashBack points valid ... 12 months.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "5% savings at named merchant partners only, transaction greater than INR100; maximum 2000 cashback points/month at account level across Rewards Debit Cards.",
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-9",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "5% savings ... partner merchants ... up to 2000 Reward points per month. Minimum transaction amount should be greater than ₹100. Product feature CashBack points valid ... 12 months.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "value_per_point_inr": null,
+          "min_points": 250,
+          "fee_inr": null,
+          "method": "NetBanking cashback redemption",
+          "notes": "Minimum 250 points; no maximum cap subject to available points. Product points expire in 12 months; promotional cashback expires in 3 months; no redemption after account closure."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-11",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "CashBack points ... minimum 250 points to redeem ... no maximum capping ... promotional CashBack points ... validity of 3 months ... not eligible ... on account closure.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.enabled",
+      "value": false,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-12",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "No, lounge access is not available with the Rewards Debit Card. Rewards Debit Card is enabled for Contactless Payments.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.enabled",
+      "value": false,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-13",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "No, lounge access is not available with the Rewards Debit Card. Rewards Debit Card is enabled for Contactless Payments.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "evidence_id": "hdfc-rewards-debit-card-claim-14",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "quotation": "No, lounge access is not available with the Rewards Debit Card. Rewards Debit Card is enabled for Contactless Payments.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-rewards-debit-card-claim-17",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "quotation": "Replacement/Reissuance Charges for Debit Cards – Rs. 240 + applicable taxes (effective 1st May’26).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.reissue_damaged_fee_inr",
+      "value": 240,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-rewards-debit-card-claim-18",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "quotation": "Replacement/Reissuance Charges for Debit Cards – Rs. 240 + applicable taxes (effective 1st May’26).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-rewards-debit-card-claim-19",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "quotation": "3.5% + applicable taxes on foreign currency transaction carried out on Debit Cards. Preferential cross currency mark-up of 0.99% applicable only on Infiniti Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-rewards-debit-card-claim-20",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "quotation": "3.5% + applicable taxes on foreign currency transaction carried out on Debit Cards. Preferential cross currency mark-up of 0.99% applicable only on Infiniti Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-rewards-debit-card-claim-21",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "quotation": "With effect from February 2025, a Markup fee of 1%+taxes will be levied on all transactions carried out in Indian Currency at an international location or at merchants which are located in India but registered overseas through Debit Card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.railway_ticket_surcharge_rule",
+      "value": "Railway stations: INR 30 per ticket plus 1.8%; IRCTC: 1.8% of transaction amount.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-rewards-debit-card-claim-24",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "quotation": "Railway Stations: Flat charge of Rs. 30 per ticket + 1.8% of the transaction amount. IRCTC: Transaction charge of 1.8% of the transaction amount",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-rewards-debit-card-claim-27",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "quotation": "Rewards Debit Card: Annual / Renewal Fee / Add-on Card Annual fee (joint accountholders only): Rs500 + applicable taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "evidence_id": "hdfc-rewards-debit-card-claim-28",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "quotation": "Rewards Debit Card ... Rs500 + applicable taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Cash at POS",
+        "Non-partner merchant purchases",
+        "Jewellery",
+        "Business Services",
+        "ATM cash withdrawals"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/debit-cards/services/rewards-debit-card/reward-points-value-proposition",
+      "evidence_id": "hdfc-rewards-debit-card-claim-29",
+      "document_id": "hdfc-rewards-debit-card-doc-3",
+      "quotation": "Rewards points are not applicable ... Cash at POS ... any other outlet apart from mentioned above ... Jewelry & Business Services ... ATM cash withdrawal.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "title": "Rewards Debit Card | HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "title": "Fees and Charges for Debit Card — updated 4 April 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-rewards-debit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/debit-cards/services/rewards-debit-card/reward-points-value-proposition",
+      "title": "Rewards Debit Card — Reward Points Value Proposition",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "identity.is_ltf",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra",
+        "exclusions.no_fee_waiver_categories",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product page calls INR500 a joining fee and says free only for senior-citizen account holders; SOC calls INR500 annual/renewal/add-on fee. Retain tariff and account-specific waiver, not unconditional fee-free issuance.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Linked reward-value-proposition names Big Bazaar, whereas product page names Smart Bazaar; current partner/TID eligibility must be confirmed rather than combining merchant lists.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No general-spend cashback rate or transferable/resellable reward value established.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "identity.is_ltf",
+        "fees_and_charges.joining_fee_inr",
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_inr",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "fees_and_charges.joining_fee_gst_extra",
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Actual fee assessed for a particular senior-citizen relationship requires bank confirmation; no unconditional joining_fee_inr populated.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Exact insurance policy claim exclusions remain unverified.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.existing_card_rules"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.existing_card_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.existing_card_rules\",\"value\":\"Issued at Senior Citizen Savings Account opening at bank discretion; joint holders must independently meet senior-citizen age criteria in bank records. Not issued for Speciale Senior Citizen accounts.\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\",\"quote\":\"Only HDFC Bank customers who open a Senior Citizen Savings Account are eligible ... card issued on Account Opening ... sole discretion of the bank. Rewards Debit Card is not issued to Speciale Sr Citizen A/C.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-4"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_atm_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_atm_limit_inr\",\"value\":50000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\",\"quote\":\"Daily Domestic ATM withdrawal limit of ₹50,000. Daily Domestic Shopping limits of ₹3.5 lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "Unpromoted report claim: limits_and_non_credit_fields.daily_pos_limit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"limits_and_non_credit_fields.daily_pos_limit_inr\",\"value\":350000,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\",\"quote\":\"Daily Domestic ATM withdrawal limit of ₹50,000. Daily Domestic Shopping limits of ₹3.5 lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-6"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"cashback points\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\",\"quote\":\"5% savings ... partner merchants ... up to 2000 Reward points per month. Minimum transaction amount should be greater than ₹100. Product feature CashBack points valid ... 12 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-7"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":12,\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\",\"quote\":\"5% savings ... partner merchants ... up to 2000 Reward points per month. Minimum transaction amount should be greater than ₹100. Product feature CashBack points valid ... 12 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-8"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"5% savings at named merchant partners only, transaction greater than INR100; maximum 2000 cashback points/month at account level across Rewards Debit Cards.\",\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\",\"quote\":\"5% savings ... partner merchants ... up to 2000 Reward points per month. Minimum transaction amount should be greater than ₹100. Product feature CashBack points valid ... 12 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-9"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Eligible partners: SmartBuy, Apollo Pharmacy, IRCTC, PayZapp other than wallet load, Snapdeal, BPCL on HDFC terminals, Smart Bazaar. Eligibility depends on merchant-supplied terminal IDs; missing TID does not qualify.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\",\"quote\":\"Eligible partners: SmartBuy, Apollo Pharmacy, IRCTC, PayZapp other than wallet load, Snapdeal, BPCL on HDFC terminals, Smart Bazaar. Eligibility depends on merchant-supplied terminal IDs; missing TID does not qualify.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-10"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "Unpromoted report claim: rewards.redemption_options",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.redemption_options\",\"value\":[{\"value_per_point_inr\":null,\"min_points\":250,\"fee_inr\":null,\"method\":\"NetBanking cashback redemption\",\"notes\":\"Minimum 250 points; no maximum cap subject to available points. Product points expire in 12 months; promotional cashback expires in 3 months; no redemption after account closure.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\",\"quote\":\"CashBack points ... minimum 250 points to redeem ... no maximum capping ... promotional CashBack points ... validity of 3 months ... not eligible ... on account closure.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Personal Death cover of ₹5 lakh for accident by Air/Road/Rail. International Cover of ₹25 lakh against purchase of ticket on your Debit Card. Debit Card must be used at retail OR online stores at least once every 90 days to keep free Personal Death Insurance active. If two eligible cards on same account, lower insurance amount is paid.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\",\"quote\":\"Personal Death cover of ₹5 lakh for accident by Air/Road/Rail. International Cover of ₹25 lakh against purchase of ticket on your Debit Card. Debit Card must be used at retail OR online stores at least once every 90 days to keep free Personal Death Insurance active. If two eligible cards on same account, lower insurance amount is paid.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fees section: Joining Membership Fee ₹500 + Applicable Taxes; waived while Classic, Preferred or Imperia member; Rewards Debit Card is free only for senior citizen account holders.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\",\"quote\":\"Fees section: Joining Membership Fee ₹500 + Applicable Taxes; waived while Classic, Preferred or Imperia member; Rewards Debit Card is free only for senior citizen account holders.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-16"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"For HNW Customers (Classic, Preferred & Imperia), the Debit Card will be free, as long as the customer is part of the respective program. For Corporate Salary customers, the charges will be as per corporate eligibility, as long as the customer is part of the respective corporate.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"For HNW Customers (Classic, Preferred & Imperia), the Debit Card will be free, as long as the customer is part of the respective program. For Corporate Salary customers, the charges will be as per corporate eligibility, as long as the customer is part of the respective corporate.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Charges at International ATMs: Non-managed segment Rs.25 + taxes per balance enquiry and Rs.125 + taxes per cash withdrawal +3.5% cross currency markup; managed segment Rs.15 + taxes per balance enquiry and Rs.110 + taxes per cash withdrawal +3.5% cross currency markup.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Charges at International ATMs: Non-managed segment Rs.25 + taxes per balance enquiry and Rs.125 + taxes per cash withdrawal +3.5% cross currency markup; managed segment Rs.15 + taxes per balance enquiry and Rs.110 + taxes per cash withdrawal +3.5% cross currency markup.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Savings & Salary Account: HDFC Bank ATMs 5 free transactions; other-bank metro ATMs 3, non-metro ATMs 5. Beyond prescribed free limit: cash withdrawal Rs23 plus taxes (effective 1 May 2025); non-financial transaction Rs8.50 plus taxes. Current-account entitlements differ by account variant; do not assume savings allowances.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Savings & Salary Account: HDFC Bank ATMs 5 free transactions; other-bank metro ATMs 3, non-metro ATMs 5. Beyond prescribed free limit: cash withdrawal Rs23 plus taxes (effective 1 May 2025); non-financial transaction Rs8.50 plus taxes. Current-account entitlements differ by account variant; do not assume savings allowances.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-25"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Transactions declined at other bank ATMs anywhere in the world or at a merchant outlet / website outside India due to insufficient funds will be charged at Rs.25 + applicable taxes per transaction.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Transactions declined at other bank ATMs anywhere in the world or at a merchant outlet / website outside India due to insufficient funds will be charged at Rs.25 + applicable taxes per transaction.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-26"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.annual_fee_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.annual_fee_inr\",\"value\":500,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Rewards Debit Card: Annual / Renewal Fee / Add-on Card Annual fee (joint accountholders only): Rs500 + applicable taxes.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.annual_fee_gst_extra",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.annual_fee_gst_extra\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf\",\"quote\":\"Rewards Debit Card ... Rs500 + applicable taxes.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"Cash at POS\",\"Non-partner merchant purchases\",\"Jewellery\",\"Business Services\",\"ATM cash withdrawals\"],\"sourceUrl\":\"https://www.hdfc.bank.in/debit-cards/services/rewards-debit-card/reward-points-value-proposition\",\"quote\":\"Rewards points are not applicable ... Cash at POS ... any other outlet apart from mentioned above ... Jewelry & Business Services ... ATM cash withdrawal.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rewards-debit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-rewards-debit-card-claim-29"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/debit-cards/rewards-debit-card\"",
+      "quotation": "Official product page: Rewards Debit Card | HDFC Bank",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-2",
+      "paths": [
+        "identity.linked_account_required"
+      ],
+      "topic": "identity.linked_account_required",
+      "reported_value_json": "true",
+      "quotation": "Only HDFC Bank customers who open a Senior Citizen Savings Account are eligible ... card issued on Account Opening ... sole discretion of the bank. Rewards Debit Card is not issued to Speciale Sr Citizen A/C.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-3",
+      "paths": [
+        "identity.linked_account_names"
+      ],
+      "topic": "identity.linked_account_names",
+      "reported_value_json": "[\"Senior Citizen Savings Account\"]",
+      "quotation": "Only HDFC Bank customers who open a Senior Citizen Savings Account are eligible ... card issued on Account Opening ... sole discretion of the bank. Rewards Debit Card is not issued to Speciale Sr Citizen A/C.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-4",
+      "paths": [
+        "eligibility_and_application.existing_card_rules"
+      ],
+      "topic": "eligibility_and_application.existing_card_rules",
+      "reported_value_json": "\"Issued at Senior Citizen Savings Account opening at bank discretion; joint holders must independently meet senior-citizen age criteria in bank records. Not issued for Speciale Senior Citizen accounts.\"",
+      "quotation": "Only HDFC Bank customers who open a Senior Citizen Savings Account are eligible ... card issued on Account Opening ... sole discretion of the bank. Rewards Debit Card is not issued to Speciale Sr Citizen A/C.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-5",
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_atm_limit_inr",
+      "reported_value_json": "50000",
+      "quotation": "Daily Domestic ATM withdrawal limit of ₹50,000. Daily Domestic Shopping limits of ₹3.5 lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-6",
+      "paths": [
+        "limits_and_non_credit_fields.daily_pos_limit_inr"
+      ],
+      "topic": "limits_and_non_credit_fields.daily_pos_limit_inr",
+      "reported_value_json": "350000",
+      "quotation": "Daily Domestic ATM withdrawal limit of ₹50,000. Daily Domestic Shopping limits of ₹3.5 lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-7",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"cashback points\"",
+      "quotation": "5% savings ... partner merchants ... up to 2000 Reward points per month. Minimum transaction amount should be greater than ₹100. Product feature CashBack points valid ... 12 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-8",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "12",
+      "quotation": "5% savings ... partner merchants ... up to 2000 Reward points per month. Minimum transaction amount should be greater than ₹100. Product feature CashBack points valid ... 12 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-9",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"5% savings at named merchant partners only, transaction greater than INR100; maximum 2000 cashback points/month at account level across Rewards Debit Cards.\"",
+      "quotation": "5% savings ... partner merchants ... up to 2000 Reward points per month. Minimum transaction amount should be greater than ₹100. Product feature CashBack points valid ... 12 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-10",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Eligible partners: SmartBuy, Apollo Pharmacy, IRCTC, PayZapp other than wallet load, Snapdeal, BPCL on HDFC terminals, Smart Bazaar. Eligibility depends on merchant-supplied terminal IDs; missing TID does not qualify.\"]",
+      "quotation": "Eligible partners: SmartBuy, Apollo Pharmacy, IRCTC, PayZapp other than wallet load, Snapdeal, BPCL on HDFC terminals, Smart Bazaar. Eligibility depends on merchant-supplied terminal IDs; missing TID does not qualify.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-11",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"value_per_point_inr\":null,\"min_points\":250,\"fee_inr\":null,\"method\":\"NetBanking cashback redemption\",\"notes\":\"Minimum 250 points; no maximum cap subject to available points. Product points expire in 12 months; promotional cashback expires in 3 months; no redemption after account closure.\"}]",
+      "quotation": "CashBack points ... minimum 250 points to redeem ... no maximum capping ... promotional CashBack points ... validity of 3 months ... not eligible ... on account closure.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-12",
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "lounge_access.domestic_airport.enabled",
+      "reported_value_json": "false",
+      "quotation": "No, lounge access is not available with the Rewards Debit Card. Rewards Debit Card is enabled for Contactless Payments.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-13",
+      "paths": [
+        "lounge_access.international_airport.enabled"
+      ],
+      "topic": "lounge_access.international_airport.enabled",
+      "reported_value_json": "false",
+      "quotation": "No, lounge access is not available with the Rewards Debit Card. Rewards Debit Card is enabled for Contactless Payments.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-14",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "No, lounge access is not available with the Rewards Debit Card. Rewards Debit Card is enabled for Contactless Payments.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-15",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Personal Death cover of ₹5 lakh for accident by Air/Road/Rail. International Cover of ₹25 lakh against purchase of ticket on your Debit Card. Debit Card must be used at retail OR online stores at least once every 90 days to keep free Personal Death Insurance active. If two eligible cards on same account, lower insurance amount is paid.\"]",
+      "quotation": "Personal Death cover of ₹5 lakh for accident by Air/Road/Rail. International Cover of ₹25 lakh against purchase of ticket on your Debit Card. Debit Card must be used at retail OR online stores at least once every 90 days to keep free Personal Death Insurance active. If two eligible cards on same account, lower insurance amount is paid.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-16",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fees section: Joining Membership Fee ₹500 + Applicable Taxes; waived while Classic, Preferred or Imperia member; Rewards Debit Card is free only for senior citizen account holders.\"]",
+      "quotation": "Fees section: Joining Membership Fee ₹500 + Applicable Taxes; waived while Classic, Preferred or Imperia member; Rewards Debit Card is free only for senior citizen account holders.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-17",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Replacement/Reissuance Charges for Debit Cards – Rs. 240 + applicable taxes (effective 1st May’26).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-18",
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "fees_and_charges.reissue_damaged_fee_inr",
+      "reported_value_json": "240",
+      "quotation": "Replacement/Reissuance Charges for Debit Cards – Rs. 240 + applicable taxes (effective 1st May’26).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-19",
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "fees_and_charges.forex_markup_pct",
+      "reported_value_json": "3.5",
+      "quotation": "3.5% + applicable taxes on foreign currency transaction carried out on Debit Cards. Preferential cross currency mark-up of 0.99% applicable only on Infiniti Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-20",
+      "paths": [
+        "fees_and_charges.forex_gst_extra"
+      ],
+      "topic": "fees_and_charges.forex_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "3.5% + applicable taxes on foreign currency transaction carried out on Debit Cards. Preferential cross currency mark-up of 0.99% applicable only on Infiniti Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-21",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1",
+      "quotation": "With effect from February 2025, a Markup fee of 1%+taxes will be levied on all transactions carried out in Indian Currency at an international location or at merchants which are located in India but registered overseas through Debit Card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-22",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"For HNW Customers (Classic, Preferred & Imperia), the Debit Card will be free, as long as the customer is part of the respective program. For Corporate Salary customers, the charges will be as per corporate eligibility, as long as the customer is part of the respective corporate.\"]",
+      "quotation": "For HNW Customers (Classic, Preferred & Imperia), the Debit Card will be free, as long as the customer is part of the respective program. For Corporate Salary customers, the charges will be as per corporate eligibility, as long as the customer is part of the respective corporate.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-23",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Charges at International ATMs: Non-managed segment Rs.25 + taxes per balance enquiry and Rs.125 + taxes per cash withdrawal +3.5% cross currency markup; managed segment Rs.15 + taxes per balance enquiry and Rs.110 + taxes per cash withdrawal +3.5% cross currency markup.\"]",
+      "quotation": "Charges at International ATMs: Non-managed segment Rs.25 + taxes per balance enquiry and Rs.125 + taxes per cash withdrawal +3.5% cross currency markup; managed segment Rs.15 + taxes per balance enquiry and Rs.110 + taxes per cash withdrawal +3.5% cross currency markup.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-24",
+      "paths": [
+        "fees_and_charges.railway_ticket_surcharge_rule"
+      ],
+      "topic": "fees_and_charges.railway_ticket_surcharge_rule",
+      "reported_value_json": "\"Railway stations: INR 30 per ticket plus 1.8%; IRCTC: 1.8% of transaction amount.\"",
+      "quotation": "Railway Stations: Flat charge of Rs. 30 per ticket + 1.8% of the transaction amount. IRCTC: Transaction charge of 1.8% of the transaction amount",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-25",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Savings & Salary Account: HDFC Bank ATMs 5 free transactions; other-bank metro ATMs 3, non-metro ATMs 5. Beyond prescribed free limit: cash withdrawal Rs23 plus taxes (effective 1 May 2025); non-financial transaction Rs8.50 plus taxes. Current-account entitlements differ by account variant; do not assume savings allowances.\"]",
+      "quotation": "Savings & Salary Account: HDFC Bank ATMs 5 free transactions; other-bank metro ATMs 3, non-metro ATMs 5. Beyond prescribed free limit: cash withdrawal Rs23 plus taxes (effective 1 May 2025); non-financial transaction Rs8.50 plus taxes. Current-account entitlements differ by account variant; do not assume savings allowances.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-26",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Transactions declined at other bank ATMs anywhere in the world or at a merchant outlet / website outside India due to insufficient funds will be charged at Rs.25 + applicable taxes per transaction.\"]",
+      "quotation": "Transactions declined at other bank ATMs anywhere in the world or at a merchant outlet / website outside India due to insufficient funds will be charged at Rs.25 + applicable taxes per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-27",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Rewards Debit Card: Annual / Renewal Fee / Add-on Card Annual fee (joint accountholders only): Rs500 + applicable taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-28",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Rewards Debit Card ... Rs500 + applicable taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/debit-cards/membership-kit/pdfs/soc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rewards-debit-card-claim-29",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"Cash at POS\",\"Non-partner merchant purchases\",\"Jewellery\",\"Business Services\",\"ATM cash withdrawals\"]",
+      "quotation": "Rewards points are not applicable ... Cash at POS ... any other outlet apart from mentioned above ... Jewelry & Business Services ... ATM cash withdrawal.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/debit-cards/services/rewards-debit-card/reward-points-value-proposition",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rewards-debit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    }
+  ]
+}

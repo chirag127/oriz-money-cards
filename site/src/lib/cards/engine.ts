@@ -1,6 +1,7 @@
 // Deterministic card math. No AI: every number shown in the tools comes from here.
 import { GST_RATE, inr, pct, round2 } from './format.ts';
 import { type CardDoc, type IndexCard, SPEND_CATEGORIES, type SpendCategory } from './types.ts';
+import { evaluateCard } from './valuation.ts';
 
 export type SpendProfile = Partial<Record<SpendCategory, number>>;
 
@@ -17,34 +18,69 @@ export const CATEGORY_LABEL: Record<SpendCategory, string> = {
 
 /** Slim index row for one full card (written to public/data/index.json at build time). */
 export function toIndexCard(card: CardDoc): IndexCard {
+  const detail = card.detail;
   const rates: Partial<Record<SpendCategory, number>> = {};
-  for (const r of card.rewards.rates) {
-    if (r.pct === null) continue;
-    rates[r.category] = Math.max(rates[r.category] ?? 0, r.pct);
+  if (detail) {
+    // The slim index cannot express merchant restrictions, caps or conditional earn rules.
+    // Only directly comparable, unqualified category rates belong in its flat rate table.
+    for (const category of ['online', 'dining', 'travel', 'fuel', 'utilities'] as const) {
+      const rate = detail.category_rates[category];
+      if (rate.reward_pct !== null && rate.monthly_cap_inr === null && !rate.notes?.trim()) {
+        rates[category] = rate.reward_pct;
+      }
+    }
+  } else {
+    for (const r of card.rewards.rates) {
+      if (r.pct === null) continue;
+      rates[r.category] = Math.max(rates[r.category] ?? 0, r.pct);
+    }
   }
+  const lounge = detail ? [
+    detail.lounge_access.domestic_airport,
+    detail.lounge_access.international_airport,
+    detail.lounge_access.railway,
+  ].map((access): number | null => {
+    if (access.enabled === false) return 0;
+    if (access.enabled !== true || (access.spend_condition_inr !== null && access.spend_condition_inr > 0)) return null;
+    if ('visits_unlimited' in access && access.visits_unlimited === true) return -1;
+    if (access.visits_count === null) return null;
+    // Do not turn an unknown or nonannual period into an annual visit allowance.
+    const period = (access.period ?? '').trim().toLowerCase().replace(/[_-]+/g, ' ');
+    if (!/^(annual|annually|year|yearly|per year|calendar year|membership year|anniversary year|12 months|365 days)$/.test(period)) return null;
+    return access.visits_count;
+  }) : null;
   return {
     id: card.id,
     name: card.name,
     issuerId: card.issuerId,
     issuerName: card.issuerName,
     type: card.type,
-    networks: card.networks,
+    networks: detail ? detail.identity.network : card.networks,
     status: card.status,
     confidence: card.confidence,
-    joiningInr: card.fees.joiningInr,
-    annualInr: card.fees.annualInr,
-    waiverSpendInr: card.fees.waiverSpendInr,
-    forexPct: card.fees.forexPct,
-    interestMonthlyPct: card.interest.monthlyPct,
-    basePct: card.rewards.basePct,
+    joiningInr: detail ? detail.fees_and_charges.joining_fee_inr : card.fees.joiningInr,
+    annualInr: detail ? detail.fees_and_charges.annual_fee_inr : card.fees.annualInr,
+    waiverSpendInr: detail ? detail.fees_and_charges.annual_fee_waiver_spend_inr : card.fees.waiverSpendInr,
+    forexPct: detail ? detail.fees_and_charges.forex_markup_pct : card.fees.forexPct,
+    interestMonthlyPct: detail ? detail.fees_and_charges.interest_rate_monthly_pct : card.interest.monthlyPct,
+    basePct: detail ? detail.rewards.base_reward_pct : card.rewards.basePct,
     rates,
-    pointValueInr: card.rewards.pointValueInr,
-    rewardCurrency: card.rewards.currency,
-    loungeDomestic: card.lounge.domestic,
-    loungeInternational: card.lounge.international,
-    loungeRailway: card.lounge.railway,
-    upi: card.features.upi,
-    minIncomeInr: card.eligibility.minIncomeInr,
+    pointValueInr: detail ? detail.rewards.best_redemption_value_inr : card.rewards.pointValueInr,
+    rewardCurrency: detail ? detail.rewards.unit_name : card.rewards.currency,
+    loungeDomestic: lounge ? lounge[0] ?? null : card.lounge.domestic,
+    loungeInternational: lounge ? lounge[1] ?? null : card.lounge.international,
+    loungeRailway: lounge ? lounge[2] ?? null : card.lounge.railway,
+    upi: detail ? detail.identity.is_upi_enabled : card.features.upi,
+    // A salaried-only threshold cannot describe all applicants in this generic index field.
+    minIncomeInr: detail
+      ? detail.eligibility_and_application.min_income_salaried_annual_inr === detail.eligibility_and_application.min_income_self_employed_itr_inr
+        ? detail.eligibility_and_application.min_income_salaried_annual_inr
+        : null
+      : card.eligibility.minIncomeInr,
+    category21: card.detail?.identity.category_21 ?? null,
+    isLtf: card.detail?.identity.is_ltf ?? null,
+    valuationBase: card.detail ? evaluateCard(card.detail, { scenario: 'base_case', mode: 'use' }).net : null,
+    resaleBase: card.detail ? evaluateCard(card.detail, { scenario: 'base_case', mode: 'resale' }).netResale : null,
   };
 }
 
@@ -436,26 +472,34 @@ export function compareRows(cards: readonly IndexCard[]): CompareRow[] {
   ];
 }
 
-/** Template summary of a comparison, built from the rows only. */
+/** Observed numeric differences only; row counts do not determine an overall winner. */
 export function compareSummary(cards: readonly IndexCard[]): string {
   if (cards.length < 2) return '';
-  const rows = compareRows(cards);
-  const wins = cards.map(() => 0);
   const notes: string[] = [];
-  for (const row of rows) {
-    const best = bestColumns(row);
-    if (best.length !== 1) continue;
-    const i = best[0] as number;
-    wins[i] = (wins[i] ?? 0) + 1;
-    if (
-      ['Annual fee (before GST)', 'Forex markup', 'Base reward rate', 'Domestic lounge visits'].includes(
-        row.label,
-      )
-    ) {
-      notes.push(`${cards[i]?.name} has the best ${row.label.toLowerCase()}`);
+  let comparableRows = 0;
+  let hasUnknown = false;
+  for (const row of compareRows(cards)) {
+    if (!row.better) continue;
+    let known = 0;
+    for (const value of row.values) {
+      if (typeof value === 'number') known += 1;
+      else hasUnknown = true;
     }
+    if (known < 2) continue;
+    comparableRows += 1;
+    const best = bestColumns(row);
+    if (best.length === 0) continue;
+    const names = best.map((i) => cards[i]?.name).join(' and ');
+    const direction = row.better === 'lower' ? 'lowest' : 'highest';
+    const label = row.label.charAt(0).toLowerCase() + row.label.slice(1);
+    notes.push(
+      `${names} ${best.length === 1 ? 'has' : 'share'} the ${direction} ${label} among cards with known values`,
+    );
   }
-  const lead = wins.indexOf(Math.max(...wins));
-  const head = `${cards[lead]?.name} is ahead on ${wins[lead]} of the compared rows where a clear best exists.`;
-  return notes.length > 0 ? `${head} ${notes.join('; ')}.` : head;
+  const summary = notes.length > 0
+    ? `${notes.join('; ')}. These row-level differences do not identify an overall winner.`
+    : comparableRows > 0
+      ? 'No clear differences in the known comparable values.'
+      : 'Not enough known comparable values to identify differences.';
+  return hasUnknown ? `${summary} Unknown values do not establish equivalence.` : summary;
 }

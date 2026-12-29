@@ -177,12 +177,100 @@ describe('lounge and compare', () => {
     expect(tie && bestColumns(tie)).toEqual([]);
   });
 
-  it('compareSummary names the card ahead on most rows', () => {
+  const unknownValues: Partial<IndexCard> = {
+    joiningInr: null,
+    annualInr: null,
+    waiverSpendInr: null,
+    forexPct: null,
+    interestMonthlyPct: null,
+    basePct: null,
+    rates: {},
+    loungeDomestic: null,
+    loungeInternational: null,
+    loungeRailway: null,
+    minIncomeInr: null,
+  };
+
+  it('compareSummary describes known row differences without choosing an overall winner', () => {
     const s = compareSummary([
       card({ id: 'a', name: 'Alpha', annualInr: 0, basePct: 2 }),
       card({ id: 'b', name: 'Beta', annualInr: 1000, basePct: 1 }),
     ]);
-    expect(s).toContain('Alpha is ahead');
-    expect(s).toContain('Alpha has the best annual fee');
+    expect(s).toContain('Alpha has the lowest annual fee (before GST) among cards with known values');
+    expect(s).toContain('Alpha has the highest base reward rate among cards with known values');
+    expect(s).toContain('do not identify an overall winner');
+    expect(s).not.toMatch(/is ahead|wins/);
+  });
+
+  it('compareSummary leaves fewer than two cards without a comparison', () => {
+    expect(compareSummary([])).toBe('');
+    expect(compareSummary([card()])).toBe('');
+  });
+
+  it('compareSummary does not select the first card when known values are equal', () => {
+    const s = compareSummary([
+      card({ id: 'a', name: 'Alpha' }),
+      card({ id: 'b', name: 'Beta' }),
+    ]);
+    expect(s).toBe('No clear differences in the known comparable values. Unknown values do not establish equivalence.');
+  });
+
+  it('compareSummary reports both sides of tied row counts', () => {
+    const s = compareSummary([
+      card({ id: 'a', name: 'Alpha', annualInr: 0, basePct: 1 }),
+      card({ id: 'b', name: 'Beta', annualInr: 1000, basePct: 2 }),
+    ]);
+    expect(s).toContain('Alpha has the lowest annual fee');
+    expect(s).toContain('Beta has the highest base reward rate');
+    expect(s).toContain('do not identify an overall winner');
+    expect(s).not.toMatch(/is ahead|wins/);
+  });
+
+  it('compareSummary distinguishes missing comparable data from equal known values', () => {
+    const s = compareSummary([
+      card({ ...unknownValues, id: 'a', name: 'Alpha' }),
+      card({ ...unknownValues, id: 'b', name: 'Beta' }),
+    ]);
+    expect(s).toBe('Not enough known comparable values to identify differences. Unknown values do not establish equivalence.');
+  });
+
+  it('compareSummary does not compare a known zero with an unknown value', () => {
+    const s = compareSummary([
+      card({ ...unknownValues, id: 'a', name: 'Alpha', annualInr: 0 }),
+      card({ ...unknownValues, id: 'b', name: 'Beta' }),
+    ]);
+    expect(s).toBe('Not enough known comparable values to identify differences. Unknown values do not establish equivalence.');
+  });
+
+  it('compareSummary limits a partial comparison to cards with known values', () => {
+    const s = compareSummary([
+      card({ ...unknownValues, id: 'a', name: 'Alpha', annualInr: 0 }),
+      card({ ...unknownValues, id: 'b', name: 'Beta', annualInr: 1000 }),
+      card({ ...unknownValues, id: 'c', name: 'Gamma' }),
+    ]);
+    expect(s).toContain('Alpha has the lowest annual fee (before GST) among cards with known values');
+    expect(s).toContain('Unknown values do not establish equivalence');
+    expect(s).not.toContain('Gamma');
+    expect(s).not.toMatch(/is ahead|wins/);
+  });
+
+  it('compareSummary reports a shared row minimum without picking the first card', () => {
+    const s = compareSummary([
+      card({ ...unknownValues, id: 'a', name: 'Alpha', annualInr: 0 }),
+      card({ ...unknownValues, id: 'b', name: 'Beta', annualInr: 0 }),
+      card({ ...unknownValues, id: 'c', name: 'Gamma', annualInr: 1000 }),
+    ]);
+    expect(s).toContain('Alpha and Beta share the lowest annual fee (before GST) among cards with known values');
+    expect(s).toContain('do not identify an overall winner');
+    expect(s).not.toMatch(/is ahead|wins/);
+  });
+
+  it('compareSummary reports differences outside the headline fee and reward rows', () => {
+    const s = compareSummary([
+      card({ ...unknownValues, id: 'a', name: 'Alpha', joiningInr: 0 }),
+      card({ ...unknownValues, id: 'b', name: 'Beta', joiningInr: 500 }),
+    ]);
+    expect(s).toContain('Alpha has the lowest joining fee (before GST) among cards with known values');
+    expect(s).not.toContain('No clear differences');
   });
 });

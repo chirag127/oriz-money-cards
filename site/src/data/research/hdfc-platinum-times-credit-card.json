@@ -1,0 +1,2618 @@
+{
+  "cardId": "hdfc-platinum-times-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "title": "Times Platinum Credit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+      "title": "Platinum Times Credit Card Fees & Charges"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "title": "Platinum Times Credit Card Eligibility Requirement"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "title": "HDFC Bank Platinum Times Credit Card – Frequently Asked Questions — published 12 March 2024"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "title": "Updates on Your Credit Card Rewards, Fees & Charges — effective 15 May 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-1",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "Times Platinum Credit Card",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-2",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; Updated on 21th December’26",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.card_type",
+      "value": "credit",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-3",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "We currently are not accepting new applications for Times Platinum Credit Card. However, existing Times Platinum Credit Card holders will continue to enjoy the features/benefits on the card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.status",
+      "value": "closed_to_new_applications",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-4",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "We currently are not accepting new applications for Times Platinum Credit Card. However, existing Times Platinum Credit Card holders will continue to enjoy the features/benefits on the card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.existing_card_rules",
+      "value": "New applications not accepted; existing holders continue benefits.",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-5",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "We currently are not accepting new applications for Times Platinum Credit Card. However, existing Times Platinum Credit Card holders will continue to enjoy the features/benefits on the card.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 1000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-6",
+      "document_id": "hdfc-platinum-times-credit-card-doc-2",
+      "quotation": "Joining/renewal membership fees: ₹1,000 plus applicable taxes",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 1000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-7",
+      "document_id": "hdfc-platinum-times-credit-card-doc-2",
+      "quotation": "Joining/renewal membership fees: ₹1,000 plus applicable taxes",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-8",
+      "document_id": "hdfc-platinum-times-credit-card-doc-2",
+      "quotation": "Joining/renewal membership fees: ₹1,000 plus applicable taxes",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-9",
+      "document_id": "hdfc-platinum-times-credit-card-doc-2",
+      "quotation": "Joining/renewal membership fees: ₹1,000 plus applicable taxes",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 250000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-10",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "Spend ₹2.5 lakh in a year and get a waiver of the renewal membership fee.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "Year before renewal",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-11",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "Spend ₹2.5 lakh in a year and get a waiver of the renewal membership fee.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_points",
+      "value": 3,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-12",
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "quotation": "From 15th May 2026 ... Times Platinum 3 200",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_spend_unit_inr",
+      "value": 200,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-13",
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "quotation": "From 15th May 2026 ... Times Platinum 3 200",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "3 Reward Points per ₹200 of eligible spend, effective 15 May 2026.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-14",
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "quotation": "From 15th May 2026 ... Times Platinum 3 200",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "points",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-15",
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "quotation": "From 15th May 2026 ... Times Platinum 3 200",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Reward Points",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-16",
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "quotation": "From 15th May 2026 ... Times Platinum 3 200",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 24,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-17",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "Reward Points will remain valid for 2 years from the date of earning.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-18",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "All other variants | 3.75% | 45.0%; interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_apr_pct",
+      "value": 45,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-19",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "All other variants | 3.75% | 45.0%; interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-20",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "All other variants | 3.75% | 45.0%; interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-21",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "All other variants | 3.75% | 45.0%; interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-22",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "All other variants | 3.75% | 45.0%; interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-23",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-24",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-25",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "With effect from 15th May 2026, a Markup fee of 1.75% ... Indian Currency at an international location or ... India but registered overseas. Reissue charges ... ₹199 for non-metal cards",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-26",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "With effect from 15th May 2026, a Markup fee of 1.75% ... Indian Currency at an international location or ... India but registered overseas. Reissue charges ... ₹199 for non-metal cards",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.reissue_damaged_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-27",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "quotation": "With effect from 15th May 2026, a Markup fee of 1.75% ... Indian Currency at an international location or ... India but registered overseas. Reissue charges ... ₹199 for non-metal cards",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-28",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "value": 400,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "value": 5000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-30",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.movies.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-32",
+      "document_id": "hdfc-platinum-times-credit-card-doc-4",
+      "quotation": "50% on actual movie ticket price (excluding convenience fee) ... maximum of 4 discounted tickets per card per month ... maximum discount of Rs600 ... per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.movies.platform",
+      "value": "BookMyShow",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-33",
+      "document_id": "hdfc-platinum-times-credit-card-doc-4",
+      "quotation": "50% on actual movie ticket price (excluding convenience fee) ... maximum of 4 discounted tickets per card per month ... maximum discount of Rs600 ... per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.movies.offer_type",
+      "value": "50% ticket discount excluding convenience fee; maximum 4 discounted tickets per card per month",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-34",
+      "document_id": "hdfc-platinum-times-credit-card-doc-4",
+      "quotation": "50% on actual movie ticket price (excluding convenience fee) ... maximum of 4 discounted tickets per card per month ... maximum discount of Rs600 ... per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lifestyle_and_perks.movies.max_discount_inr",
+      "value": 600,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-35",
+      "document_id": "hdfc-platinum-times-credit-card-doc-4",
+      "quotation": "50% on actual movie ticket price (excluding convenience fee) ... maximum of 4 discounted tickets per card per month ... maximum discount of Rs600 ... per transaction.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_salaried",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-37",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_salaried",
+      "value": 60,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-38",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_self_employed",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-39",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_self_employed",
+      "value": 65,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-40",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "value": 35000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-41",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.income_disclosed",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-42",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.indian_citizen_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-43",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.employment_types",
+      "value": [
+        "Salaried",
+        "Self-employed"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-44",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-46",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "This Card is enabled for contactless payments at retail outlets.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "NetBanking",
+        "MobileBanking",
+        "MyCards",
+        "PayZapp via MyCards",
+        "WhatsApp Banking",
+        "Phone Banking"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-47",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "Credit Card Management & Controls: Netbanking; Mobile Banking; MyCards; PayZapp; WhatsApp Banking; IVR",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Fuel",
+        "EasyEMI",
+        "Wallet loading",
+        "Rent",
+        "Government-related transactions",
+        "Online skill-based gaming",
+        "Education payments through third-party apps",
+        "Retail purchases converted to SmartEMI"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "evidence_id": "hdfc-platinum-times-credit-card-claim-48",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "quotation": "EasyEMI and e-wallet loading transactions will not accumulate Reward Points. Reward Points accrued will be reversed if a retail transaction is converted into SmartEMI. Rewards Points will not be accrued for fuel transactions.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "title": "Times Platinum Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-times-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+      "title": "Platinum Times Credit Card Fees & Charges",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "title": "Platinum Times Credit Card Eligibility Requirement",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-times-credit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "title": "HDFC Bank Platinum Times Credit Card – Frequently Asked Questions — published 12 March 2024",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "title": "Updates on Your Credit Card Rewards, Fees & Charges — effective 15 May 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "fees_and_charges.dcc_markup_pct",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product page https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card retains3RP/₹150 and historical1% DCC; product-linked May2026 notice https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf explicitly changes base earning to3RP/₹200 and DCC to1.75%; current values used.",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-1",
+        "hdfc-platinum-times-credit-card-doc-6"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product page insurance reward cap2000/day is superseded by current MITC https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf cap2000/month. Historical rent rule from second transaction is superseded by current MITC1% on applicable rent transactions.",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-5"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct",
+        "fees_and_charges.fuel_surcharge_threshold_inr",
+        "fees_and_charges.fuel_surcharge_waiver_pct",
+        "fees_and_charges.fuel_surcharge_min_txn_inr",
+        "fees_and_charges.fuel_surcharge_max_txn_inr",
+        "fees_and_charges.fuel_surcharge_monthly_cap_inr",
+        "fees_and_charges.fuel_waiver_networks",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Fuel cap cycle/month wording differs within product page; no calendar-month cap value normalized.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Eligibility page still invites applications but main product page explicitly says no new applications; status follows main page.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Current per-point cashback/airmile/voucher redemption value and minimum redemption threshold not safely established; no estimated reward percentage assigned.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Dining accelerator page still states10RP/₹150 on weekday restaurant MCC; May2026 notice revises earning denomination to₹200 but only explicitly tabulates base rate. Current accelerated rate not normalized pending unambiguous terms.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.renewal_benefit_value_inr",
+        "fees_and_charges.renewal_benefit_description",
+        "benefits_catalog",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "lifestyle_and_perks.movies.max_discount_inr",
+        "lifestyle_and_perks.movies.uses_per_month",
+        "lifestyle_and_perks.movies.min_tickets",
+        "lifestyle_and_perks.movies.spend_condition_inr",
+        "lifestyle_and_perks.movies.platform",
+        "lifestyle_and_perks.movies.offer_type",
+        "lifestyle_and_perks.movies.spend_condition_period",
+        "lifestyle_and_perks.movies.enabled",
+        "lifestyle_and_perks.dining.discount_pct",
+        "lifestyle_and_perks.dining.monthly_cap_inr",
+        "lifestyle_and_perks.dining.min_bill_inr",
+        "lifestyle_and_perks.dining.program",
+        "lifestyle_and_perks.dining.notes",
+        "lifestyle_and_perks.dining.enabled",
+        "lifestyle_and_perks.rupay_select_and_wellness.spa_sessions",
+        "lifestyle_and_perks.rupay_select_and_wellness.gym_membership",
+        "lifestyle_and_perks.rupay_select_and_wellness.health_checkup",
+        "lifestyle_and_perks.rupay_select_and_wellness.pharmacy_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_memberships",
+        "lifestyle_and_perks.rupay_select_and_wellness.cab_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.concierge_24x7",
+        "lifestyle_and_perks.rupay_select_and_wellness.airport_meet_and_greet",
+        "lifestyle_and_perks.rupay_select_and_wellness.roadside_assistance",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_membership_names",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No lounge entitlement, insurance amount, add-on count, partner membership market price or resale permission established. Times Prime and EazyDiner benefits come from linked FAQ published12March2024; recurring availability at check date not independently confirmed.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Self-employed published income is annual income, not expressly ITR; no schema ITR value inferred.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "eligibility_and_application.existing_card_rules"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.existing_card_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.existing_card_rules\",\"value\":\"New applications not accepted; existing holders continue benefits.\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card\",\"quote\":\"We currently are not accepting new applications for Times Platinum Credit Card. However, existing Times Platinum Credit Card holders will continue to enjoy the features/benefits on the card.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-5"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_points",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_points\",\"value\":3,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf\",\"quote\":\"From 15th May 2026 ... Times Platinum 3 200\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-12"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_spend_unit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_spend_unit_inr\",\"value\":200,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf\",\"quote\":\"From 15th May 2026 ... Times Platinum 3 200\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-13"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"3 Reward Points per ₹200 of eligible spend, effective 15 May 2026.\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf\",\"quote\":\"From 15th May 2026 ... Times Platinum 3 200\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-14"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"points\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf\",\"quote\":\"From 15th May 2026 ... Times Platinum 3 200\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"Reward Points\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf\",\"quote\":\"From 15th May 2026 ... Times Platinum 3 200\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-16"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":24,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card\",\"quote\":\"Reward Points will remain valid for 2 years from the date of earning.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-17"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.dcc_markup_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.dcc_markup_pct\",\"value\":1.75,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"With effect from 15th May 2026, a Markup fee of 1.75% ... Indian Currency at an international location or ... India but registered overseas. Reissue charges ... ₹199 for non-metal cards\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-25"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.fuel_surcharge_waiver_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.fuel_surcharge_waiver_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.fuel_surcharge_waiver_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card\",\"quote\":\"1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.fuel_surcharge_min_txn_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.fuel_surcharge_min_txn_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.fuel_surcharge_min_txn_inr\",\"value\":400,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card\",\"quote\":\"1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-29"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.fuel_surcharge_max_txn_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.fuel_surcharge_max_txn_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.fuel_surcharge_max_txn_inr\",\"value\":5000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card\",\"quote\":\"1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-30"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[[\"Fuel surcharge waiver cap is ₹500 per cycle in Banking Benefits; Other Perks says per month. Do not treat calendar month and statement cycle as equivalent.\"]],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card\",\"quote\":\"1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle; Other Perks: Maximum waiver of ₹500 per month\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-31"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[[\"BookMyShow discounted tickets subject to daily quota, refreshed midnight; availability can fail even if holder qualifies. Four-ticket cap is not four bookings. ₹50 food/beverage discount once per user.\",\"Times Prime annual membership requires one transaction per calendar quarter; communication within 30 days of qualification and claim within 90 days; annual term starts on claim. One membership per bank-registered mobile number. LTF cards eligible only first year and only if issued after July 2022.\",\"EazyDiner PayEazy offer: 15% instant discount up to ₹1,500, India customers, PayEazy-enabled restaurant, offer/coupon HDFC1500 selected. Source published 12 March 2024 has no current expiry stated; not assigned as guaranteed recurring 2026 benefit.\"]],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf\",\"quote\":\"There is a daily quota / limit ... daily quota gets refreshed at midnight ... maximum of 4 discounted tickets ... annual membership ... completing1 transactions in a calendar quarter ... SMS/Email within30 days ... claim ... within90 days ... Life Time Free Card from2nd year onwards ... 15% instant discount up to ₹1500 ... HDFC1500\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-36"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_salaried\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility\",\"quote\":\"Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-37"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_salaried\",\"value\":60,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility\",\"quote\":\"Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-38"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_self_employed\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility\",\"quote\":\"Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-39"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_self_employed\",\"value\":65,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility\",\"quote\":\"Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-40"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_income_salaried_monthly_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_income_salaried_monthly_inr\",\"value\":35000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility\",\"quote\":\"Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-41"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.income_disclosed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.income_disclosed\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility\",\"quote\":\"Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-42"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.indian_citizen_only",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.indian_citizen_only\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility\",\"quote\":\"Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-43"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.employment_types",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.employment_types\",\"value\":[\"Salaried\",\"Self-employed\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility\",\"quote\":\"Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-44"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Historical or expired wording is retained as provenance, not a current field. Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[[\"Published historical eligibility: self-employed annual income ≥₹6 lakh, not explicitly ITR. This does not reopen applications; current product page says closed to new applications.\"]],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility\",\"quote\":\"Self-employed Indian citizen ... Income: Annual Income should be ₹6 lakh and above.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-45"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"Fuel\",\"EasyEMI\",\"Wallet loading\",\"Rent\",\"Government-related transactions\",\"Online skill-based gaming\",\"Education payments through third-party apps\",\"Retail purchases converted to SmartEMI\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card\",\"quote\":\"EasyEMI and e-wallet loading transactions will not accumulate Reward Points. Reward Points accrued will be reversed if a retail transaction is converted into SmartEMI. Rewards Points will not be accrued for fuel transactions.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-48"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[[\"Rent, government transactions, online skill-based gaming and third-party education payments do not earn points; insurance capped 2,000 per month, groceries 1,000 per month, utility/telecom each 2,000 per calendar month.\",\"No-use for more than365 days nullifies points. Catalogue redemption costs₹99+GST per request; cashback redemption costs₹50+GST if supported. Cashback cannot substitute payment of last statement.\"]],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Rent payments will not earn Reward Points/CashPoints on all the cards ... Government related transactions will not earn ... Online Skill-Based gaming transactions will not earn ... Education payments made through third-party apps ... will not earn ... insurance ...2000 per month ... grocery ...1000 reward points for the rest ... Utility ...2000 ... Telecom ...2000 ... more than365 days ... nullified ... processing fee Rs99+GST ... Cashback Redemption ... Rs50+GST\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-platinum-times-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-platinum-times-credit-card-claim-49"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card\"",
+      "quotation": "Times Platinum Credit Card",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-2",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; Updated on 21th December’26",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-3",
+      "paths": [
+        "identity.card_type"
+      ],
+      "topic": "identity.card_type",
+      "reported_value_json": "\"credit\"",
+      "quotation": "We currently are not accepting new applications for Times Platinum Credit Card. However, existing Times Platinum Credit Card holders will continue to enjoy the features/benefits on the card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-4",
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "identity.status",
+      "reported_value_json": "\"closed_to_new_applications\"",
+      "quotation": "We currently are not accepting new applications for Times Platinum Credit Card. However, existing Times Platinum Credit Card holders will continue to enjoy the features/benefits on the card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-5",
+      "paths": [
+        "eligibility_and_application.existing_card_rules"
+      ],
+      "topic": "eligibility_and_application.existing_card_rules",
+      "reported_value_json": "\"New applications not accepted; existing holders continue benefits.\"",
+      "quotation": "We currently are not accepting new applications for Times Platinum Credit Card. However, existing Times Platinum Credit Card holders will continue to enjoy the features/benefits on the card.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-6",
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_inr",
+      "reported_value_json": "1000",
+      "quotation": "Joining/renewal membership fees: ₹1,000 plus applicable taxes",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-7",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "1000",
+      "quotation": "Joining/renewal membership fees: ₹1,000 plus applicable taxes",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-8",
+      "paths": [
+        "fees_and_charges.joining_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.joining_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Joining/renewal membership fees: ₹1,000 plus applicable taxes",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-9",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Joining/renewal membership fees: ₹1,000 plus applicable taxes",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-10",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "reported_value_json": "250000",
+      "quotation": "Spend ₹2.5 lakh in a year and get a waiver of the renewal membership fee.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-11",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_period",
+      "reported_value_json": "\"Year before renewal\"",
+      "quotation": "Spend ₹2.5 lakh in a year and get a waiver of the renewal membership fee.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-12",
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "rewards.base_earn_points",
+      "reported_value_json": "3",
+      "quotation": "From 15th May 2026 ... Times Platinum 3 200",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-13",
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "rewards.base_earn_spend_unit_inr",
+      "reported_value_json": "200",
+      "quotation": "From 15th May 2026 ... Times Platinum 3 200",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-14",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"3 Reward Points per ₹200 of eligible spend, effective 15 May 2026.\"",
+      "quotation": "From 15th May 2026 ... Times Platinum 3 200",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-15",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"points\"",
+      "quotation": "From 15th May 2026 ... Times Platinum 3 200",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-16",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"Reward Points\"",
+      "quotation": "From 15th May 2026 ... Times Platinum 3 200",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-6",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-17",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "24",
+      "quotation": "Reward Points will remain valid for 2 years from the date of earning.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-18",
+      "paths": [
+        "fees_and_charges.interest_rate_monthly_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "All other variants | 3.75% | 45.0%; interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-19",
+      "paths": [
+        "fees_and_charges.interest_rate_apr_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_apr_pct",
+      "reported_value_json": "45",
+      "quotation": "All other variants | 3.75% | 45.0%; interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-20",
+      "paths": [
+        "fees_and_charges.cash_advance_interest_monthly_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "All other variants | 3.75% | 45.0%; interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-21",
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_min_days",
+      "reported_value_json": "20",
+      "quotation": "All other variants | 3.75% | 45.0%; interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-22",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "All other variants | 3.75% | 45.0%; interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-23",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-24",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-25",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1.75",
+      "quotation": "With effect from 15th May 2026, a Markup fee of 1.75% ... Indian Currency at an international location or ... India but registered overseas. Reissue charges ... ₹199 for non-metal cards",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-26",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "199",
+      "quotation": "With effect from 15th May 2026, a Markup fee of 1.75% ... Indian Currency at an international location or ... India but registered overseas. Reissue charges ... ₹199 for non-metal cards",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-27",
+      "paths": [
+        "fees_and_charges.reissue_damaged_fee_inr"
+      ],
+      "topic": "fees_and_charges.reissue_damaged_fee_inr",
+      "reported_value_json": "199",
+      "quotation": "With effect from 15th May 2026, a Markup fee of 1.75% ... Indian Currency at an international location or ... India but registered overseas. Reissue charges ... ₹199 for non-metal cards",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-28",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_waiver_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "reported_value_json": "1",
+      "quotation": "1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-29",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_min_txn_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "reported_value_json": "400",
+      "quotation": "1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-30",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_max_txn_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "reported_value_json": "5000",
+      "quotation": "1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-31",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[[\"Fuel surcharge waiver cap is ₹500 per cycle in Banking Benefits; Other Perks says per month. Do not treat calendar month and statement cycle as equivalent.\"]]",
+      "quotation": "1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹500 cashback per cycle; Other Perks: Maximum waiver of ₹500 per month",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-32",
+      "paths": [
+        "lifestyle_and_perks.movies.enabled"
+      ],
+      "topic": "lifestyle_and_perks.movies.enabled",
+      "reported_value_json": "true",
+      "quotation": "50% on actual movie ticket price (excluding convenience fee) ... maximum of 4 discounted tickets per card per month ... maximum discount of Rs600 ... per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-33",
+      "paths": [
+        "lifestyle_and_perks.movies.platform"
+      ],
+      "topic": "lifestyle_and_perks.movies.platform",
+      "reported_value_json": "\"BookMyShow\"",
+      "quotation": "50% on actual movie ticket price (excluding convenience fee) ... maximum of 4 discounted tickets per card per month ... maximum discount of Rs600 ... per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-34",
+      "paths": [
+        "lifestyle_and_perks.movies.offer_type"
+      ],
+      "topic": "lifestyle_and_perks.movies.offer_type",
+      "reported_value_json": "\"50% ticket discount excluding convenience fee; maximum 4 discounted tickets per card per month\"",
+      "quotation": "50% on actual movie ticket price (excluding convenience fee) ... maximum of 4 discounted tickets per card per month ... maximum discount of Rs600 ... per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-35",
+      "paths": [
+        "lifestyle_and_perks.movies.max_discount_inr"
+      ],
+      "topic": "lifestyle_and_perks.movies.max_discount_inr",
+      "reported_value_json": "600",
+      "quotation": "50% on actual movie ticket price (excluding convenience fee) ... maximum of 4 discounted tickets per card per month ... maximum discount of Rs600 ... per transaction.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-36",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[[\"BookMyShow discounted tickets subject to daily quota, refreshed midnight; availability can fail even if holder qualifies. Four-ticket cap is not four bookings. ₹50 food/beverage discount once per user.\",\"Times Prime annual membership requires one transaction per calendar quarter; communication within 30 days of qualification and claim within 90 days; annual term starts on claim. One membership per bank-registered mobile number. LTF cards eligible only first year and only if issued after July 2022.\",\"EazyDiner PayEazy offer: 15% instant discount up to ₹1,500, India customers, PayEazy-enabled restaurant, offer/coupon HDFC1500 selected. Source published 12 March 2024 has no current expiry stated; not assigned as guaranteed recurring 2026 benefit.\"]]",
+      "quotation": "There is a daily quota / limit ... daily quota gets refreshed at midnight ... maximum of 4 discounted tickets ... annual membership ... completing1 transactions in a calendar quarter ... SMS/Email within30 days ... claim ... within90 days ... Life Time Free Card from2nd year onwards ... 15% instant discount up to ₹1500 ... HDFC1500",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/platinum-times-credit-card/hdfc-bank-platinum-times-credit-card-frequently-asked-questions-faqs.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-37",
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "eligibility_and_application.min_age_salaried",
+      "reported_value_json": "21",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-38",
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "eligibility_and_application.max_age_salaried",
+      "reported_value_json": "60",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-39",
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.min_age_self_employed",
+      "reported_value_json": "21",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-40",
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.max_age_self_employed",
+      "reported_value_json": "65",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-41",
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "reported_value_json": "35000",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-42",
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "eligibility_and_application.income_disclosed",
+      "reported_value_json": "true",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-43",
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "eligibility_and_application.indian_citizen_only",
+      "reported_value_json": "true",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-44",
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "eligibility_and_application.employment_types",
+      "reported_value_json": "[\"Salaried\",\"Self-employed\"]",
+      "quotation": "Salaried Indian citizen: Age minimum21 maximum60; Net monthly income ₹35,000 and above. Self-employed Indian citizen: Age minimum21 maximum65; Annual Income ₹6 lakh and above.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-45",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[[\"Published historical eligibility: self-employed annual income ≥₹6 lakh, not explicitly ITR. This does not reopen applications; current product page says closed to new applications.\"]]",
+      "quotation": "Self-employed Indian citizen ... Income: Annual Income should be ₹6 lakh and above.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-3",
+      "status": "superseded",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Historical or expired wording is retained as provenance, not a current field."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-46",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "This Card is enabled for contactless payments at retail outlets.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-47",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"NetBanking\",\"MobileBanking\",\"MyCards\",\"PayZapp via MyCards\",\"WhatsApp Banking\",\"Phone Banking\"]",
+      "quotation": "Credit Card Management & Controls: Netbanking; Mobile Banking; MyCards; PayZapp; WhatsApp Banking; IVR",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-48",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"Fuel\",\"EasyEMI\",\"Wallet loading\",\"Rent\",\"Government-related transactions\",\"Online skill-based gaming\",\"Education payments through third-party apps\",\"Retail purchases converted to SmartEMI\"]",
+      "quotation": "EasyEMI and e-wallet loading transactions will not accumulate Reward Points. Reward Points accrued will be reversed if a retail transaction is converted into SmartEMI. Rewards Points will not be accrued for fuel transactions.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-platinum-times-credit-card-claim-49",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[[\"Rent, government transactions, online skill-based gaming and third-party education payments do not earn points; insurance capped 2,000 per month, groceries 1,000 per month, utility/telecom each 2,000 per calendar month.\",\"No-use for more than365 days nullifies points. Catalogue redemption costs₹99+GST per request; cashback redemption costs₹50+GST if supported. Cashback cannot substitute payment of last statement.\"]]",
+      "quotation": "Rent payments will not earn Reward Points/CashPoints on all the cards ... Government related transactions will not earn ... Online Skill-Based gaming transactions will not earn ... Education payments made through third-party apps ... will not earn ... insurance ...2000 per month ... grocery ...1000 reward points for the rest ... Utility ...2000 ... Telecom ...2000 ... more than365 days ... nullified ... processing fee Rs99+GST ... Cashback Redemption ... Rs50+GST",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-platinum-times-credit-card-doc-5",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+---
+import Crumbs from '@/components/Crumbs.astro';
+import CardsLayout from '@/layouts/CardsLayout.astro';
+import { loadAllCards } from '@/lib/cards/loader';
+import { CATEGORY_21, CATEGORY_21_LABELS } from '@/lib/cards/research';
+import { withBase } from '@/lib/site';
+const all = loadAllCards();
+const counts = new Map<string, number>();
+for (const card of all) {
+  const category = card.detail?.identity.category_21;
+  if (category) counts.set(category, (counts.get(category) ?? 0) + 1);
+}
+const classified = [...counts.values()].reduce((total, count) => total + count, 0);
+---
+<CardsLayout title="Explore 21 Indian card categories | Oriz Cards" description="Explore credit, debit, prepaid, forex and business cards across 21 editorial categories. See classified catalog entries and where research is still missing.">
+  <Crumbs items={[{ label: 'Cards', href: '/' }, { label: 'Categories', href: '/categories/' }]} />
+  <header class="cards-page-header"><p class="cards-eyebrow">Find the right kind of card</p><h1>Different cards.<br />Different jobs.</h1><p>Start with the job you need your card to do. These {CATEGORY_21.length} editorial categories organize the catalog; they are not recommendations, rankings or promises of eligibility.</p></header>
+  <aside class="cards-note mb-6">{classified.toLocaleString('en-IN')} of {all.length.toLocaleString('en-IN')} catalog entries currently have an editorial classification. A category with no entries is a research gap—not proof that no such cards exist. <a class="underline" href={withBase('/methodology/')}>How to read the evidence</a>.</aside>
+  <ul class="cards-grid cards-grid-three">{CATEGORY_21.map((category, index) => <li><a class="cards-directory-link" href={withBase(`/categories/${category}/`)}><div><small>{String(index + 1).padStart(2, '0')}</small><strong>{CATEGORY_21_LABELS[category]}</strong><small>{(counts.get(category) ?? 0).toLocaleString('en-IN')} classified catalog entries</small></div><span aria-hidden="true">→</span></a></li>)}</ul>
+  <section class="cards-section cards-tone-blue rounded-xl border p-5 sm:p-7" aria-labelledby="category-next"><h2 id="category-next" class="text-xl font-semibold">Need a narrower shortlist?</h2><p class="mt-2 text-sm leading-7">The screener keeps the full catalog available, including entries not yet assigned to a category.</p><div class="cards-actions"><a class="cards-button" href={withBase('/finder/')}>Open the card screener</a><a class="cards-button" href={withBase('/banks/')}>Browse by issuer</a></div></section>
+</CardsLayout>

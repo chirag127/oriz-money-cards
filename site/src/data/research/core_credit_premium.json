@@ -1,0 +1,322 @@
+{
+  "cardId": "sbi-card-elite",
+  "category": "core_credit_premium",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
+      "title": "SBI Card official ELITE product JSON"
+    },
+    {
+      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+      "title": "SBI Card Most Important Terms and Conditions"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 4999,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 4999,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 1000000,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "preceding year",
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.gst_rate_pct",
+      "value": 18,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 1.99,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.99,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.forex_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 250,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 600,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "fees_and_charges.missed_mad_extra_penalty_inr",
+      "value": 100,
+      "sourceUrl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "points",
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Reward Points",
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "2 Reward Points per Rs.100 on all other spends except fuel; 5X Reward Points on dining, departmental stores and grocery spends.",
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "rewards.base_earn_points",
+      "value": 2,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "rewards.base_earn_spend_unit_inr",
+      "value": 100,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "rewards.statement_credit_value_inr",
+      "value": 0.25,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "lounge_access.domestic_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "lounge_access.domestic_airport.visits_count",
+      "value": 2,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "lounge_access.domestic_airport.period",
+      "value": "quarter",
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "lounge_access.international_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "lounge_access.international_airport.visits_count",
+      "value": 6,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "lounge_access.international_airport.period",
+      "value": "calendar year; outside India; maximum 2 visits per quarter",
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "lounge_access.international_airport.network_program",
+      "value": "Priority Pass",
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "lounge_access.international_airport.priority_pass_fee_waived",
+      "value": true,
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    },
+    {
+      "path": "benefits_catalog",
+      "value": [
+        {
+          "benefit_id": "elite-welcome-voucher",
+          "benefit_name": "Welcome e-Gift Voucher with issuer-stated face amount Rs.5,000 from listed travel and lifestyle brands",
+          "category": "welcome",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "elite-movies",
+          "benefit_name": "Free movie tickets with issuer-stated value up to Rs.6,000 every year; primary cards only; booking terms apply",
+          "category": "movies",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "elite-international-lounges",
+          "benefit_name": "6 complimentary lounge visits per calendar year outside India through Priority Pass; maximum 2 per quarter",
+          "category": "lounge",
+          "effective_from": null,
+          "quantity_per_year": 6,
+          "unit": "visit",
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "elite-domestic-lounges",
+          "benefit_name": "2 complimentary domestic airport lounge visits every quarter",
+          "category": "lounge",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        },
+        {
+          "benefit_id": "elite-bonus-points",
+          "benefit_name": "10,000 bonus Reward Points at annual spends of Rs.3 lakh and Rs.4 lakh; 15,000 at Rs.5 lakh and Rs.8 lakh",
+          "category": "milestone",
+          "effective_from": null,
+          "quantity_per_year": null,
+          "unit": null,
+          "pricing": {
+            "benefit_cost_inr": null,
+            "spend_required_to_unlock_inr": null,
+            "low_end_value_inr": null,
+            "base_case_value_inr": null,
+            "high_end_value_inr": null,
+            "resale_haircut_pct": null,
+            "resale_low_end_inr": null,
+            "resale_base_case_inr": null,
+            "resale_high_end_inr": null,
+            "is_transferable_or_resellable": null,
+            "liquidity_rating": null,
+            "valuation_confidence": null,
+            "last_price_check_date": null,
+            "valuation_assumption": null
+          }
+        }
+      ],
+      "sourceUrl": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json"
+    }
+  ],
+  "notes": [
+    "Category assignment is editorial, not an issuer statement or eligibility tier. Only the cited evidence fields were checked; all other fields remain unknown. No whole-card verification, confidence upgrade or valuation is claimed.",
+    "Selected the existing SBI Card ELITE ID, whose catalog issuerId is sbi; the original ID and issuer mapping are preserved.",
+    "The official product JSON contains isVisibleOnWebsite=no. Product terms were accessible, but availability for new applications was not established; no active/discontinued status is inferred.",
+    "Lounge spend gates, guest eligibility, movie booking caps and voucher redemption details were not fully researched. The Priority Pass allowance is outside India, maximum two visits per quarter. The product says Priority Pass membership is valid for two years. No income or age thresholds were verified.",
+    "Movie and voucher face amounts are descriptions of issuer offers, not guaranteed savings or resale proceeds. Benefit pricing remains entirely unknown.",
+    "SBI MITC defines Annual Fee as the one-time first-year charge and Renewal Fee as the yearly charge. Its applicable-tax clause explicitly states GST totaling 18%; this is source evidence, not a default. The interest-free period applies only to retail purchases when the previous statement balance was paid in full. The extra Rs.100 penalty starts after missing MAD for two consecutive cycles and continues until MAD is cleared. Cash advances accrue interest from withdrawal; a fee is not an interest-free entitlement.",
+    "The MITC page retains an information-date footer of 22 July 2025 while also displaying later effective-date amendments. CheckedAt is the retrieval date, not an issuer effective date. Personal pricing and current issuance eligibility still require issuer confirmation."
+  ]
+}

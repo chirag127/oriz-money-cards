@@ -1,0 +1,3022 @@
+{
+  "cardId": "hdfc-business-regalia-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "title": "Business Regalia Credit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card/fees-and-charges",
+      "title": "Business Regalia Credit Card Fees and Charges"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/tnc.pdf",
+      "title": "Business Regalia Reward Points Program and Annual Spends Benefit Terms"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "title": "Business Regalia domestic lounge voucher change — 5 January 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "title": "Updates on Credit Card Rewards, Fees & Charges — effective 15 May 2026"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-1",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge equal to charges on revolving credit ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-2",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge equal to charges on revolving credit ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-3",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_apr_pct",
+      "value": 45,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-4",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-5",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-6",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iv): interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-7",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iv): interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-8",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 550,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-9",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-10",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "value": 450,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-11",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-12",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.duplicate_statement_fee_inr",
+      "value": 10,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-13",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.balance_transfer_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-14",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-15",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_joining_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-16",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-17",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.railway_ticket_surcharge_rule",
+      "value": "1% of ticket transaction amount plus GST; refer IRCTC detailed fee structure.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-18",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii): Railway Ticket Purchase Fee: 1% of the transaction amount + GST ... Applicable for all cards other than IRCTC.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.rent_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-19",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-20",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "value": 30000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-21",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-22",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_threshold_inr",
+      "value": 75000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-23",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-24",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_third_party_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-25",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-26",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-27",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-28",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.late_payment_fee_slabs",
+      "value": [
+        {
+          "min_outstanding_inr": 0,
+          "max_outstanding_inr": 100,
+          "fee_inr": 0,
+          "notes": "Excludes GST; outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 101,
+          "max_outstanding_inr": 500,
+          "fee_inr": 100,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 501,
+          "max_outstanding_inr": 1000,
+          "fee_inr": 500,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 1001,
+          "max_outstanding_inr": 5000,
+          "fee_inr": 600,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 5001,
+          "max_outstanding_inr": 10000,
+          "fee_inr": 750,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 10001,
+          "max_outstanding_inr": 25000,
+          "fee_inr": 900,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 25001,
+          "max_outstanding_inr": 50000,
+          "fee_inr": 1100,
+          "notes": "Excludes GST."
+        },
+        {
+          "min_outstanding_inr": 50000,
+          "max_outstanding_inr": null,
+          "fee_inr": 1300,
+          "notes": "Strictly more than ₹50,000; excludes GST."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-31",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(iii) late payment table: ≤₹100 Nil; ₹101–500 ₹100; ₹501–1,000 ₹500; ₹1,001–5,000 ₹600; ₹5,001–10,000 ₹750; ₹10,001–25,000 ₹900; ₹25,001–50,000 ₹1100; more than ₹50,000 ₹1300.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-33",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Document heading: Part I Key Fact Statement cum Most Important Terms & Conditions; updated 21 December 2026.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_fee_waiver_categories",
+      "value": [
+        "Cash on Call",
+        "Balance Transfer",
+        "Cash Withdrawal"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-34",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section A(i) footnote: Exclude transactions-Cash on Call, Balance Transfer, Cash Withdrawal.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.app_channel_controls",
+      "value": [
+        "NetBanking",
+        "HDFC Bank MobileBanking",
+        "MyCards",
+        "PayZapp via MyCards",
+        "WhatsApp Banking",
+        "IVR"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-35",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Credit Card Management & Controls: enable/disable Online, Contactless, International usage and set limits via NetBanking, Mobile Banking, MyCards, PayZapp, WhatsApp Banking or IVR; toll-free numbers 1800 1600 / 1800 2600, overseas 022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.customer_care_phone",
+      "value": "1800 1600 / 1800 2600; overseas +91 22 61606160",
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-36",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Credit Card Management & Controls: enable/disable Online, Contactless, International usage and set limits via NetBanking, Mobile Banking, MyCards, PayZapp, WhatsApp Banking or IVR; toll-free numbers 1800 1600 / 1800 2600, overseas 022-61606160.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.status",
+      "value": "closed_to_new_applications",
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-37",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Sourcing of this Credit Card has been stopped. Existing customers ... continue to enjoy the benefits.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-38",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Sourcing of this Credit Card has been stopped. Existing customers ... continue to enjoy the benefits.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 2500,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-39",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Fees & Charges: Joining/Renewal Membership Fee – ₹2,500 plus Applicable Taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 2500,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-40",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Fees & Charges: Joining/Renewal Membership Fee – ₹2,500 plus Applicable Taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-41",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Fees & Charges: Joining/Renewal Membership Fee – ₹2,500 plus Applicable Taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-42",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Fees & Charges: Joining/Renewal Membership Fee – ₹2,500 plus Applicable Taxes.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 300000,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-43",
+      "document_id": "hdfc-business-regalia-credit-card-doc-2",
+      "quotation": "FAQ: spends of ₹3 Lakh during 1 calendar year, renewal fees for next year ... waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "1 calendar year, per fee-page FAQ; MITC says per annum",
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card/fees-and-charges",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-44",
+      "document_id": "hdfc-business-regalia-credit-card-doc-2",
+      "quotation": "FAQ: spends of ₹3 Lakh during 1 calendar year, renewal fees for next year ... waived.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.forex_markup_pct",
+      "value": 3.5,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-45",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Business Benefits: foreign currency mark-up of 3.5% on all ... foreign currency spends.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_points",
+      "value": 4,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-46",
+      "document_id": "hdfc-business-regalia-credit-card-doc-5",
+      "quotation": "Effective 15th May 2026: Business Regalia | 4 | 200.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_spend_unit_inr",
+      "value": 200,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-47",
+      "document_id": "hdfc-business-regalia-credit-card-doc-5",
+      "quotation": "Effective 15th May 2026: Business Regalia | 4 | 200.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_raw",
+      "value": "4 Reward Points per ₹200 eligible retail spend",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-48",
+      "document_id": "hdfc-business-regalia-credit-card-doc-5",
+      "quotation": "Effective 15th May 2026: Business Regalia | 4 | 200.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.best_redemption_value_inr",
+      "value": 0.5,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-49",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Reward Point Redemption: flights/hotels SmartBuy 1 RP = 0.5; products/vouchers up to ₹0.35; cashback statement ₹0.15; airmiles up to 0.5 mile.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.statement_credit_value_inr",
+      "value": 0.15,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-50",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Reward Point Redemption: flights/hotels SmartBuy 1 RP = 0.5; products/vouchers up to ₹0.35; cashback statement ₹0.15; airmiles up to 0.5 mile.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Reward Points",
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-51",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Reward Point Redemption: flights/hotels SmartBuy 1 RP = 0.5; products/vouchers up to ₹0.35; cashback statement ₹0.15; airmiles up to 0.5 mile.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 24,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/tnc.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-52",
+      "document_id": "hdfc-business-regalia-credit-card-doc-3",
+      "quotation": "Reward points are valid only for 2 years from date of accumulation.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-54",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.visits_count",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-55",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.period",
+      "value": "calendar quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-56",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.spend_condition_inr",
+      "value": 100000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-57",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.domestic_airport.spend_condition_period",
+      "value": "previous calendar quarter",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-58",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.lounge_redemption_method",
+      "value": "Claim lounge voucher from SMS/email link using registered mobile number; present voucher; card swipe no longer accepted for spend-based visits",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-59",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.lounge_terms_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-60",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-61",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.visits_count",
+      "value": 6,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-62",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.period",
+      "value": "calendar year; shared with add-on",
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-63",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.addon_eligible",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-64",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.international_airport.network_program",
+      "value": "Priority Pass (Visa/Mastercard); Diners card directly; RuPay eligible lounges",
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-65",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_addon_available",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-66",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "operational_and_friction.addon_shares_caps_and_lounge",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-67",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-69",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Contactless Payment: ... enabled ... Zero Cost Card Liability ... fraudulent transactions ... if reported immediately.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "insurance_and_protection.zero_liability_cover",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-70",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "Contactless Payment: ... enabled ... Zero Cost Card Liability ... fraudulent transactions ... if reported immediately.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "fuel",
+        "wallet loads",
+        "EasyEMI",
+        "retail purchases converted to SmartEMI",
+        "rent",
+        "education",
+        "online skill-based gaming"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-71",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "quotation": "Section I: EasyEMI/e-wallet no rewards; converted SmartEMI reversed; rent all cards excluded; education excluded on Business Regalia; gaming excluded from 1 July 2025. Product reward section excludes petrol.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "value_per_point_inr": 0.5,
+          "min_points": null,
+          "fee_inr": null,
+          "method": "SmartBuy flights/hotels",
+          "notes": "Product quotes₹0.50 perRP;70%booking and50000RP/month caps independently supported in rewardterms/MITC."
+        },
+        {
+          "value_per_point_inr": 0.35,
+          "min_points": null,
+          "fee_inr": null,
+          "method": "Products/vouchers",
+          "notes": "Up to₹0.35 perRP; redemptions subject catalogueterms."
+        },
+        {
+          "value_per_point_inr": 0.15,
+          "min_points": null,
+          "fee_inr": null,
+          "method": "Statementcashback",
+          "notes": "₹0.15 perRP; fee/cap separately supported bycurrentMITC."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "evidence_id": "hdfc-business-regalia-credit-card-claim-73",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "quotation": "RewardPointRedemption:Flights/hotels1RP=0.5;products/vouchersupto₹0.35;cashback₹0.15.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "title": "Business Regalia Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-business-regalia-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card/fees-and-charges",
+      "title": "Business Regalia Credit Card Fees and Charges",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-business-regalia-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/tnc.pdf",
+      "title": "Business Regalia Reward Points Program and Annual Spends Benefit Terms",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "title": "Business Regalia domestic lounge voucher change — 5 January 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-business-regalia-credit-card-doc-5",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "title": "Updates on Credit Card Rewards, Fees & Charges — effective 15 May 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "fees_and_charges.dcc_markup_pct",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "benefits_catalog",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "insurance_and_protection.air_accident_cover_inr",
+        "insurance_and_protection.personal_accident_cover_inr",
+        "insurance_and_protection.lost_card_cover_inr",
+        "insurance_and_protection.purchase_protection_inr",
+        "insurance_and_protection.baggage_loss_or_delay_inr",
+        "insurance_and_protection.flight_delay_cover_inr",
+        "insurance_and_protection.trip_cancellation_inr",
+        "insurance_and_protection.medical_emergency_cover_inr",
+        "insurance_and_protection.insurance_claim_conditions",
+        "insurance_and_protection.zero_liability_cover",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Lounge and outdated reward/fee terms",
+      "status": "conflicting",
+      "reason": "{\"topic\":\"Lounge and outdated reward/fee terms\",\"detail\":\"FAQ still claims 12 domestic visits, but dated lounge notice and detailed product section specify 2/quarter after ₹1 lakh previous-quarter spend and voucher from 5 January 2026. Old reward PDF excludes government payments, uses insurance cap/day and 1% DCC; current MITC excepts Business Regalia from government exclusion, makes insurance cap/month and DCC1.75%. Fee-page calendar-year wording versus MITC per annum is retained.\",\"sources\":[\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf\",\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/tnc.pdf\",\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card/fees-and-charges\"]}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1",
+        "hdfc-business-regalia-credit-card-doc-2",
+        "hdfc-business-regalia-credit-card-doc-3",
+        "hdfc-business-regalia-credit-card-doc-4",
+        "hdfc-business-regalia-credit-card-doc-6"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No reliable current income/age eligibility for stopped sourcing; no credit limit amount, lounge guest entitlement, current dining cap, valuation or resale rights established.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Product links an old 2024 fee PDF and an unrelated Commercial Purchase/CTA schedule; those cannot supersede current personal MITC or be applied as Business Regalia terms.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.dcc_markup_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.dcc_markup_pct\",\"value\":1.75,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.rent_fee_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.rent_fee_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-19"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Fee periods are not interchangeable: rent/education/fuel caps ₹4,999 per transaction; utility/gaming/wallet caps ₹4,999 per calendar month. Utility thresholds apply to aggregate monthly spend, fuel threshold per transaction. Wallet fee excludes PayZapp. Direct school/college and international education payments are exempt from education fee.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section A(iii)(k),(r)-(t),(v)-(w), as quoted in fee evidence; education directly via school/college website/POS and international education not charged.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-30"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Catalogue redemption costs ₹99 plus GST per request (one or multiple products); cashback redemption costs ₹50 plus GST per request. Cashback credits do not substitute for minimum due payment. GST on fuel surcharge is not reversed.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Sections A(iii)(f)-(g), L: ₹99 + GST per catalogue redemption request; ₹50 + GST per cashback redemption request; GST applicable on all fees, interest and other charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-32"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_points",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_points\",\"value\":4,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf\",\"quote\":\"Effective 15th May 2026: Business Regalia | 4 | 200.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-46"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_spend_unit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_spend_unit_inr\",\"value\":200,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf\",\"quote\":\"Effective 15th May 2026: Business Regalia | 4 | 200.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-47"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_raw\",\"value\":\"4 Reward Points per ₹200 eligible retail spend\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf\",\"quote\":\"Effective 15th May 2026: Business Regalia | 4 | 200.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-5"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-48"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.best_redemption_value_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.best_redemption_value_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.best_redemption_value_inr\",\"value\":0.5,\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Reward Point Redemption: flights/hotels SmartBuy 1 RP = 0.5; products/vouchers up to ₹0.35; cashback statement ₹0.15; airmiles up to 0.5 mile.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-49"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.statement_credit_value_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.statement_credit_value_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.statement_credit_value_inr\",\"value\":0.15,\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Reward Point Redemption: flights/hotels SmartBuy 1 RP = 0.5; products/vouchers up to ₹0.35; cashback statement ₹0.15; airmiles up to 0.5 mile.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-50"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"Reward Points\",\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Reward Point Redemption: flights/hotels SmartBuy 1 RP = 0.5; products/vouchers up to ₹0.35; cashback statement ₹0.15; airmiles up to 0.5 mile.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-51"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":24,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/tnc.pdf\",\"quote\":\"Reward points are valid only for 2 years from date of accumulation.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-52"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Milestones: 10,000 bonus RP at ₹5 lakh and another 5,000 at ₹8 lakh in same anniversary year; posting within two days. No INR value assigned to bonus points.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/tnc.pdf\",\"quote\":\"Annual Spends Benefit: 10,000 RP at ₹5,00,000 anniversary year; additional 5,000 at ₹8,00,000 ... anniversary year ... 12 months from card setup or last upgrade/downgrade ... valid retail spends ... delinquent accounts not eligible.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-53"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.enabled",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.enabled\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf\",\"quote\":\"Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-54"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.visits_count",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.visits_count\",\"value\":2,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf\",\"quote\":\"Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-55"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.period\",\"value\":\"calendar quarter\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf\",\"quote\":\"Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-56"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_inr"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.spend_condition_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.spend_condition_inr\",\"value\":100000,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf\",\"quote\":\"Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-57"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.domestic_airport.spend_condition_period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.domestic_airport.spend_condition_period\",\"value\":\"previous calendar quarter\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf\",\"quote\":\"Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-58"
+      ]
+    },
+    {
+      "paths": [
+        "operational_and_friction.lounge_redemption_method"
+      ],
+      "topic": "Unpromoted report claim: operational_and_friction.lounge_redemption_method",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"operational_and_friction.lounge_redemption_method\",\"value\":\"Claim lounge voucher from SMS/email link using registered mobile number; present voucher; card swipe no longer accepted for spend-based visits\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf\",\"quote\":\"Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-59"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.international_airport.enabled"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.international_airport.enabled",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.international_airport.enabled\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-61"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.international_airport.visits_count"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.international_airport.visits_count",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.international_airport.visits_count\",\"value\":6,\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-62"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.international_airport.period"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.international_airport.period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.international_airport.period\",\"value\":\"calendar year; shared with add-on\",\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-63"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.international_airport.addon_eligible"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.international_airport.addon_eligible",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.international_airport.addon_eligible\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-64"
+      ]
+    },
+    {
+      "paths": [
+        "lounge_access.international_airport.network_program"
+      ],
+      "topic": "Unpromoted report claim: lounge_access.international_airport.network_program",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"lounge_access.international_airport.network_program\",\"value\":\"Priority Pass (Visa/Mastercard); Diners card directly; RuPay eligible lounges\",\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-65"
+      ]
+    },
+    {
+      "paths": [
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Unpromoted report claim: operational_and_friction.addon_shares_caps_and_lounge",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"operational_and_friction.addon_shares_caps_and_lounge\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-67"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Priority Pass application requires four retail transactions; excess visits and guests charged $27 plus taxes per visit per MITC. India Priority Pass use is chargeable, not part of free domestic quota. Raise Priority Pass disputes within six months.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Priority Pass: minimum 4 retail transactions ... up to 6 ... outside India ... US$27 + GST ... dispute ... within 6 months.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-68"
+      ]
+    },
+    {
+      "paths": [
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "Unpromoted report claim: insurance_and_protection.zero_liability_cover",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"insurance_and_protection.zero_liability_cover\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"Contactless Payment: ... enabled ... Zero Cost Card Liability ... fraudulent transactions ... if reported immediately.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-70"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"fuel\",\"wallet loads\",\"EasyEMI\",\"retail purchases converted to SmartEMI\",\"rent\",\"education\",\"online skill-based gaming\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Section I: EasyEMI/e-wallet no rewards; converted SmartEMI reversed; rent all cards excluded; education excluded on Business Regalia; gaming excluded from 1 July 2025. Product reward section excludes petrol.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-71"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Reward caps: 50,000 RP/statement cycle; grocery 2,000/month; insurance 2,000/month; utility and telecom separately 2,000/calendar month. RuPay UPI maximum 500 RP/calendar month if that network variant is held.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Sections I(d),(l),(m),(y): insurance 2000/month from July2025; grocery 2000/month for Business Regalia; utility/telecom each 2000/calendar month; statement-cycle maximum 50,000.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-6"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-72"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "Unpromoted report claim: rewards.redemption_options",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.redemption_options\",\"value\":[{\"value_per_point_inr\":0.5,\"min_points\":null,\"fee_inr\":null,\"method\":\"SmartBuy flights/hotels\",\"notes\":\"Product quotes₹0.50 perRP;70%booking and50000RP/month caps independently supported in rewardterms/MITC.\"},{\"value_per_point_inr\":0.35,\"min_points\":null,\"fee_inr\":null,\"method\":\"Products/vouchers\",\"notes\":\"Up to₹0.35 perRP; redemptions subject catalogueterms.\"},{\"value_per_point_inr\":0.15,\"min_points\":null,\"fee_inr\":null,\"method\":\"Statementcashback\",\"notes\":\"₹0.15 perRP; fee/cap separately supported bycurrentMITC.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\",\"quote\":\"RewardPointRedemption:Flights/hotels1RP=0.5;products/vouchersupto₹0.35;cashback₹0.15.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-business-regalia-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-business-regalia-credit-card-claim-73"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-1",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Section A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge equal to charges on revolving credit ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-2",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Section A(ii): A transaction fee of 2.5% ... or ₹500 whichever is higher ... All cash advances also carry a finance charge equal to charges on revolving credit ... from the date of withdrawal until the date of full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-3",
+      "paths": [
+        "fees_and_charges.interest_rate_monthly_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-4",
+      "paths": [
+        "fees_and_charges.interest_rate_apr_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_apr_pct",
+      "reported_value_json": "45",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-5",
+      "paths": [
+        "fees_and_charges.cash_advance_interest_monthly_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "Section A(v)-(vi), finance charges table: All other variants | 3.75% | 45.0%; charges excluding GST.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-6",
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_min_days",
+      "reported_value_json": "20",
+      "quotation": "Section A(iv): interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-7",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "Section A(iv): interest free credit period could range from 20 to 50 days ... not applicable if the Previous month's balance has not been cleared in full or ... cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-8",
+      "paths": [
+        "fees_and_charges.overlimit_fee_pct"
+      ],
+      "topic": "fees_and_charges.overlimit_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-9",
+      "paths": [
+        "fees_and_charges.overlimit_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.overlimit_min_fee_inr",
+      "reported_value_json": "550",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-10",
+      "paths": [
+        "fees_and_charges.cheque_bounce_or_autodebit_fee_pct"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "reported_value_json": "2",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-11",
+      "paths": [
+        "fees_and_charges.cheque_bounce_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "reported_value_json": "450",
+      "quotation": "Section A(iii)(b)-(c): 2.5% of overlimit amount, subject to a minimum of ₹550; Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs. 4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-12",
+      "paths": [
+        "fees_and_charges.cash_payment_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_payment_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-13",
+      "paths": [
+        "fees_and_charges.duplicate_statement_fee_inr"
+      ],
+      "topic": "fees_and_charges.duplicate_statement_fee_inr",
+      "reported_value_json": "10",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-14",
+      "paths": [
+        "fees_and_charges.balance_transfer_fee_pct"
+      ],
+      "topic": "fees_and_charges.balance_transfer_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii): Cash Processing Fee ₹100 ... depositing in HDFC Bank branches or ATMs; Duplicate physical statement charges ₹10; Balance Transfer Processing Charges 1% of BT amount or ₹250, whichever is higher.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-15",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1.75",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-16",
+      "paths": [
+        "fees_and_charges.addon_joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_joining_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-17",
+      "paths": [
+        "fees_and_charges.addon_annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_annual_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "Section A(iii)(o)-(q): Reissue charges ... ₹199 for non-metal cards (including virtual cards); ₹3,500 for metal cards. With effect from 15th May 2026 ... Markup fee of 1.75% ... Indian Currency at an international location or ... registered overseas. Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-18",
+      "paths": [
+        "fees_and_charges.railway_ticket_surcharge_rule"
+      ],
+      "topic": "fees_and_charges.railway_ticket_surcharge_rule",
+      "reported_value_json": "\"1% of ticket transaction amount plus GST; refer IRCTC detailed fee structure.\"",
+      "quotation": "Section A(iii): Railway Ticket Purchase Fee: 1% of the transaction amount + GST ... Applicable for all cards other than IRCTC.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-19",
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "fees_and_charges.rent_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-20",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-21",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "reported_value_json": "30000",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-22",
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-23",
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_threshold_inr",
+      "reported_value_json": "75000",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-24",
+      "paths": [
+        "fees_and_charges.education_fee_pct"
+      ],
+      "topic": "fees_and_charges.education_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-25",
+      "paths": [
+        "fees_and_charges.education_fee_third_party_only"
+      ],
+      "topic": "fees_and_charges.education_fee_third_party_only",
+      "reported_value_json": "true",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-26",
+      "paths": [
+        "fees_and_charges.wallet_load_fee_pct"
+      ],
+      "topic": "fees_and_charges.wallet_load_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-27",
+      "paths": [
+        "fees_and_charges.wallet_load_threshold_inr"
+      ],
+      "topic": "fees_and_charges.wallet_load_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-28",
+      "paths": [
+        "fees_and_charges.gaming_fee_pct"
+      ],
+      "topic": "fees_and_charges.gaming_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-29",
+      "paths": [
+        "fees_and_charges.gaming_threshold_inr"
+      ],
+      "topic": "fees_and_charges.gaming_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w): rent 1%, cap Rs 4999 per transaction; fuel 1% exceeding Rs 15,000 consumer/Rs30,000 business, entire transaction, cap Rs4999; utilities 1% exceeding Rs50,000 consumer/Rs75,000 business per calendar month, entire monthly spends, cap Rs4999; third-party education 1%, cap Rs4999 per transaction; online skill gaming and wallet loading excluding PayZapp 1% above Rs10,000 per calendar month, cap Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-30",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Fee periods are not interchangeable: rent/education/fuel caps ₹4,999 per transaction; utility/gaming/wallet caps ₹4,999 per calendar month. Utility thresholds apply to aggregate monthly spend, fuel threshold per transaction. Wallet fee excludes PayZapp. Direct school/college and international education payments are exempt from education fee.\"]",
+      "quotation": "Section A(iii)(k),(r)-(t),(v)-(w), as quoted in fee evidence; education directly via school/college website/POS and international education not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-31",
+      "paths": [
+        "fees_and_charges.late_payment_fee_slabs"
+      ],
+      "topic": "fees_and_charges.late_payment_fee_slabs",
+      "reported_value_json": "[{\"min_outstanding_inr\":0,\"max_outstanding_inr\":100,\"fee_inr\":0,\"notes\":\"Excludes GST; outstanding amount (TAD).\"},{\"min_outstanding_inr\":101,\"max_outstanding_inr\":500,\"fee_inr\":100,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":501,\"max_outstanding_inr\":1000,\"fee_inr\":500,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":1001,\"max_outstanding_inr\":5000,\"fee_inr\":600,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":5001,\"max_outstanding_inr\":10000,\"fee_inr\":750,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":10001,\"max_outstanding_inr\":25000,\"fee_inr\":900,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":25001,\"max_outstanding_inr\":50000,\"fee_inr\":1100,\"notes\":\"Excludes GST.\"},{\"min_outstanding_inr\":50000,\"max_outstanding_inr\":null,\"fee_inr\":1300,\"notes\":\"Strictly more than ₹50,000; excludes GST.\"}]",
+      "quotation": "Section A(iii) late payment table: ≤₹100 Nil; ₹101–500 ₹100; ₹501–1,000 ₹500; ₹1,001–5,000 ₹600; ₹5,001–10,000 ₹750; ₹10,001–25,000 ₹900; ₹25,001–50,000 ₹1100; more than ₹50,000 ₹1300.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-32",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Catalogue redemption costs ₹99 plus GST per request (one or multiple products); cashback redemption costs ₹50 plus GST per request. Cashback credits do not substitute for minimum due payment. GST on fuel surcharge is not reversed.\"]",
+      "quotation": "Sections A(iii)(f)-(g), L: ₹99 + GST per catalogue redemption request; ₹50 + GST per cashback redemption request; GST applicable on all fees, interest and other charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-33",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "Document heading: Part I Key Fact Statement cum Most Important Terms & Conditions; updated 21 December 2026.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-34",
+      "paths": [
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "exclusions.no_fee_waiver_categories",
+      "reported_value_json": "[\"Cash on Call\",\"Balance Transfer\",\"Cash Withdrawal\"]",
+      "quotation": "Section A(i) footnote: Exclude transactions-Cash on Call, Balance Transfer, Cash Withdrawal.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-35",
+      "paths": [
+        "operational_and_friction.app_channel_controls"
+      ],
+      "topic": "operational_and_friction.app_channel_controls",
+      "reported_value_json": "[\"NetBanking\",\"HDFC Bank MobileBanking\",\"MyCards\",\"PayZapp via MyCards\",\"WhatsApp Banking\",\"IVR\"]",
+      "quotation": "Credit Card Management & Controls: enable/disable Online, Contactless, International usage and set limits via NetBanking, Mobile Banking, MyCards, PayZapp, WhatsApp Banking or IVR; toll-free numbers 1800 1600 / 1800 2600, overseas 022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-36",
+      "paths": [
+        "operational_and_friction.customer_care_phone"
+      ],
+      "topic": "operational_and_friction.customer_care_phone",
+      "reported_value_json": "\"1800 1600 / 1800 2600; overseas +91 22 61606160\"",
+      "quotation": "Credit Card Management & Controls: enable/disable Online, Contactless, International usage and set limits via NetBanking, Mobile Banking, MyCards, PayZapp, WhatsApp Banking or IVR; toll-free numbers 1800 1600 / 1800 2600, overseas 022-61606160.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-37",
+      "paths": [
+        "identity.status"
+      ],
+      "topic": "identity.status",
+      "reported_value_json": "\"closed_to_new_applications\"",
+      "quotation": "Sourcing of this Credit Card has been stopped. Existing customers ... continue to enjoy the benefits.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-38",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card\"",
+      "quotation": "Sourcing of this Credit Card has been stopped. Existing customers ... continue to enjoy the benefits.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-39",
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_inr",
+      "reported_value_json": "2500",
+      "quotation": "Fees & Charges: Joining/Renewal Membership Fee – ₹2,500 plus Applicable Taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-40",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "2500",
+      "quotation": "Fees & Charges: Joining/Renewal Membership Fee – ₹2,500 plus Applicable Taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-41",
+      "paths": [
+        "fees_and_charges.joining_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.joining_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Fees & Charges: Joining/Renewal Membership Fee – ₹2,500 plus Applicable Taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-42",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Fees & Charges: Joining/Renewal Membership Fee – ₹2,500 plus Applicable Taxes.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-43",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "reported_value_json": "300000",
+      "quotation": "FAQ: spends of ₹3 Lakh during 1 calendar year, renewal fees for next year ... waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-44",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_period",
+      "reported_value_json": "\"1 calendar year, per fee-page FAQ; MITC says per annum\"",
+      "quotation": "FAQ: spends of ₹3 Lakh during 1 calendar year, renewal fees for next year ... waived.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card/fees-and-charges",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-45",
+      "paths": [
+        "fees_and_charges.forex_markup_pct"
+      ],
+      "topic": "fees_and_charges.forex_markup_pct",
+      "reported_value_json": "3.5",
+      "quotation": "Business Benefits: foreign currency mark-up of 3.5% on all ... foreign currency spends.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-46",
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "rewards.base_earn_points",
+      "reported_value_json": "4",
+      "quotation": "Effective 15th May 2026: Business Regalia | 4 | 200.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-5",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-47",
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "rewards.base_earn_spend_unit_inr",
+      "reported_value_json": "200",
+      "quotation": "Effective 15th May 2026: Business Regalia | 4 | 200.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-5",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-48",
+      "paths": [
+        "rewards.base_earn_raw"
+      ],
+      "topic": "rewards.base_earn_raw",
+      "reported_value_json": "\"4 Reward Points per ₹200 eligible retail spend\"",
+      "quotation": "Effective 15th May 2026: Business Regalia | 4 | 200.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-5",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-49",
+      "paths": [
+        "rewards.best_redemption_value_inr"
+      ],
+      "topic": "rewards.best_redemption_value_inr",
+      "reported_value_json": "0.5",
+      "quotation": "Reward Point Redemption: flights/hotels SmartBuy 1 RP = 0.5; products/vouchers up to ₹0.35; cashback statement ₹0.15; airmiles up to 0.5 mile.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-50",
+      "paths": [
+        "rewards.statement_credit_value_inr"
+      ],
+      "topic": "rewards.statement_credit_value_inr",
+      "reported_value_json": "0.15",
+      "quotation": "Reward Point Redemption: flights/hotels SmartBuy 1 RP = 0.5; products/vouchers up to ₹0.35; cashback statement ₹0.15; airmiles up to 0.5 mile.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-51",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"Reward Points\"",
+      "quotation": "Reward Point Redemption: flights/hotels SmartBuy 1 RP = 0.5; products/vouchers up to ₹0.35; cashback statement ₹0.15; airmiles up to 0.5 mile.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-52",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "24",
+      "quotation": "Reward points are valid only for 2 years from date of accumulation.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/tnc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-53",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Milestones: 10,000 bonus RP at ₹5 lakh and another 5,000 at ₹8 lakh in same anniversary year; posting within two days. No INR value assigned to bonus points.\"]",
+      "quotation": "Annual Spends Benefit: 10,000 RP at ₹5,00,000 anniversary year; additional 5,000 at ₹8,00,000 ... anniversary year ... 12 months from card setup or last upgrade/downgrade ... valid retail spends ... delinquent accounts not eligible.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/tnc.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-3",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-54",
+      "paths": [
+        "lounge_access.domestic_airport.enabled"
+      ],
+      "topic": "lounge_access.domestic_airport.enabled",
+      "reported_value_json": "true",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-55",
+      "paths": [
+        "lounge_access.domestic_airport.visits_count"
+      ],
+      "topic": "lounge_access.domestic_airport.visits_count",
+      "reported_value_json": "2",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-56",
+      "paths": [
+        "lounge_access.domestic_airport.period"
+      ],
+      "topic": "lounge_access.domestic_airport.period",
+      "reported_value_json": "\"calendar quarter\"",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-57",
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_inr"
+      ],
+      "topic": "lounge_access.domestic_airport.spend_condition_inr",
+      "reported_value_json": "100000",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-58",
+      "paths": [
+        "lounge_access.domestic_airport.spend_condition_period"
+      ],
+      "topic": "lounge_access.domestic_airport.spend_condition_period",
+      "reported_value_json": "\"previous calendar quarter\"",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-59",
+      "paths": [
+        "operational_and_friction.lounge_redemption_method"
+      ],
+      "topic": "operational_and_friction.lounge_redemption_method",
+      "reported_value_json": "\"Claim lounge voucher from SMS/email link using registered mobile number; present voucher; card swipe no longer accepted for spend-based visits\"",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-60",
+      "paths": [
+        "audit_and_evidence.lounge_terms_url"
+      ],
+      "topic": "audit_and_evidence.lounge_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf\"",
+      "quotation": "Starting 5th January 2026 ... only through a Lounge Voucher ... 2 ... accesses per quarter ... spend ₹1 lakh in previous calendar quarter.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/business-credit-cards/business-regelia-credit-card/pdf/complimentary-domestic-lounge-visit.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-61",
+      "paths": [
+        "lounge_access.international_airport.enabled"
+      ],
+      "topic": "lounge_access.international_airport.enabled",
+      "reported_value_json": "true",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-62",
+      "paths": [
+        "lounge_access.international_airport.visits_count"
+      ],
+      "topic": "lounge_access.international_airport.visits_count",
+      "reported_value_json": "6",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-63",
+      "paths": [
+        "lounge_access.international_airport.period"
+      ],
+      "topic": "lounge_access.international_airport.period",
+      "reported_value_json": "\"calendar year; shared with add-on\"",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-64",
+      "paths": [
+        "lounge_access.international_airport.addon_eligible"
+      ],
+      "topic": "lounge_access.international_airport.addon_eligible",
+      "reported_value_json": "true",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-65",
+      "paths": [
+        "lounge_access.international_airport.network_program"
+      ],
+      "topic": "lounge_access.international_airport.network_program",
+      "reported_value_json": "\"Priority Pass (Visa/Mastercard); Diners card directly; RuPay eligible lounges\"",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-66",
+      "paths": [
+        "identity.is_addon_available"
+      ],
+      "topic": "identity.is_addon_available",
+      "reported_value_json": "true",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-67",
+      "paths": [
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "operational_and_friction.addon_shares_caps_and_lounge",
+      "reported_value_json": "true",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... self and add on ... together up to 6 ... calendar year outside India; excess US$27 + GST; Priority Pass in India ... charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-68",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Priority Pass application requires four retail transactions; excess visits and guests charged $27 plus taxes per visit per MITC. India Priority Pass use is chargeable, not part of free domestic quota. Raise Priority Pass disputes within six months.\"]",
+      "quotation": "Priority Pass: minimum 4 retail transactions ... up to 6 ... outside India ... US$27 + GST ... dispute ... within 6 months.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-69",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Contactless Payment: ... enabled ... Zero Cost Card Liability ... fraudulent transactions ... if reported immediately.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-70",
+      "paths": [
+        "insurance_and_protection.zero_liability_cover"
+      ],
+      "topic": "insurance_and_protection.zero_liability_cover",
+      "reported_value_json": "true",
+      "quotation": "Contactless Payment: ... enabled ... Zero Cost Card Liability ... fraudulent transactions ... if reported immediately.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-71",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"fuel\",\"wallet loads\",\"EasyEMI\",\"retail purchases converted to SmartEMI\",\"rent\",\"education\",\"online skill-based gaming\"]",
+      "quotation": "Section I: EasyEMI/e-wallet no rewards; converted SmartEMI reversed; rent all cards excluded; education excluded on Business Regalia; gaming excluded from 1 July 2025. Product reward section excludes petrol.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-72",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Reward caps: 50,000 RP/statement cycle; grocery 2,000/month; insurance 2,000/month; utility and telecom separately 2,000/calendar month. RuPay UPI maximum 500 RP/calendar month if that network variant is held.\"]",
+      "quotation": "Sections I(d),(l),(m),(y): insurance 2000/month from July2025; grocery 2000/month for Business Regalia; utility/telecom each 2000/calendar month; statement-cycle maximum 50,000.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-6",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-business-regalia-credit-card-claim-73",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"value_per_point_inr\":0.5,\"min_points\":null,\"fee_inr\":null,\"method\":\"SmartBuy flights/hotels\",\"notes\":\"Product quotes₹0.50 perRP;70%booking and50000RP/month caps independently supported in rewardterms/MITC.\"},{\"value_per_point_inr\":0.35,\"min_points\":null,\"fee_inr\":null,\"method\":\"Products/vouchers\",\"notes\":\"Up to₹0.35 perRP; redemptions subject catalogueterms.\"},{\"value_per_point_inr\":0.15,\"min_points\":null,\"fee_inr\":null,\"method\":\"Statementcashback\",\"notes\":\"₹0.15 perRP; fee/cap separately supported bycurrentMITC.\"}]",
+      "quotation": "RewardPointRedemption:Flights/hotels1RP=0.5;products/vouchersupto₹0.35;cashback₹0.15.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-business-regalia-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    }
+  ]
+}

@@ -1,0 +1,3336 @@
+{
+  "cardId": "hdfc-rupay-irctc-credit-card",
+  "category": null,
+  "checkedAt": "2026-12-29",
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "title": "IRCTC HDFC Bank Credit Card | HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "title": "Terms & Conditions – IRCTC HDFC Bank Credit Card"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/rupay-credit-card",
+      "title": "RuPay Credit Cards | HDFC Bank"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "audit_and_evidence.official_product_url",
+      "value": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-1",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "Official product page: IRCTC HDFC Bank Credit Card | HDFC Bank",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-2",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-3",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.joining_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-4",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_gst_extra",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-5",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "value": 150000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-6",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.annual_fee_waiver_period",
+      "value": "anniversary year before renewal date",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-7",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_contactless",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-8",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.network",
+      "value": [
+        "RuPay"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/rupay-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-9",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-3",
+      "quotation": "IRCTC HDFC Bank Credit Card ... Earn1 Reward point for every₹100 spent through UPI.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "identity.is_upi_enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/rupay-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-10",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-3",
+      "quotation": "IRCTC HDFC Bank Credit Card ... Earn1 Reward point for every₹100 spent through UPI.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.upi_earn_rate_raw",
+      "value": "1 Reward Point per INR100 eligible UPI spend; cap500/calendar month in card-specific terms.",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/rupay-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-11",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-3",
+      "quotation": "IRCTC HDFC Bank Credit Card ... Earn1 Reward point for every₹100 spent through UPI.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_points",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-12",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.base_earn_spend_unit_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-13",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.unit_name",
+      "value": "Reward Points",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-14",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.reward_type",
+      "value": "restricted train-ticket reward points",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-15",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.best_redemption_value_inr",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-16",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.reward_terms_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-17",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.accelerated_rules",
+      "value": [
+        {
+          "reward_pct": null,
+          "spend_min_inr": 100,
+          "spend_max_inr": null,
+          "monthly_cap_inr": null,
+          "category": "IRCTC website/Rail Connect and HDFC SmartBuy train tickets",
+          "earn_rate_raw": "5RP/INR100 =1X base+4X additional; maximum1000RP/month and12000RP/year",
+          "period": "month and year",
+          "conditions": "IRCTC merchant TID/MID required; net settled spends; cancellation reverses points."
+        },
+        {
+          "reward_pct": 5,
+          "spend_min_inr": null,
+          "spend_max_inr": null,
+          "monthly_cap_inr": 1000,
+          "category": "SmartBuy train-ticket additional cashback",
+          "earn_rate_raw": "Additional5% cashback; maximumINR1000/month andINR12000/year",
+          "period": "month and year",
+          "conditions": "In addition to5X points; SmartBuy offer dynamic/changeable."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-18",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "5X pointsIRCTC...1000RP/month12000annually ...5%additional cashback cappedINR1000/monthINR12000annually.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.redemption_options",
+      "value": [
+        {
+          "value_per_point_inr": 1,
+          "min_points": 100,
+          "fee_inr": 99,
+          "method": "SmartBuy train-ticket Points+Pay only",
+          "notes": "INR99+GST redemption fee; maximum70% train-ticket fare including passengers andIRCTC service charges; rest card payment. No cash/statement redemption."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-19",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "Only ... Smartbuy ... Train tickets ...Rs99+GST ...min100 points ...70% fare ticket amount inclusive fares all passengers and service charges.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "exclusions.no_reward_categories",
+      "value": [
+        "Fuel",
+        "Wallet/gift/prepaid loads and vouchers",
+        "Cash advances",
+        "Outstanding-balance payments",
+        "Card fees/charges",
+        "Government",
+        "Rent/property management",
+        "Education",
+        "SmartEMI/DAE",
+        "Merchant EMI interest",
+        "Online skill-based gaming"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-21",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "Reward Points NOT accrue ...Fuel ...Wallet/Gift/Prepaid/Voucher ...cash ...balances ...fees ...Government andRental ...Education ...SmartEMI ...Merchant EMI interest. Fair Usage: Online Skill based Gaming0/no rewards.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.indian_citizen_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-23",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_salaried",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-24",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_salaried",
+      "value": 60,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-25",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_age_self_employed",
+      "value": 21,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-26",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.max_age_self_employed",
+      "value": 65,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-27",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "value": 12000,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-28",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.income_disclosed",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "eligibility_and_application.employment_types",
+      "value": [
+        "Salaried",
+        "Self-employed"
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-30",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.railway.enabled",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-32",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "8 complimentaryIRCTC Executive Lounge visits/year maximum2/quarter.₹2 charged to validate and non-refundable.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.railway.visits_count",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-33",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "8 complimentaryIRCTC Executive Lounge visits/year maximum2/quarter.₹2 charged to validate and non-refundable.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "lounge_access.railway.period",
+      "value": "quarter (maximum8/year)",
+      "sourceUrl": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-34",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "quotation": "8 complimentaryIRCTC Executive Lounge visits/year maximum2/quarter.₹2 charged to validate and non-refundable.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-36",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "1% fuel surcharge waiver minimum₹400 maximum₹5000; maximum₹250/statement cycle. Renewal fee₹500+GST waived at₹150000 prior-year spend.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "value": 400,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-37",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "1% fuel surcharge waiver minimum₹400 maximum₹5000; maximum₹250/statement cycle. Renewal fee₹500+GST waived at₹150000 prior-year spend.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "value": 5000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-38",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "1% fuel surcharge waiver minimum₹400 maximum₹5000; maximum₹250/statement cycle. Renewal fee₹500+GST waived at₹150000 prior-year spend.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_monthly_cap_inr",
+      "value": 250,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-39",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "quotation": "1% fuel surcharge waiver minimum₹400 maximum₹5000; maximum₹250/statement cycle. Renewal fee₹500+GST waived at₹150000 prior-year spend.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.railway_ticket_surcharge_rule",
+      "value": "1% railway purchase fee reversed for successful bookings onIRCTC website/mobile app; cappedINR1000/month.",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-40",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "ForIRCTC HDFC Bank ...1% ...waived off as charges reversal ...bookingsIRCTCmobileapp/website ...cappedINR1000/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "audit_and_evidence.mitc_kfs_pdf_url",
+      "value": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-43",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; Updated on 21th December’26",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-44",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_rate_apr_pct",
+      "value": 45,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-45",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "value": 3.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-46",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-47",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Cash advance fee: transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_advance_min_fee_inr",
+      "value": 500,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-48",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Cash advance fee: transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_min_days",
+      "value": 20,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-49",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or if the Cardmember has availed of cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.interest_free_period_max_days",
+      "value": 50,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-50",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or if the Cardmember has availed of cash from ATM.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.card_replacement_fee_inr",
+      "value": 199,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-51",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_joining_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-52",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.addon_annual_fee_inr",
+      "value": 0,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-53",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_fee_pct",
+      "value": 2.5,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-54",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550; requires explicit consent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.overlimit_min_fee_inr",
+      "value": 550,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-55",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550; requires explicit consent.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "value": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-56",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "value": 450,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-57",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.cash_payment_fee_inr",
+      "value": 100,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-58",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Cash Processing Fee: ₹100 (for all card payments made by depositing in HDFC Bank branches or ATMs). Duplicate physical statement charges: ₹10 per duplicate physical statement.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.duplicate_statement_fee_inr",
+      "value": 10,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-59",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Cash Processing Fee: ₹100 (for all card payments made by depositing in HDFC Bank branches or ATMs). Duplicate physical statement charges: ₹10 per duplicate physical statement.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.dcc_markup_pct",
+      "value": 1.75,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-60",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "With effect from 15th May 2026, a Markup fee of 1.75% will be levied on all transactions carried out in Indian Currency at an international location or at merchants which are located in India but registered overseas.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.rent_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-61",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-62",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.education_fee_third_party_only",
+      "value": true,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-63",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-64",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "value": 15000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-65",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-66",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.utility_surcharge_threshold_inr",
+      "value": 50000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-67",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-68",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.gaming_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-69",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_fee_pct",
+      "value": 1,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-70",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.wallet_load_threshold_inr",
+      "value": 10000,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-71",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "fees_and_charges.late_payment_fee_slabs",
+      "value": [
+        {
+          "min_outstanding_inr": 0,
+          "max_outstanding_inr": 100,
+          "fee_inr": 0,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 101,
+          "max_outstanding_inr": 500,
+          "fee_inr": 100,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 501,
+          "max_outstanding_inr": 1000,
+          "fee_inr": 500,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 1001,
+          "max_outstanding_inr": 5000,
+          "fee_inr": 600,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 5001,
+          "max_outstanding_inr": 10000,
+          "fee_inr": 750,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 10001,
+          "max_outstanding_inr": 25000,
+          "fee_inr": 900,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 25001,
+          "max_outstanding_inr": 50000,
+          "fee_inr": 1100,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        },
+        {
+          "min_outstanding_inr": 50001,
+          "max_outstanding_inr": null,
+          "fee_inr": 1300,
+          "notes": "Excluding GST; based on outstanding amount (TAD)."
+        }
+      ],
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-72",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Late Payment Fee table: <=₹100 Nil; ₹101–500 ₹100; ₹501–1000 ₹500; ₹1001–5000 ₹600; ₹5001–10000 ₹750; ₹10001–25000 ₹900; ₹25001–50000 ₹1100; >₹50000 ₹1300.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "supported",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "path": "rewards.points_expiry_months",
+      "value": 24,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "evidence_id": "hdfc-rupay-irctc-credit-card-claim-75",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "quotation": "Reward Points/CashPoints valid2years from accumulation;IRCTC not listed as exception.",
+      "locator": null,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "conflicting",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "notes": [
+    "Official review is field-specific. Raw report claims, conflicts and gaps are retained without treating analysis or navigation pages as issuer facts.",
+    "Report, record, source and claim extension metadata is quarantined in the original private input reports, not serialized into this public overlay.",
+    "Declared sources are navigation/provenance references, not an automatic claim of official ownership. Unapproved hosts remain explicitly unmapped."
+  ],
+  "documents": [
+    {
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "title": "IRCTC HDFC Bank Credit Card | HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "title": "Terms & Conditions – IRCTC HDFC Bank Credit Card",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-3",
+      "url": "https://www.hdfc.bank.in/credit-cards/rupay-credit-card",
+      "title": "RuPay Credit Cards | HDFC Bank",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    },
+    {
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "title": "Key Fact Statement cum Most Important Terms & Conditions for Credit Cards — updated 21 December 2026",
+      "kind": "other",
+      "published_on": null,
+      "effective_from": null,
+      "effective_to": null,
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "research_gaps": [
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product page expiry2years from earn versus linked terms2years after last eligible earn/use; currentMITC2years from accumulation. Use currentMITC accumulation rule, disclose discrepancy.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "eligibility_and_application.min_age_salaried",
+        "eligibility_and_application.max_age_salaried",
+        "eligibility_and_application.min_age_self_employed",
+        "eligibility_and_application.max_age_self_employed",
+        "eligibility_and_application.min_income_salaried_monthly_inr",
+        "eligibility_and_application.min_income_salaried_annual_inr",
+        "eligibility_and_application.min_income_self_employed_itr_inr",
+        "eligibility_and_application.min_cibil_recommended",
+        "eligibility_and_application.existing_card_rules",
+        "eligibility_and_application.official_apply_url",
+        "eligibility_and_application.income_disclosed",
+        "eligibility_and_application.indian_citizen_only",
+        "eligibility_and_application.nri_eligible",
+        "eligibility_and_application.employment_types",
+        "eligibility_and_application.city_or_pincode_restrictions",
+        "eligibility_and_application.required_documents"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "Product page calendar-month points posting versus productPDF statement-cycle posting; do not promise specific credit date.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "ProductPDF rewards merchantEMI principal while currentMITC excludesEasyEMI. CurrentMITC exclusion preferred; card-specificEMI treatment needs confirmation.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.joining_fee_waiver_spend_inr",
+        "fees_and_charges.joining_fee_waiver_days",
+        "fees_and_charges.annual_fee_waiver_spend_inr",
+        "fees_and_charges.rent_fee_pct",
+        "fees_and_charges.rent_fee_threshold_inr",
+        "fees_and_charges.annual_fee_waiver_period",
+        "category_rates.online.reward_pct",
+        "category_rates.online.monthly_cap_inr",
+        "category_rates.online.notes",
+        "category_rates.online.quarterly_cap_inr",
+        "category_rates.online.annual_cap_inr",
+        "category_rates.online.min_spend_inr",
+        "category_rates.online.reward_cap_amount",
+        "category_rates.online.reward_cap_unit",
+        "category_rates.online.cap_period",
+        "category_rates.offline.reward_pct",
+        "category_rates.offline.monthly_cap_inr",
+        "category_rates.offline.notes",
+        "category_rates.offline.quarterly_cap_inr",
+        "category_rates.offline.annual_cap_inr",
+        "category_rates.offline.min_spend_inr",
+        "category_rates.offline.reward_cap_amount",
+        "category_rates.offline.reward_cap_unit",
+        "category_rates.offline.cap_period",
+        "category_rates.dining.reward_pct",
+        "category_rates.dining.monthly_cap_inr",
+        "category_rates.dining.notes",
+        "category_rates.dining.quarterly_cap_inr",
+        "category_rates.dining.annual_cap_inr",
+        "category_rates.dining.min_spend_inr",
+        "category_rates.dining.reward_cap_amount",
+        "category_rates.dining.reward_cap_unit",
+        "category_rates.dining.cap_period",
+        "category_rates.travel.reward_pct",
+        "category_rates.travel.monthly_cap_inr",
+        "category_rates.travel.notes",
+        "category_rates.travel.quarterly_cap_inr",
+        "category_rates.travel.annual_cap_inr",
+        "category_rates.travel.min_spend_inr",
+        "category_rates.travel.reward_cap_amount",
+        "category_rates.travel.reward_cap_unit",
+        "category_rates.travel.cap_period",
+        "category_rates.utilities.reward_pct",
+        "category_rates.utilities.monthly_cap_inr",
+        "category_rates.utilities.notes",
+        "category_rates.utilities.quarterly_cap_inr",
+        "category_rates.utilities.annual_cap_inr",
+        "category_rates.utilities.min_spend_inr",
+        "category_rates.utilities.reward_cap_amount",
+        "category_rates.utilities.reward_cap_unit",
+        "category_rates.utilities.cap_period",
+        "category_rates.fuel.reward_pct",
+        "category_rates.fuel.monthly_cap_inr",
+        "category_rates.fuel.notes",
+        "category_rates.fuel.quarterly_cap_inr",
+        "category_rates.fuel.annual_cap_inr",
+        "category_rates.fuel.min_spend_inr",
+        "category_rates.fuel.reward_cap_amount",
+        "category_rates.fuel.reward_cap_unit",
+        "category_rates.fuel.cap_period",
+        "category_rates.upi.reward_pct",
+        "category_rates.upi.monthly_cap_inr",
+        "category_rates.upi.notes",
+        "category_rates.upi.quarterly_cap_inr",
+        "category_rates.upi.annual_cap_inr",
+        "category_rates.upi.min_spend_inr",
+        "category_rates.upi.reward_cap_amount",
+        "category_rates.upi.reward_cap_unit",
+        "category_rates.upi.cap_period",
+        "category_rates.forex.reward_pct",
+        "category_rates.forex.monthly_cap_inr",
+        "category_rates.forex.notes",
+        "category_rates.forex.quarterly_cap_inr",
+        "category_rates.forex.annual_cap_inr",
+        "category_rates.forex.min_spend_inr",
+        "category_rates.forex.reward_cap_amount",
+        "category_rates.forex.reward_cap_unit",
+        "category_rates.forex.cap_period",
+        "category_rates.rent.reward_pct",
+        "category_rates.rent.monthly_cap_inr",
+        "category_rates.rent.notes",
+        "category_rates.rent.quarterly_cap_inr",
+        "category_rates.rent.annual_cap_inr",
+        "category_rates.rent.min_spend_inr",
+        "category_rates.rent.reward_cap_amount",
+        "category_rates.rent.reward_cap_unit",
+        "category_rates.rent.cap_period",
+        "category_rates.education.reward_pct",
+        "category_rates.education.monthly_cap_inr",
+        "category_rates.education.notes",
+        "category_rates.education.quarterly_cap_inr",
+        "category_rates.education.annual_cap_inr",
+        "category_rates.education.min_spend_inr",
+        "category_rates.education.reward_cap_amount",
+        "category_rates.education.reward_cap_unit",
+        "category_rates.education.cap_period",
+        "rewards.base_earn_points",
+        "rewards.base_earn_spend_unit_inr",
+        "rewards.base_reward_pct",
+        "rewards.upi_reward_pct",
+        "rewards.best_redemption_value_inr",
+        "rewards.statement_credit_value_inr",
+        "rewards.points_expiry_months",
+        "rewards.reward_type",
+        "rewards.unit_name",
+        "rewards.base_earn_raw",
+        "rewards.upi_earn_rate_raw",
+        "rewards.auto_credit_to_statement",
+        "rewards.accelerated_rules",
+        "rewards.redemption_options",
+        "rewards.transfer_partners",
+        "rewards.earning_rules",
+        "rewards.cap_groups",
+        "exclusions.no_reward_categories",
+        "exclusions.no_reward_mccs",
+        "exclusions.no_fee_waiver_categories"
+      ],
+      "topic": "Reported source conflict",
+      "status": "conflicting",
+      "reason": "ProductPDF1%rail waiver includesSmartBuy; currentMITC specifiesIRCTCwebsite/mobileapp. DirectIRCTC route retained; SmartBuy waiver not assumed.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "lounge_access.domestic_airport.visits_count",
+        "lounge_access.domestic_airport.spend_condition_inr",
+        "lounge_access.domestic_airport.spend_condition_cycles",
+        "lounge_access.domestic_airport.guest_visits_count",
+        "lounge_access.domestic_airport.validation_charge_inr",
+        "lounge_access.domestic_airport.period",
+        "lounge_access.domestic_airport.network_program",
+        "lounge_access.domestic_airport.spend_condition_period",
+        "lounge_access.domestic_airport.lounge_list_url",
+        "lounge_access.domestic_airport.enabled",
+        "lounge_access.domestic_airport.visits_unlimited",
+        "lounge_access.domestic_airport.addon_eligible",
+        "lounge_access.domestic_airport.spend_condition_cycles_label",
+        "lounge_access.international_airport.visits_count",
+        "lounge_access.international_airport.spend_condition_inr",
+        "lounge_access.international_airport.guest_visits_count",
+        "lounge_access.international_airport.guest_visit_fee_usd",
+        "lounge_access.international_airport.period",
+        "lounge_access.international_airport.network_program",
+        "lounge_access.international_airport.spend_condition_period",
+        "lounge_access.international_airport.lounge_list_url",
+        "lounge_access.international_airport.enabled",
+        "lounge_access.international_airport.visits_unlimited",
+        "lounge_access.international_airport.priority_pass_fee_waived",
+        "lounge_access.international_airport.addon_eligible",
+        "lounge_access.international_airport.domestic_use_allowed",
+        "lounge_access.railway.visits_count",
+        "lounge_access.railway.spend_condition_inr",
+        "lounge_access.railway.period",
+        "lounge_access.railway.spend_condition_period",
+        "lounge_access.railway.lounge_list_url",
+        "lounge_access.railway.enabled",
+        "exclusions.no_lounge_spend_categories",
+        "operational_and_friction.lounge_redemption_method",
+        "operational_and_friction.addon_shares_caps_and_lounge"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "No unconditionalLTF offer or airport-lounge benefit established.",
+      "document_ids": []
+    },
+    {
+      "paths": [],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "IRCTCinternational acceptance statement is conditional; no unconditionalinternational flag populated.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.renewal_benefit_value_inr",
+        "fees_and_charges.renewal_benefit_description",
+        "limits_and_non_credit_fields.daily_atm_limit_inr",
+        "limits_and_non_credit_fields.daily_pos_limit_inr",
+        "limits_and_non_credit_fields.daily_ecom_limit_inr",
+        "limits_and_non_credit_fields.daily_contactless_limit_inr",
+        "benefits_catalog",
+        "lifestyle_and_perks.golf.rounds_or_lessons_per_month",
+        "lifestyle_and_perks.golf.spend_condition_inr",
+        "lifestyle_and_perks.golf.spend_condition_period",
+        "lifestyle_and_perks.golf.notes",
+        "lifestyle_and_perks.golf.enabled",
+        "lifestyle_and_perks.movies.max_discount_inr",
+        "lifestyle_and_perks.movies.uses_per_month",
+        "lifestyle_and_perks.movies.min_tickets",
+        "lifestyle_and_perks.movies.spend_condition_inr",
+        "lifestyle_and_perks.movies.platform",
+        "lifestyle_and_perks.movies.offer_type",
+        "lifestyle_and_perks.movies.spend_condition_period",
+        "lifestyle_and_perks.movies.enabled",
+        "lifestyle_and_perks.dining.discount_pct",
+        "lifestyle_and_perks.dining.monthly_cap_inr",
+        "lifestyle_and_perks.dining.min_bill_inr",
+        "lifestyle_and_perks.dining.program",
+        "lifestyle_and_perks.dining.notes",
+        "lifestyle_and_perks.dining.enabled",
+        "lifestyle_and_perks.rupay_select_and_wellness.spa_sessions",
+        "lifestyle_and_perks.rupay_select_and_wellness.gym_membership",
+        "lifestyle_and_perks.rupay_select_and_wellness.health_checkup",
+        "lifestyle_and_perks.rupay_select_and_wellness.pharmacy_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_memberships",
+        "lifestyle_and_perks.rupay_select_and_wellness.cab_vouchers",
+        "lifestyle_and_perks.rupay_select_and_wellness.concierge_24x7",
+        "lifestyle_and_perks.rupay_select_and_wellness.airport_meet_and_greet",
+        "lifestyle_and_perks.rupay_select_and_wellness.roadside_assistance",
+        "lifestyle_and_perks.rupay_select_and_wellness.ott_membership_names"
+      ],
+      "topic": "Reported research gap",
+      "status": "unavailable",
+      "reason": "Welcome benefits for fee-waived issuance outside explicit historical window require offer terms.",
+      "document_ids": []
+    },
+    {
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.annual_fee_waiver_spend_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.annual_fee_waiver_spend_inr\",\"value\":150000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-6"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.annual_fee_waiver_period",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.annual_fee_waiver_period\",\"value\":\"anniversary year before renewal date\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-7"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.upi_earn_rate_raw"
+      ],
+      "topic": "Unpromoted report claim: rewards.upi_earn_rate_raw",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.upi_earn_rate_raw\",\"value\":\"1 Reward Point per INR100 eligible UPI spend; cap500/calendar month in card-specific terms.\",\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/rupay-credit-card\",\"quote\":\"IRCTC HDFC Bank Credit Card ... Earn1 Reward point for every₹100 spent through UPI.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-3"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-11"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_points",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_points\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-12"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.base_earn_spend_unit_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.base_earn_spend_unit_inr\",\"value\":100,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-13"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "Unpromoted report claim: rewards.unit_name",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.unit_name\",\"value\":\"Reward Points\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-14"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "Unpromoted report claim: rewards.reward_type",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.reward_type\",\"value\":\"restricted train-ticket reward points\",\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-15"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.best_redemption_value_inr"
+      ],
+      "topic": "Unpromoted report claim: rewards.best_redemption_value_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.best_redemption_value_inr\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-16"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "Unpromoted report claim: rewards.accelerated_rules",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.accelerated_rules\",\"value\":[{\"reward_pct\":null,\"spend_min_inr\":100,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"IRCTC website/Rail Connect and HDFC SmartBuy train tickets\",\"earn_rate_raw\":\"5RP/INR100 =1X base+4X additional; maximum1000RP/month and12000RP/year\",\"period\":\"month and year\",\"conditions\":\"IRCTC merchant TID/MID required; net settled spends; cancellation reverses points.\"},{\"reward_pct\":5,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":1000,\"category\":\"SmartBuy train-ticket additional cashback\",\"earn_rate_raw\":\"Additional5% cashback; maximumINR1000/month andINR12000/year\",\"period\":\"month and year\",\"conditions\":\"In addition to5X points; SmartBuy offer dynamic/changeable.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"5X pointsIRCTC...1000RP/month12000annually ...5%additional cashback cappedINR1000/monthINR12000annually.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-18"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "Unpromoted report claim: rewards.redemption_options",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.redemption_options\",\"value\":[{\"value_per_point_inr\":1,\"min_points\":100,\"fee_inr\":99,\"method\":\"SmartBuy train-ticket Points+Pay only\",\"notes\":\"INR99+GST redemption fee; maximum70% train-ticket fare including passengers andIRCTC service charges; rest card payment. No cash/statement redemption.\"}],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"Only ... Smartbuy ... Train tickets ...Rs99+GST ...min100 points ...70% fare ticket amount inclusive fares all passengers and service charges.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-19"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"UPI cap500/calendar month; grocery1000RP/month12000annually; other-spends1000RP/month12000annually. Points credited primary account including add-on spends. Joining fee levied45th day. Terms use statement-cycle posting and availability after statement generation; product page elsewhere says calendar-month posting.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"UPI cap500/calendar month; grocery1000RP/month12000annually; other-spends1000RP/month12000annually. Points credited primary account including add-on spends. Joining fee levied45th day. Terms use statement-cycle posting and availability after statement generation; product page elsewhere says calendar-month posting.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-20"
+      ]
+    },
+    {
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "Unpromoted report claim: exclusions.no_reward_categories",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"exclusions.no_reward_categories\",\"value\":[\"Fuel\",\"Wallet/gift/prepaid loads and vouchers\",\"Cash advances\",\"Outstanding-balance payments\",\"Card fees/charges\",\"Government\",\"Rent/property management\",\"Education\",\"SmartEMI/DAE\",\"Merchant EMI interest\",\"Online skill-based gaming\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"Reward Points NOT accrue ...Fuel ...Wallet/Gift/Prepaid/Voucher ...cash ...balances ...fees ...Government andRental ...Education ...SmartEMI ...Merchant EMI interest. Fair Usage: Online Skill based Gaming0/no rewards.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-21"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Merchant EMI principal described as eligible in older accrual section; current MITC excludesEasyEMI/e-wallet and reversesSmartEMI points. Do not promiseEMI rewards without clarification.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"Merchant EMI principal described as eligible in older accrual section; current MITC excludesEasyEMI/e-wallet and reversesSmartEMI points. Do not promiseEMI rewards without clarification.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-22"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.indian_citizen_only",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.indian_citizen_only\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-23"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_salaried\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-24"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_salaried",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_salaried\",\"value\":60,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-25"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_age_self_employed\",\"value\":21,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-26"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.max_age_self_employed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.max_age_self_employed\",\"value\":65,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-27"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.min_income_salaried_monthly_inr",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.min_income_salaried_monthly_inr\",\"value\":12000,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-28"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.income_disclosed",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.income_disclosed\",\"value\":true,\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-29"
+      ]
+    },
+    {
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "Unpromoted report claim: eligibility_and_application.employment_types",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"eligibility_and_application.employment_types\",\"value\":[\"Salaried\",\"Self-employed\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-30"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Self-employed annualITR must be strictly>INR600000; salariedINR12000/month markedT&C. Credit limit/approval set individually by bank.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"Self-employed annualITR must be strictly>INR600000; salariedINR12000/month markedT&C. Credit limit/approval set individually by bank.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-31"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Railway lounge validation INR2 non-refundable;2hours, buffet meal, tea/coffee,Wi-Fi etc; extra services chargeable. Visits above quarterly quota at lounge discretion and charged. Not airport lounge entitlement.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"Railway lounge validation INR2 non-refundable;2hours, buffet meal, tea/coffee,Wi-Fi etc; extra services chargeable. Visits above quarterly quota at lounge discretion and charged. Not airport lounge entitlement.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-35"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"WelcomeINR500 gift voucher after1 transaction any amount within37days; vouchers issued within90working days after issuance month; claim bySMS/email. Loyalty link requires paid joining fee plus matching email,mobile,DOB;11digit loyalty number from card. Rewards not transferable or combinable with otherHDFC accounts.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\",\"quote\":\"WelcomeINR500 gift voucher after1 transaction any amount within37days; vouchers issued within90working days after issuance month; claim bySMS/email. Loyalty link requires paid joining fee plus matching email,mobile,DOB;11digit loyalty number from card. Rewards not transferable or combinable with otherHDFC accounts.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-1"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-41"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"INR500 milestone onINR30000 net retail/calendar quarter for all customers from1January2026; older issuance90day cycles ended2025. Cash,DAE,Cash-on-Call,BalanceTransfer,fees,personal-loan-on-card excluded; refunds/disputes reverse spend. LTF welcome exception described only for cards issued1October–31December2025, not universalLTF.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\",\"quote\":\"INR500 milestone onINR30000 net retail/calendar quarter for all customers from1January2026; older issuance90day cycles ended2025. Cash,DAE,Cash-on-Call,BalanceTransfer,fees,personal-loan-on-card excluded; refunds/disputes reverse spend. LTF welcome exception described only for cards issued1October–31December2025, not universalLTF.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-2"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-42"
+      ]
+    },
+    {
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "Unpromoted report claim: fees_and_charges.rent_fee_pct",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"fees_and_charges.rent_fee_pct\",\"value\":1,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-61"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Rewards Redemption Fee: Rs99 + GST per catalogue redemption request. Cashback Redemption Charges: Rs50 + GST per cashback redemption request. GST applicable on all Fees, Interest and other Charges. Cashback credits are not payment for the previous statement; customer must pay previous outstanding.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Rewards Redemption Fee: Rs99 + GST per catalogue redemption request. Cashback Redemption Charges: Rs50 + GST per cashback redemption request. GST applicable on all Fees, Interest and other Charges. Cashback credits are not payment for the previous statement; customer must pay previous outstanding.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-73"
+      ]
+    },
+    {
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "Unpromoted report claim: audit_and_evidence.notes",
+      "status": "unavailable",
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path Original claim: {\"path\":\"audit_and_evidence.notes\",\"value\":[\"Reward points: insurance maximum 2000/month for these variants; utility and telecom 2000 points each/calendar month; online skill-based gaming no points from 1 July 2025; education through third-party apps no points from 1 September 2024; rent and government transactions excluded for consumer variants; points nullified after more than 365 days of non-use.\"],\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Reward points: insurance maximum 2000/month for these variants; utility and telecom 2000 points each/calendar month; online skill-based gaming no points from 1 July 2025; education through third-party apps no points from 1 September 2024; rent and government transactions excluded for consumer variants; points nullified after more than 365 days of non-use.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-74"
+      ]
+    },
+    {
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "Unpromoted report claim: rewards.points_expiry_months",
+      "status": "conflicting",
+      "reason": "Conflicting claims have no resolved current value. Original claim: {\"path\":\"rewards.points_expiry_months\",\"value\":24,\"sourceUrl\":\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\",\"quote\":\"Reward Points/CashPoints valid2years from accumulation;IRCTC not listed as exception.\",\"checkedAt\":\"2026-12-29\"}",
+      "document_ids": [
+        "hdfc-rupay-irctc-credit-card-doc-4"
+      ],
+      "claim_ids": [
+        "hdfc-rupay-irctc-credit-card-claim-75"
+      ]
+    }
+  ],
+  "sourced_claims": [
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-1",
+      "paths": [
+        "audit_and_evidence.official_product_url"
+      ],
+      "topic": "audit_and_evidence.official_product_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/credit-cards/irctc-credit-card\"",
+      "quotation": "Official product page: IRCTC HDFC Bank Credit Card | HDFC Bank",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-2",
+      "paths": [
+        "fees_and_charges.joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.joining_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-3",
+      "paths": [
+        "fees_and_charges.annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-4",
+      "paths": [
+        "fees_and_charges.joining_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.joining_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-5",
+      "paths": [
+        "fees_and_charges.annual_fee_gst_extra"
+      ],
+      "topic": "fees_and_charges.annual_fee_gst_extra",
+      "reported_value_json": "true",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-6",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_spend_inr"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_spend_inr",
+      "reported_value_json": "150000",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-7",
+      "paths": [
+        "fees_and_charges.annual_fee_waiver_period"
+      ],
+      "topic": "fees_and_charges.annual_fee_waiver_period",
+      "reported_value_json": "\"anniversary year before renewal date\"",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-8",
+      "paths": [
+        "identity.is_contactless"
+      ],
+      "topic": "identity.is_contactless",
+      "reported_value_json": "true",
+      "quotation": "Joining/Renewal₹500+Applicable Taxes. Spend₹150000 or more in anniversary year before renewal date for waiver.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-9",
+      "paths": [
+        "identity.network"
+      ],
+      "topic": "identity.network",
+      "reported_value_json": "[\"RuPay\"]",
+      "quotation": "IRCTC HDFC Bank Credit Card ... Earn1 Reward point for every₹100 spent through UPI.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/rupay-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-10",
+      "paths": [
+        "identity.is_upi_enabled"
+      ],
+      "topic": "identity.is_upi_enabled",
+      "reported_value_json": "true",
+      "quotation": "IRCTC HDFC Bank Credit Card ... Earn1 Reward point for every₹100 spent through UPI.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/rupay-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-3",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-11",
+      "paths": [
+        "rewards.upi_earn_rate_raw"
+      ],
+      "topic": "rewards.upi_earn_rate_raw",
+      "reported_value_json": "\"1 Reward Point per INR100 eligible UPI spend; cap500/calendar month in card-specific terms.\"",
+      "quotation": "IRCTC HDFC Bank Credit Card ... Earn1 Reward point for every₹100 spent through UPI.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/rupay-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-3",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-12",
+      "paths": [
+        "rewards.base_earn_points"
+      ],
+      "topic": "rewards.base_earn_points",
+      "reported_value_json": "1",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-13",
+      "paths": [
+        "rewards.base_earn_spend_unit_inr"
+      ],
+      "topic": "rewards.base_earn_spend_unit_inr",
+      "reported_value_json": "100",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-14",
+      "paths": [
+        "rewards.unit_name"
+      ],
+      "topic": "rewards.unit_name",
+      "reported_value_json": "\"Reward Points\"",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-15",
+      "paths": [
+        "rewards.reward_type"
+      ],
+      "topic": "rewards.reward_type",
+      "reported_value_json": "\"restricted train-ticket reward points\"",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-16",
+      "paths": [
+        "rewards.best_redemption_value_inr"
+      ],
+      "topic": "rewards.best_redemption_value_inr",
+      "reported_value_json": "1",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-17",
+      "paths": [
+        "audit_and_evidence.reward_terms_url"
+      ],
+      "topic": "audit_and_evidence.reward_terms_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf\"",
+      "quotation": "Other spends1RP perRs100. Train tickets onIRCTC/SmartBuy5RP perRs100. MinimumRs100, multiplesRs100.1RP=INR1 throughPoints+PaySmartBuy.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-18",
+      "paths": [
+        "rewards.accelerated_rules"
+      ],
+      "topic": "rewards.accelerated_rules",
+      "reported_value_json": "[{\"reward_pct\":null,\"spend_min_inr\":100,\"spend_max_inr\":null,\"monthly_cap_inr\":null,\"category\":\"IRCTC website/Rail Connect and HDFC SmartBuy train tickets\",\"earn_rate_raw\":\"5RP/INR100 =1X base+4X additional; maximum1000RP/month and12000RP/year\",\"period\":\"month and year\",\"conditions\":\"IRCTC merchant TID/MID required; net settled spends; cancellation reverses points.\"},{\"reward_pct\":5,\"spend_min_inr\":null,\"spend_max_inr\":null,\"monthly_cap_inr\":1000,\"category\":\"SmartBuy train-ticket additional cashback\",\"earn_rate_raw\":\"Additional5% cashback; maximumINR1000/month andINR12000/year\",\"period\":\"month and year\",\"conditions\":\"In addition to5X points; SmartBuy offer dynamic/changeable.\"}]",
+      "quotation": "5X pointsIRCTC...1000RP/month12000annually ...5%additional cashback cappedINR1000/monthINR12000annually.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-19",
+      "paths": [
+        "rewards.redemption_options"
+      ],
+      "topic": "rewards.redemption_options",
+      "reported_value_json": "[{\"value_per_point_inr\":1,\"min_points\":100,\"fee_inr\":99,\"method\":\"SmartBuy train-ticket Points+Pay only\",\"notes\":\"INR99+GST redemption fee; maximum70% train-ticket fare including passengers andIRCTC service charges; rest card payment. No cash/statement redemption.\"}]",
+      "quotation": "Only ... Smartbuy ... Train tickets ...Rs99+GST ...min100 points ...70% fare ticket amount inclusive fares all passengers and service charges.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-20",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"UPI cap500/calendar month; grocery1000RP/month12000annually; other-spends1000RP/month12000annually. Points credited primary account including add-on spends. Joining fee levied45th day. Terms use statement-cycle posting and availability after statement generation; product page elsewhere says calendar-month posting.\"]",
+      "quotation": "UPI cap500/calendar month; grocery1000RP/month12000annually; other-spends1000RP/month12000annually. Points credited primary account including add-on spends. Joining fee levied45th day. Terms use statement-cycle posting and availability after statement generation; product page elsewhere says calendar-month posting.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-21",
+      "paths": [
+        "exclusions.no_reward_categories"
+      ],
+      "topic": "exclusions.no_reward_categories",
+      "reported_value_json": "[\"Fuel\",\"Wallet/gift/prepaid loads and vouchers\",\"Cash advances\",\"Outstanding-balance payments\",\"Card fees/charges\",\"Government\",\"Rent/property management\",\"Education\",\"SmartEMI/DAE\",\"Merchant EMI interest\",\"Online skill-based gaming\"]",
+      "quotation": "Reward Points NOT accrue ...Fuel ...Wallet/Gift/Prepaid/Voucher ...cash ...balances ...fees ...Government andRental ...Education ...SmartEMI ...Merchant EMI interest. Fair Usage: Online Skill based Gaming0/no rewards.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-22",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Merchant EMI principal described as eligible in older accrual section; current MITC excludesEasyEMI/e-wallet and reversesSmartEMI points. Do not promiseEMI rewards without clarification.\"]",
+      "quotation": "Merchant EMI principal described as eligible in older accrual section; current MITC excludesEasyEMI/e-wallet and reversesSmartEMI points. Do not promiseEMI rewards without clarification.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-23",
+      "paths": [
+        "eligibility_and_application.indian_citizen_only"
+      ],
+      "topic": "eligibility_and_application.indian_citizen_only",
+      "reported_value_json": "true",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-24",
+      "paths": [
+        "eligibility_and_application.min_age_salaried"
+      ],
+      "topic": "eligibility_and_application.min_age_salaried",
+      "reported_value_json": "21",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-25",
+      "paths": [
+        "eligibility_and_application.max_age_salaried"
+      ],
+      "topic": "eligibility_and_application.max_age_salaried",
+      "reported_value_json": "60",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-26",
+      "paths": [
+        "eligibility_and_application.min_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.min_age_self_employed",
+      "reported_value_json": "21",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-27",
+      "paths": [
+        "eligibility_and_application.max_age_self_employed"
+      ],
+      "topic": "eligibility_and_application.max_age_self_employed",
+      "reported_value_json": "65",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-28",
+      "paths": [
+        "eligibility_and_application.min_income_salaried_monthly_inr"
+      ],
+      "topic": "eligibility_and_application.min_income_salaried_monthly_inr",
+      "reported_value_json": "12000",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-29",
+      "paths": [
+        "eligibility_and_application.income_disclosed"
+      ],
+      "topic": "eligibility_and_application.income_disclosed",
+      "reported_value_json": "true",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-30",
+      "paths": [
+        "eligibility_and_application.employment_types"
+      ],
+      "topic": "eligibility_and_application.employment_types",
+      "reported_value_json": "[\"Salaried\",\"Self-employed\"]",
+      "quotation": "SalariedIndian age21–60 Income(Monthly)₹12000 T&C; Self-employedIndian age21–65 annualITR>₹6lakh.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-31",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Self-employed annualITR must be strictly>INR600000; salariedINR12000/month markedT&C. Credit limit/approval set individually by bank.\"]",
+      "quotation": "Self-employed annualITR must be strictly>INR600000; salariedINR12000/month markedT&C. Credit limit/approval set individually by bank.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-32",
+      "paths": [
+        "lounge_access.railway.enabled"
+      ],
+      "topic": "lounge_access.railway.enabled",
+      "reported_value_json": "true",
+      "quotation": "8 complimentaryIRCTC Executive Lounge visits/year maximum2/quarter.₹2 charged to validate and non-refundable.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-33",
+      "paths": [
+        "lounge_access.railway.visits_count"
+      ],
+      "topic": "lounge_access.railway.visits_count",
+      "reported_value_json": "2",
+      "quotation": "8 complimentaryIRCTC Executive Lounge visits/year maximum2/quarter.₹2 charged to validate and non-refundable.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-34",
+      "paths": [
+        "lounge_access.railway.period"
+      ],
+      "topic": "lounge_access.railway.period",
+      "reported_value_json": "\"quarter (maximum8/year)\"",
+      "quotation": "8 complimentaryIRCTC Executive Lounge visits/year maximum2/quarter.₹2 charged to validate and non-refundable.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-35",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Railway lounge validation INR2 non-refundable;2hours, buffet meal, tea/coffee,Wi-Fi etc; extra services chargeable. Visits above quarterly quota at lounge discretion and charged. Not airport lounge entitlement.\"]",
+      "quotation": "Railway lounge validation INR2 non-refundable;2hours, buffet meal, tea/coffee,Wi-Fi etc; extra services chargeable. Visits above quarterly quota at lounge discretion and charged. Not airport lounge entitlement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-36",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_waiver_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_waiver_pct",
+      "reported_value_json": "1",
+      "quotation": "1% fuel surcharge waiver minimum₹400 maximum₹5000; maximum₹250/statement cycle. Renewal fee₹500+GST waived at₹150000 prior-year spend.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-37",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_min_txn_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_min_txn_inr",
+      "reported_value_json": "400",
+      "quotation": "1% fuel surcharge waiver minimum₹400 maximum₹5000; maximum₹250/statement cycle. Renewal fee₹500+GST waived at₹150000 prior-year spend.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-38",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_max_txn_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_max_txn_inr",
+      "reported_value_json": "5000",
+      "quotation": "1% fuel surcharge waiver minimum₹400 maximum₹5000; maximum₹250/statement cycle. Renewal fee₹500+GST waived at₹150000 prior-year spend.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-39",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_monthly_cap_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_monthly_cap_inr",
+      "reported_value_json": "250",
+      "quotation": "1% fuel surcharge waiver minimum₹400 maximum₹5000; maximum₹250/statement cycle. Renewal fee₹500+GST waived at₹150000 prior-year spend.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-40",
+      "paths": [
+        "fees_and_charges.railway_ticket_surcharge_rule"
+      ],
+      "topic": "fees_and_charges.railway_ticket_surcharge_rule",
+      "reported_value_json": "\"1% railway purchase fee reversed for successful bookings onIRCTC website/mobile app; cappedINR1000/month.\"",
+      "quotation": "ForIRCTC HDFC Bank ...1% ...waived off as charges reversal ...bookingsIRCTCmobileapp/website ...cappedINR1000/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-41",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"WelcomeINR500 gift voucher after1 transaction any amount within37days; vouchers issued within90working days after issuance month; claim bySMS/email. Loyalty link requires paid joining fee plus matching email,mobile,DOB;11digit loyalty number from card. Rewards not transferable or combinable with otherHDFC accounts.\"]",
+      "quotation": "WelcomeINR500 gift voucher after1 transaction any amount within37days; vouchers issued within90working days after issuance month; claim bySMS/email. Loyalty link requires paid joining fee plus matching email,mobile,DOB;11digit loyalty number from card. Rewards not transferable or combinable with otherHDFC accounts.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-1",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-42",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"INR500 milestone onINR30000 net retail/calendar quarter for all customers from1January2026; older issuance90day cycles ended2025. Cash,DAE,Cash-on-Call,BalanceTransfer,fees,personal-loan-on-card excluded; refunds/disputes reverse spend. LTF welcome exception described only for cards issued1October–31December2025, not universalLTF.\"]",
+      "quotation": "INR500 milestone onINR30000 net retail/calendar quarter for all customers from1January2026; older issuance90day cycles ended2025. Cash,DAE,Cash-on-Call,BalanceTransfer,fees,personal-loan-on-card excluded; refunds/disputes reverse spend. LTF welcome exception described only for cards issued1October–31December2025, not universalLTF.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/irctc-credit-card/irctc-tnc-09-10-25.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-2",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-43",
+      "paths": [
+        "audit_and_evidence.mitc_kfs_pdf_url"
+      ],
+      "topic": "audit_and_evidence.mitc_kfs_pdf_url",
+      "reported_value_json": "\"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf\"",
+      "quotation": "PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT CARDS; Updated on 21th December’26",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-44",
+      "paths": [
+        "fees_and_charges.interest_rate_monthly_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-45",
+      "paths": [
+        "fees_and_charges.interest_rate_apr_pct"
+      ],
+      "topic": "fees_and_charges.interest_rate_apr_pct",
+      "reported_value_json": "45",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-46",
+      "paths": [
+        "fees_and_charges.cash_advance_interest_monthly_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_interest_monthly_pct",
+      "reported_value_json": "3.75",
+      "quotation": "All other variants | Monthly 3.75% | Annually 45.0% (charges excluding GST).",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-47",
+      "paths": [
+        "fees_and_charges.cash_advance_fee_pct"
+      ],
+      "topic": "fees_and_charges.cash_advance_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Cash advance fee: transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-48",
+      "paths": [
+        "fees_and_charges.cash_advance_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_advance_min_fee_inr",
+      "reported_value_json": "500",
+      "quotation": "Cash advance fee: transaction fee of 2.5% (Excluding Infinia, Infinia Metal Edition) or ₹500 whichever is higher. All cash advances also carry a finance charge equal to charges on revolving credit from the date of withdrawal until full payment.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-49",
+      "paths": [
+        "fees_and_charges.interest_free_period_min_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_min_days",
+      "reported_value_json": "20",
+      "quotation": "Interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or if the Cardmember has availed of cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-50",
+      "paths": [
+        "fees_and_charges.interest_free_period_max_days"
+      ],
+      "topic": "fees_and_charges.interest_free_period_max_days",
+      "reported_value_json": "50",
+      "quotation": "Interest free credit period could range from 20 to 50 days ... not applicable if the Previous month’s balance has not been cleared in full or if the Cardmember has availed of cash from ATM.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-51",
+      "paths": [
+        "fees_and_charges.card_replacement_fee_inr"
+      ],
+      "topic": "fees_and_charges.card_replacement_fee_inr",
+      "reported_value_json": "199",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-52",
+      "paths": [
+        "fees_and_charges.addon_joining_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_joining_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-53",
+      "paths": [
+        "fees_and_charges.addon_annual_fee_inr"
+      ],
+      "topic": "fees_and_charges.addon_annual_fee_inr",
+      "reported_value_json": "0",
+      "quotation": "Reissue charges (Lost, Stolen, Damaged Card, or Network Change): ₹199 for non-metal cards (including virtual cards). Add-on Card Fee: Lifetime Free.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-54",
+      "paths": [
+        "fees_and_charges.overlimit_fee_pct"
+      ],
+      "topic": "fees_and_charges.overlimit_fee_pct",
+      "reported_value_json": "2.5",
+      "quotation": "Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550; requires explicit consent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-55",
+      "paths": [
+        "fees_and_charges.overlimit_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.overlimit_min_fee_inr",
+      "reported_value_json": "550",
+      "quotation": "Charges on overlimit account: 2.5% of overlimit amount, subject to a minimum of ₹550; requires explicit consent.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-56",
+      "paths": [
+        "fees_and_charges.cheque_bounce_or_autodebit_fee_pct"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_or_autodebit_fee_pct",
+      "reported_value_json": "2",
+      "quotation": "Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-57",
+      "paths": [
+        "fees_and_charges.cheque_bounce_min_fee_inr"
+      ],
+      "topic": "fees_and_charges.cheque_bounce_min_fee_inr",
+      "reported_value_json": "450",
+      "quotation": "Payment Return Charges: 2% of Payment amount subject to minimum of ₹450 ... Fee capped at Rs.4999 per instance.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-58",
+      "paths": [
+        "fees_and_charges.cash_payment_fee_inr"
+      ],
+      "topic": "fees_and_charges.cash_payment_fee_inr",
+      "reported_value_json": "100",
+      "quotation": "Cash Processing Fee: ₹100 (for all card payments made by depositing in HDFC Bank branches or ATMs). Duplicate physical statement charges: ₹10 per duplicate physical statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-59",
+      "paths": [
+        "fees_and_charges.duplicate_statement_fee_inr"
+      ],
+      "topic": "fees_and_charges.duplicate_statement_fee_inr",
+      "reported_value_json": "10",
+      "quotation": "Cash Processing Fee: ₹100 (for all card payments made by depositing in HDFC Bank branches or ATMs). Duplicate physical statement charges: ₹10 per duplicate physical statement.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-60",
+      "paths": [
+        "fees_and_charges.dcc_markup_pct"
+      ],
+      "topic": "fees_and_charges.dcc_markup_pct",
+      "reported_value_json": "1.75",
+      "quotation": "With effect from 15th May 2026, a Markup fee of 1.75% will be levied on all transactions carried out in Indian Currency at an international location or at merchants which are located in India but registered overseas.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-61",
+      "paths": [
+        "fees_and_charges.rent_fee_pct"
+      ],
+      "topic": "fees_and_charges.rent_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-62",
+      "paths": [
+        "fees_and_charges.education_fee_pct"
+      ],
+      "topic": "fees_and_charges.education_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-63",
+      "paths": [
+        "fees_and_charges.education_fee_third_party_only"
+      ],
+      "topic": "fees_and_charges.education_fee_third_party_only",
+      "reported_value_json": "true",
+      "quotation": "Rent Pay Transactions: 1% fee on transaction amount ... Fee capped at Rs4999 per transaction. Education: 1% fee through third party applications; fee capped at Rs4999 per transaction; direct college/school and international education transactions not charged.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-64",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_fee_pct"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-65",
+      "paths": [
+        "fees_and_charges.fuel_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.fuel_surcharge_threshold_inr",
+      "reported_value_json": "15000",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-66",
+      "paths": [
+        "fees_and_charges.utility_surcharge_pct"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_pct",
+      "reported_value_json": "1",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-67",
+      "paths": [
+        "fees_and_charges.utility_surcharge_threshold_inr"
+      ],
+      "topic": "fees_and_charges.utility_surcharge_threshold_inr",
+      "reported_value_json": "50000",
+      "quotation": "Fuel Charges: 1% on Fuel transaction exceeding Rs15,000 for consumer cards, applied on total transacted amount, capped Rs4999 per transaction. Utility Charges: 1% on utility spends exceeding Rs50,000 per calendar month for consumer cards; applied on total utility spends, capped Rs4999 per month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-68",
+      "paths": [
+        "fees_and_charges.gaming_fee_pct"
+      ],
+      "topic": "fees_and_charges.gaming_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-69",
+      "paths": [
+        "fees_and_charges.gaming_threshold_inr"
+      ],
+      "topic": "fees_and_charges.gaming_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-70",
+      "paths": [
+        "fees_and_charges.wallet_load_fee_pct"
+      ],
+      "topic": "fees_and_charges.wallet_load_fee_pct",
+      "reported_value_json": "1",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-71",
+      "paths": [
+        "fees_and_charges.wallet_load_threshold_inr"
+      ],
+      "topic": "fees_and_charges.wallet_load_threshold_inr",
+      "reported_value_json": "10000",
+      "quotation": "W.e.f.1 July 2025: Online Skill based Gaming spends exceeding Rs10,000/calendar month and Wallet Loading (excl PayZapp) exceeding Rs10,000/calendar month attract 1% on total category spends, capped Rs4999/month.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-72",
+      "paths": [
+        "fees_and_charges.late_payment_fee_slabs"
+      ],
+      "topic": "fees_and_charges.late_payment_fee_slabs",
+      "reported_value_json": "[{\"min_outstanding_inr\":0,\"max_outstanding_inr\":100,\"fee_inr\":0,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":101,\"max_outstanding_inr\":500,\"fee_inr\":100,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":501,\"max_outstanding_inr\":1000,\"fee_inr\":500,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":1001,\"max_outstanding_inr\":5000,\"fee_inr\":600,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":5001,\"max_outstanding_inr\":10000,\"fee_inr\":750,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":10001,\"max_outstanding_inr\":25000,\"fee_inr\":900,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":25001,\"max_outstanding_inr\":50000,\"fee_inr\":1100,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"},{\"min_outstanding_inr\":50001,\"max_outstanding_inr\":null,\"fee_inr\":1300,\"notes\":\"Excluding GST; based on outstanding amount (TAD).\"}]",
+      "quotation": "Late Payment Fee table: <=₹100 Nil; ₹101–500 ₹100; ₹501–1000 ₹500; ₹1001–5000 ₹600; ₹5001–10000 ₹750; ₹10001–25000 ₹900; ₹25001–50000 ₹1100; >₹50000 ₹1300.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "supported",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": null
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-73",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Rewards Redemption Fee: Rs99 + GST per catalogue redemption request. Cashback Redemption Charges: Rs50 + GST per cashback redemption request. GST applicable on all Fees, Interest and other Charges. Cashback credits are not payment for the previous statement; customer must pay previous outstanding.\"]",
+      "quotation": "Rewards Redemption Fee: Rs99 + GST per catalogue redemption request. Cashback Redemption Charges: Rs50 + GST per cashback redemption request. GST applicable on all Fees, Interest and other Charges. Cashback credits are not payment for the previous statement; customer must pay previous outstanding.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-74",
+      "paths": [
+        "audit_and_evidence.notes"
+      ],
+      "topic": "audit_and_evidence.notes",
+      "reported_value_json": "[\"Reward points: insurance maximum 2000/month for these variants; utility and telecom 2000 points each/calendar month; online skill-based gaming no points from 1 July 2025; education through third-party apps no points from 1 September 2024; rent and government transactions excluded for consumer variants; points nullified after more than 365 days of non-use.\"]",
+      "quotation": "Reward points: insurance maximum 2000/month for these variants; utility and telecom 2000 points each/calendar month; online skill-based gaming no points from 1 July 2025; education through third-party apps no points from 1 September 2024; rent and government transactions excluded for consumer variants; points nullified after more than 365 days of non-use.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "unmapped",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Unsupported literal schema path/value: overlay.audit_and_evidence.notes: unsupported evidence path"
+    },
+    {
+      "claim_id": "hdfc-rupay-irctc-credit-card-claim-75",
+      "paths": [
+        "rewards.points_expiry_months"
+      ],
+      "topic": "rewards.points_expiry_months",
+      "reported_value_json": "24",
+      "quotation": "Reward Points/CashPoints valid2years from accumulation;IRCTC not listed as exception.",
+      "locator": null,
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "checked_at": "2026-12-29",
+      "document_id": "hdfc-rupay-irctc-credit-card-doc-4",
+      "status": "conflicting",
+      "effective_from": null,
+      "effective_to": null,
+      "reason": "Conflicting claims have no resolved current value."
+    }
+  ]
+}

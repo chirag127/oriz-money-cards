@@ -1,0 +1,40 @@
+---
+import { getCardArtwork } from '@/lib/cards/artwork';
+interface Props {
+  cardId: string;
+  cardName: string;
+  compact?: boolean;
+  loading?: 'eager' | 'lazy';
+}
+const { cardId, cardName, compact = false, loading = 'lazy' } = Astro.props;
+const artwork = getCardArtwork(cardId);
+---
+<figure class:list={['card-artwork', { 'card-artwork-compact': compact }]}>
+  {artwork ? <>
+    <img src={artwork.src} width={artwork.width} height={artwork.height} alt={artwork.alt} loading={loading} decoding="async" />
+    <figcaption>
+      <a href={artwork.productUrl} rel="noreferrer">{artwork.attribution} artwork</a>
+      <span aria-hidden="true"> · </span>
+      <a href={artwork.sourceUrl} rel="noreferrer" aria-label={`Original image source for ${cardName}`} title={artwork.rightsNote}>Source</a>
+    </figcaption>
+  </> : <>
+    <svg class="editorial-artwork" width="240" height="120" viewBox="0 0 240 120" role="img" aria-label={`Original abstract editorial illustration for ${cardName}; not issuer card artwork`}>
+      <circle class="illustration-circle" cx="74" cy="60" r="43" />
+      <path class="illustration-lines" d="M120 26h88M120 43h60M120 60h78M120 77h45M120 94h68" />
+      <path class="illustration-lines" d="M39 60c12-28 24 28 36 0s24 28 36 0" />
+    </svg>
+    <figcaption>Original editorial illustration<br />Not issuer artwork</figcaption>
+  </>}
+</figure>
+<style>
+  .card-artwork { min-width: 0; margin: 0; }
+  .card-artwork img, .editorial-artwork { display: block; width: 100%; height: 8rem; object-fit: contain; }
+  .card-artwork figcaption { color: var(--muted-foreground); font-size: .6875rem; line-height: 1.45; text-align: center; }
+  .card-artwork figcaption a { text-decoration: underline; text-underline-offset: .15em; }
+  .card-artwork figcaption a:hover { color: var(--foreground); }
+  .card-artwork-compact img, .card-artwork-compact .editorial-artwork { height: 5.5rem; }
+  .card-artwork-compact figcaption { font-size: .625rem; }
+  .editorial-artwork { color: var(--primary); }
+  .illustration-circle { fill: var(--muted); stroke: var(--border); stroke-width: 2; }
+  .illustration-lines { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+</style>

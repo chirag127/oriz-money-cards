@@ -1,0 +1,47 @@
+{
+  "cardId": "bank-of-baroda-bob-bhoomi-rupay-select-debit",
+  "category": "rupay_select_debit",
+  "checkedAt": "2026-12-29",
+  "sources": [
+    { "url": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card", "title": "Bank of Baroda — bob Bhoomi RuPay Select Debit Card" }
+  ],
+  "evidence": [
+    { "path": "identity.name", "value": "bob Bhoomi RuPay Select Debit Card", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "identity.card_type", "value": "debit", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "identity.network", "value": ["RuPay"], "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "identity.network_tier", "value": "Select", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "identity.material", "value": "Recycled PVC (rPVC)", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "identity.is_contactless", "value": true, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "fees_and_charges.joining_fee_inr", "value": 500, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "fees_and_charges.annual_fee_inr", "value": 500, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "limits_and_non_credit_fields.daily_atm_limit_inr", "value": 50000, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "limits_and_non_credit_fields.daily_pos_limit_inr", "value": 100000, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "limits_and_non_credit_fields.daily_ecom_limit_inr", "value": 100000, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "limits_and_non_credit_fields.international_usage_allowed", "value": true, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lounge_access.domestic_airport.enabled", "value": true, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lounge_access.domestic_airport.visits_count", "value": 1, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lounge_access.domestic_airport.period", "value": "quarter", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lounge_access.domestic_airport.spend_condition_inr", "value": 5000, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lounge_access.domestic_airport.spend_condition_period", "value": "previous quarter; POS/e-commerce transactions only; effective 2025-11-03", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lounge_access.international_airport.enabled", "value": true, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lounge_access.international_airport.visits_count", "value": 2, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lounge_access.international_airport.period", "value": "calendar year; effective 2025-04-01", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lifestyle_and_perks.golf.enabled", "value": true, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lifestyle_and_perks.golf.notes", "value": "One complimentary golf lesson or round every quarter.", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lifestyle_and_perks.rupay_select_and_wellness.gym_membership", "value": "One complimentary membership every quarter: 90 days of home workouts or 30 days of offline workouts.", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lifestyle_and_perks.rupay_select_and_wellness.health_checkup", "value": "One complimentary health check-up package every quarter.", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lifestyle_and_perks.rupay_select_and_wellness.spa_sessions", "value": "One complimentary spa session or salon service every quarter.", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lifestyle_and_perks.rupay_select_and_wellness.cab_vouchers", "value": "One complimentary INR 100 cab-service coupon every quarter.", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "lifestyle_and_perks.rupay_select_and_wellness.ott_memberships", "value": "One complimentary 12-month Prime Video, Zee 5 HD or SonyLIV membership every year.", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "insurance_and_protection.personal_accident_cover_inr", "value": 1000000, "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "insurance_and_protection.insurance_claim_conditions", "value": "Accidental death or permanent total disability cover up to INR 10 lakh. RuPay manages the insurance. At least one successful RuPay-card-induced financial POS/e-commerce transaction (on-us or off-us) is required within 30 days before the accident, including the accident date.", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" },
+    { "path": "audit_and_evidence.official_product_url", "value": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card", "sourceUrl": "https://bankofbaroda.bank.in/digital-products/cards/debit-cards/rupay-select-debit-card" }
+  ],
+  "notes": [
+    "Editorial RuPay Select debit classification uses the distinct existing Bhoomi card ID, not the separate legacy bob-rupay-select-debit-card row.",
+    "Issuance is INR 500 plus taxes. Annual fee is free in the first year and INR 500 plus taxes from year two; first-year annual-fee freedom does not waive the issuance fee. Re-issuance is INR 200 plus taxes, but lost-versus-damaged fee applicability was not separately verified.",
+    "The INR 100,000 POS/e-commerce amount is a shared daily purchase limit, not two additive allowances. INR 5,000 contactless without PIN is a per-transaction threshold, not a verified daily contactless limit.",
+    "The quarterly lounge spend gate and quarterly wellness frequencies must not be converted into unconditional annual entitlements or monthly allowances.",
+    "Insurance is conditional coverage, not a cash benefit valuation. GST rate, forex charges, full network redemption terms, guest/add-on rights, transferability, resale prices and scenario valuations remain unverified."
+  ]
+}
