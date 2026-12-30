@@ -20,8 +20,8 @@ interface AiPanelProps {
 const PRIVACY_NOTICE: Record<Privacy, string> = {
   any: AI_THIRD_PARTY_NOTICE,
   'no-log':
-    'Private mode: this helper skips AI services that may log prompts. It uses only on-device AI or services that do not keep your prompts.',
-  local: 'Local only: this helper runs only with on-device AI and never sends your data to a cloud service.',
+    'Private mode: this helper uses on-device AI or an enabled loopback Ollama endpoint. Remote services are excluded; a local server may keep its own logs.',
+  local: 'Local only: this helper uses on-device AI or an enabled loopback Ollama endpoint. Remote destinations and redirects are blocked.',
 };
 
 /**

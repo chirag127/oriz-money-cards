@@ -1,9 +1,11 @@
 ---
 import Crumbs from '@/components/Crumbs.astro';
 import { CardDetail } from '@/components/cards/CardDetail';
+import { ResearchDossierPanel } from '@/components/cards/ResearchDossierPanel';
 import CardsLayout from '@/layouts/CardsLayout.astro';
 import { inr } from '@/lib/cards/format';
 import { getCardById, loadAllCards } from '@/lib/cards/loader';
+import { getResearchDossier } from '@/lib/cards/dossier-loader';
 import { issuerHref } from '@/lib/cards/paths';
 import { absoluteUrl, YMYL_DISCLAIMER } from '@/lib/site';
 
@@ -11,6 +13,7 @@ export function getStaticPaths() {
   return loadAllCards().map((c) => ({ params: { id: c.id } }));
 }
 const card = getCardById(Astro.params.id as string)!;
+const dossier = getResearchDossier(card.id, loadAllCards());
 const annualFee = card.detail ? card.detail.fees_and_charges.annual_fee_inr : card.fees.annualInr;
 const fee = annualFee === null ? '' : ` Recorded annual fee ${inr(annualFee)}; confirm tax treatment with the issuer.`;
 const crumbs = [
@@ -26,6 +29,7 @@ const jsonLd = [{
 ---
 <CardsLayout title={`${card.name} fees, rewards and lounge | Oriz Cards`} description={`${card.name} by ${card.issuerName}: joining and annual fee, fee waiver, reward rate, forex markup and lounge access in plain words.${fee}`} jsonLd={jsonLd} noindex={card.confidence === 'low'}>
   <Crumbs items={crumbs} />
-  <CardDetail card={card} />
+  <CardDetail card={card} showDossier={false} />
+  <ResearchDossierPanel card={card} dossier={dossier} client:load />
   <p role="note" class="mt-6 rounded-lg border bg-muted/50 px-3.5 py-2.5 text-sm text-muted-foreground">{YMYL_DISCLAIMER}</p>
 </CardsLayout>

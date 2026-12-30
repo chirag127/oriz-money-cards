@@ -1,32 +1,34 @@
 ---
 import { CardFacts, documentFacts } from '@/components/cards/CardFacts';
-import CardArtwork from '@/components/cards/CardArtwork.astro';
+import { BankLogo } from '@/components/cards/BankLogo';
 import { TYPE_SINGULAR } from '@/lib/cards/format';
 import { cardHref, compareHref } from '@/lib/cards/paths';
 import type { CardDoc } from '@/lib/cards/types';
 import { withBase } from '@/lib/site';
 interface Props { card: CardDoc; tone?: 'violet' | 'blue' | 'emerald' }
 const { card, tone = 'blue' } = Astro.props;
+const facts = documentFacts(card, true);
 ---
 <article class="catalog-card">
   <div class:list={['catalog-card-preview', `cards-tone-${tone}`]}>
     <div class="catalog-card-heading">
-      <div class="catalog-card-topline"><span>{card.issuerName}</span></div>
+      <div class="catalog-card-topline cards-issuer-line"><BankLogo issuerId={card.issuerId} issuerName={card.issuerName} /><span>{card.issuerName}</span></div>
       <h3><a href={withBase(cardHref(card))}>{card.name}</a></h3>
       <p>{[TYPE_SINGULAR[card.type], ...card.networks].join(' · ')}</p>
     </div>
-    <CardArtwork cardId={card.id} cardName={card.name} compact />
   </div>
   <div class="catalog-card-body">
-    <CardFacts facts={documentFacts(card)} />
-    <p class="catalog-card-note">Catalog snapshot · verify current terms.</p>
+    {facts.length > 0 && <CardFacts facts={facts.slice(0, 4)} />}
+    {facts.length < 4 && <p class="catalog-card-note">More details need checking; missing information does not mean ₹0 or no benefit.</p>}
+    {facts.length > 4 && <details class="cards-card-more">
+      <summary>More details</summary>
+      <CardFacts facts={facts.slice(4)} />
+      <p class="catalog-card-note">Catalog snapshot · verify current terms.</p>
+    </details>}
     <div class="catalog-card-actions"><a href={withBase(cardHref(card))}>View card <span aria-hidden="true">↗</span></a><a href={withBase(compareHref([card.id]))} aria-label={`Compare ${card.name}`}>Compare</a><a href={withBase(`/estimate/?card=${encodeURIComponent(card.id)}`)} aria-label={`Estimate value of ${card.name}`}>Estimate value</a></div>
   </div>
 </article>
 <style>
-  .catalog-card { height: 100%; }
-  .catalog-card-preview { display: grid; grid-template-columns: minmax(0, 1fr) 7rem; gap: .6rem; align-items: center; }
   .catalog-card-heading { min-width: 0; }
-  .catalog-card-heading p { margin-top: .2rem; font-size: .8125rem; line-height: 1.45; }
-  @media (min-width: 640px) and (max-width: 760px) { .catalog-card-preview { grid-template-columns: minmax(0, 1fr) 5.5rem; gap: .4rem; } }
+  .catalog-card-heading p { margin-top: .15rem; font-size: .75rem; line-height: 1.35; }
 </style>

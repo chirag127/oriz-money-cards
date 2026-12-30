@@ -27,11 +27,21 @@ function label(key: string): string {
   return text.charAt(0).toUpperCase() + text.slice(1);
 }
 const money = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 2 });
+/** A missing value is not a negative answer. Preserve recorded zero and false. */
+export function hasRecordedValue(value: unknown): boolean {
+  if (value == null) return false;
+  if (typeof value === 'string') return value.trim().length > 0;
+  if (typeof value === 'number') return Number.isFinite(value);
+  if (typeof value === 'boolean') return true;
+  if (Array.isArray(value)) return value.some(hasRecordedValue);
+  if (typeof value === 'object') return Object.values(value).some(hasRecordedValue);
+  return false;
+}
+
 function Value({ value, name }: { readonly value: unknown; readonly name: string }): ReactNode {
-  if (value === null || value === undefined || value === '') return <span className="cards-field-unknown">Not known</span>;
+  if (!hasRecordedValue(value)) return null;
   if (typeof value === 'boolean') return value ? 'Yes' : 'No';
   if (typeof value === 'number') {
-    if (!Number.isFinite(value)) return <span className="cards-field-unknown">Not known</span>;
     if (name.endsWith('_inr')) return `₹${money.format(value)}`;
     if (name.endsWith('_usd')) return `US$${money.format(value)}`;
     if (name.endsWith('_pct')) return `${money.format(value)}%`;
@@ -42,14 +52,14 @@ function Value({ value, name }: { readonly value: unknown; readonly name: string
     return value.includes('_') && /^[a-z_]+$/.test(value) ? label(value) : value;
   }
   if (Array.isArray(value)) {
-    if (!value.length) return <span className="cards-field-unknown">No entries recorded; this does not confirm none apply.</span>;
-    return <ul className="cards-field-list">{value.map((item, index) => <li key={`${name}-${index}`}><Value value={item} name={name} /></li>)}</ul>;
+    return <ul className="cards-field-list">{value.map((item, index) => hasRecordedValue(item) ? <li key={`${name}-${index}`}><Value value={item} name={name} /></li> : null)}</ul>;
   }
-  if (typeof value === 'object') return <Fields fields={value as Record<string, unknown>} />;
-  return <span className="cards-field-unknown">Not known</span>;
+  if (typeof value === 'object' && value !== null) return <RecordedFields fields={value as Record<string, unknown>} />;
+  return null;
 }
-function Fields({ fields }: { readonly fields: Record<string, unknown> }) {
-  return <dl>{Object.entries(fields).map(([key, value]) => <div className="cards-field-row" key={key}><dt>{label(key)}</dt><dd><Value name={key} value={value} /></dd></div>)}</dl>;
+export function RecordedFields({ fields }: { readonly fields: Record<string, unknown> }) {
+  if (!hasRecordedValue(fields)) return null;
+  return <dl>{Object.entries(fields).map(([key, value]) => hasRecordedValue(value) ? <div className="cards-field-row" key={key}><dt>{label(key)}</dt><dd><Value name={key} value={value} /></dd></div> : null)}</dl>;
 }
 type Audit = CardRecordV2['audit_and_evidence'];
 type Evidence = NonNullable<Audit['field_evidence']>[number] | NonNullable<Audit['sourced_claims']>[number];
@@ -58,18 +68,17 @@ function EvidenceEntry({ entry, documents }: { readonly entry: Evidence; readonl
   const isClaim = 'claim_id' in entry;
   return <article className="rounded-xl border p-4">
     <dl>
-      <div className="cards-field-row"><dt>Claim or field</dt><dd><Value name="path" value={isClaim ? entry.topic : entry.path} /></dd></div>
-      {isClaim && <div className="cards-field-row"><dt>Related record paths</dt><dd><Value name="paths" value={entry.paths} /></dd></div>}
-      {isClaim && <div className="cards-field-row"><dt>Preserved reported value (JSON, not a calculator input)</dt><dd><Value name="reported_value_json" value={entry.reported_value_json} /></dd></div>}
-      <div className="cards-field-row"><dt>Evidence status</dt><dd><Value name="status" value={entry.status} /></dd></div>
-      <div className="cards-field-row"><dt>Evidence role</dt><dd>{isClaim ? 'Preserved research claim; not an assigned calculator input' : <Value name="source_kind" value={entry.source_kind} />}</dd></div>
+      {hasRecordedValue(isClaim ? entry.topic : entry.path) && <div className="cards-field-row"><dt>Claim or field</dt><dd><Value name="path" value={isClaim ? entry.topic : entry.path} /></dd></div>}
+      {isClaim && hasRecordedValue(entry.paths) && <div className="cards-field-row"><dt>Related record paths</dt><dd><Value name="paths" value={entry.paths} /></dd></div>}
+      {isClaim && hasRecordedValue(entry.reported_value_json) && <div className="cards-field-row"><dt>Preserved reported value (JSON, not a calculator input)</dt><dd><Value name="reported_value_json" value={entry.reported_value_json} /></dd></div>}
+      {hasRecordedValue(entry.status) && <div className="cards-field-row"><dt>Evidence status</dt><dd><Value name="status" value={entry.status} /></dd></div>}
+      {(isClaim || hasRecordedValue(entry.source_kind)) && <div className="cards-field-row"><dt>Evidence role</dt><dd>{isClaim ? 'Preserved research claim; not an assigned calculator input' : <Value name="source_kind" value={entry.source_kind} />}</dd></div>}
     </dl>
-    <p className="mt-3 text-sm font-semibold">Exact quotation</p>
-    {typeof entry.quotation === 'string' && entry.quotation !== '' ? <blockquote className="my-2 border-l-2 pl-4 text-sm leading-7">{entry.quotation}</blockquote> : <p className="cards-field-unknown">No quotation recorded; a link alone does not verify the claim.</p>}
-    <Fields fields={{ locator: entry.locator, checked_at: entry.checked_at, effective_from: entry.effective_from, effective_to: entry.effective_to, source_url: entry.source_url ?? document?.url }} />
-    {isClaim && <Fields fields={{ reason: entry.reason }} />}
-    {document && <details className="mt-3"><summary className="cursor-pointer font-medium">Source document and dates</summary><Fields fields={document} /></details>}
-    <details className="mt-3"><summary className="cursor-pointer font-medium">Every recorded evidence field</summary><Fields fields={entry} /></details>
+    {hasRecordedValue(entry.quotation) && <><p className="mt-3 text-sm font-semibold">Exact quotation</p><blockquote className="my-2 border-l-2 pl-4 text-sm leading-7">{entry.quotation}</blockquote></>}
+    <RecordedFields fields={{ locator: entry.locator, checked_at: entry.checked_at, effective_from: entry.effective_from, effective_to: entry.effective_to, source_url: entry.source_url ?? document?.url }} />
+    {isClaim && <RecordedFields fields={{ reason: entry.reason }} />}
+    {document && <details className="mt-3"><summary className="cursor-pointer font-medium">Source document and dates</summary><RecordedFields fields={document} /></details>}
+    <details className="mt-3"><summary className="cursor-pointer font-medium">Every recorded evidence field</summary><RecordedFields fields={entry} /></details>
   </article>;
 }
 function EvidenceSummary({ audit }: { readonly audit: Audit }) {
@@ -92,20 +101,22 @@ function EvidenceSummary({ audit }: { readonly audit: Audit }) {
 export function ResearchDetails({ detail }: { readonly detail: CardRecordV2 }) {
   const audit = detail.audit_and_evidence;
   const jsonHref = withBase(`/data/details/${encodeURIComponent(detail.identity.bank_slug)}/${encodeURIComponent(detail.identity.id)}.json`);
+  const sections = SECTIONS.map(([key, title, summary]) => ({ key, title, summary, value: detail[key] }))
+    .filter(({ value }) => hasRecordedValue(value));
   return <section aria-labelledby="research-heading">
-    <div className="cards-section-head"><div><p className="cards-eyebrow">The full record · schema {detail.schema_version}</p><h2 id="research-heading">Look beyond the headline</h2><p>Open any section for every recorded field. “Not known” is not zero or no. Empty lists are gaps, not proof that a benefit or exclusion does not exist.</p><div className="cards-actions"><a className="cards-button" href={jsonHref}>Full JSON record for {detail.identity.name}</a><a href={withBase('/methodology/')}>How to read the evidence and estimates</a></div></div></div>
+    <div className="cards-section-head"><div><p className="cards-eyebrow">The full record · schema {detail.schema_version}</p><h2 id="research-heading">Look beyond the headline</h2><p>Only recorded fields are shown. Omitted fields are neither zero nor proof of no benefit; the full JSON retains all fields.</p><div className="cards-actions"><a className="cards-button" href={jsonHref}>Full JSON record for {detail.identity.name}</a><a href={withBase('/methodology/')}>How to read the evidence and estimates</a></div></div></div>
     <div className="my-5 grid gap-3 md:grid-cols-3">
       <div className="cards-tone-blue rounded-xl border p-4"><h3 className="font-semibold">Issuer facts and terms</h3><p className="mt-2 text-sm leading-7">Public rules need claim-specific sources, dates and scope. Recorded facts may still be legacy, conflicting or unsupported by the calculator.</p></div>
       <div className="cards-tone-violet rounded-xl border p-4"><h3 className="font-semibold">Editorial and user assumptions</h3><p className="mt-2 text-sm leading-7">Benefit prices, haircuts, intended use and hypothetical spending are assumptions—not issuer promises or verified eligibility.</p></div>
       <div className="cards-tone-emerald rounded-xl border p-4"><h3 className="font-semibold">Computed output</h3><p className="mt-2 text-sm leading-7">Scenario amounts are arithmetic over available inputs. Numerical completeness does not establish issuer verification or research completeness.</p></div>
     </div>
-    <aside className="mb-5 rounded-xl border p-4" aria-labelledby="research-gaps-heading"><h3 id="research-gaps-heading" className="font-semibold">Unresolved research gaps</h3><p className="my-2 text-sm text-muted-foreground">Review these limitations before relying on a number. No recorded gaps does not mean every topic was examined.</p><Value name="research_gaps" value={audit.research_gaps} /></aside>
-    <nav className="cards-section-nav" aria-label="Card detail sections">{SECTIONS.map(([key, title]) => <a key={key} href={`#detail-${key}`}>{title}</a>)}</nav>
-    <div className="mt-4">{SECTIONS.map(([key, title, summary]) => <details key={key} id={`detail-${key}`} className="cards-detail-section" open={key === 'fees_and_charges' || key === 'audit_and_evidence'}><summary><h2>{title}</h2><span>{summary}</span></summary><div className="cards-detail-body">
+    {hasRecordedValue(audit.research_gaps) && <details className="cards-detail-section mb-5"><summary><h3 id="research-gaps-heading" className="font-semibold">Unresolved research gaps</h3><span>Open the recorded limitations before relying on a number.</span></summary><div className="cards-detail-body"><p className="my-2 text-sm text-muted-foreground">No recorded gaps does not mean every topic was examined.</p><Value name="research_gaps" value={audit.research_gaps} /></div></details>}
+    <nav className="cards-section-nav" aria-label="Card detail sections">{sections.map(({ key, title }) => <a key={key} href={`#detail-${key}`}>{title}</a>)}</nav>
+    <div className="mt-4">{sections.map(({ key, title, summary, value }) => <details key={key} id={`detail-${key}`} className="cards-detail-section" open={key === 'fees_and_charges'}><summary><h2>{title}</h2><span>{summary}</span></summary><div className="cards-detail-body">
       {key === 'audit_and_evidence' && <EvidenceSummary audit={audit} />}
       {key === 'benefits_catalog' && <p className="cards-note mb-4">Issuer entitlement and spend gates are separate from pricing assumptions. Read value and direct-cost bases independently: per-unit amounts and annual totals must not be multiplied the same way. Transfer, gifting and resale are different permissions.</p>}
       {key === 'valuation_model' && <p className="cards-note mb-4">Hypothetical scenario inputs and computed outputs are not issuer facts. Stored scenarios are not your live estimator result; compare only matching assumptions and fee periods. Percentage fields use percentage points: 15 means 15%, while 0.15 means 0.15%.</p>}
-      <Value name={key} value={detail[key]} />
+      <Value name={key} value={value} />
     </div></details>)}</div>
   </section>;
 }

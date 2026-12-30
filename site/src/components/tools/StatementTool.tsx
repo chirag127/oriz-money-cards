@@ -80,7 +80,7 @@ export default function StatementTool() {
         <p className="text-sm font-medium">
           {isDragActive ? 'Drop the CSV here' : 'Drop a card or bank statement CSV, or click to pick one'}
         </p>
-        <p className="text-xs text-muted-foreground">The file is read in this tab. Nothing is uploaded.</p>
+        <p className="text-xs text-muted-foreground">The CSV is read and processed in this tab; the file is not uploaded.</p>
       </div>
       <Button variant="outline" onClick={() => load(SAMPLE_STATEMENT_CSV, 'sample.csv')}>
         Load sample statement
@@ -152,16 +152,23 @@ export default function StatementTool() {
             </table>
           </div>
           {unmatched.length > 0 && (
-            <AiPanel
-              feature="cards.statement"
-              title="Suggest categories for unmatched rows (on-device AI only)"
-              instruction={`For each line, reply "description => category" using one of: ${SPEND_CATEGORIES.join(', ')}.`}
-              context={unmatched
-                .slice(0, 30)
-                .map((r) => r.description)
-                .join('\n')}
-              label="Suggest"
-            />
+            <div className="space-y-2">
+              <p className="text-xs text-muted-foreground">
+                Only if you request a suggestion and consent, up to 30 unmatched transaction descriptions are sent to
+                on-device AI or an explicitly enabled loopback Ollama server. The local server may retain logs. Remote
+                destinations and redirects are blocked.
+              </p>
+              <AiPanel
+                feature="cards.statement"
+                title="Suggest categories for unmatched rows (local AI)"
+                instruction={`For each line, reply "description => category" using one of: ${SPEND_CATEGORIES.join(', ')}.`}
+                context={unmatched
+                  .slice(0, 30)
+                  .map((r) => r.description)
+                  .join('\n')}
+                label="Suggest"
+              />
+            </div>
           )}
         </>
       )}

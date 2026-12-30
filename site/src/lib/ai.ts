@@ -8,8 +8,9 @@ import type { AiClient } from '@chirag127/oz-ai';
 
 /**
  * Every optional AI helper in Oriz Cards, with its privacy floor. Helpers that see the user's own money
- * numbers (spend, balance) skip services that may log prompts (`no-log`); the statement helper sees bank
- * statement lines and stays on the device (`local`). The comparison only uses public card data.
+ * numbers (spend, balance) exclude remote services (`no-log`); the statement helper sees bank
+ * statement lines and permits only on-device or loopback AI (`local`). A local server may retain logs.
+ * The comparison only uses public card data.
  */
 export const AI_FEATURES = [
   { id: 'cards.compare', label: 'Explain a card comparison' },

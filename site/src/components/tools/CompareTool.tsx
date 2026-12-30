@@ -2,6 +2,7 @@ import { XIcon } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { LoadState } from '@/components/cards/bits';
 import { CardPicker } from '@/components/cards/CardPicker';
+import { hasRecordedValue } from '@/components/cards/ResearchDetails';
 import Link from '@/components/Link';
 import { AiPanel } from '@/components/tools/AiPanel';
 import { Button } from '@/components/ui/button';
@@ -32,19 +33,54 @@ function show(row: CompareRow, v: number | string | boolean | null): string {
 
 const normalize = (value: string | null) => (value ?? '').trim().toLowerCase().replace(/[\s_-]+/g, ' ');
 const SCENARIO_LABELS = { low_end: 'Low-end', base_case: 'Base-case', high_end: 'High-end' } as const;
+const benefitMoney = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 2 });
 
-function benefitText(benefit: BenefitRecord): string {
-  if (/insurance|protection|accident cover/.test(normalize(benefit.category))) return 'Insurance cover only — excluded from cash value';
-  const pricing = benefit.pricing;
-  const resale = pricing.is_transferable_or_resellable === false ? 'Not transferable / resellable' : pricing.is_transferable_or_resellable === true ? inr(pricing.resale_base_case_inr) : NOT_KNOWN;
-  return [
-    `${benefit.quantity_per_year ?? NOT_KNOWN} ${benefit.unit ?? 'units'} / year`,
-    `Stated base price: ${inr(pricing.base_case_value_inr)}`,
-    `Stated direct cost: ${inr(pricing.benefit_cost_inr)}`,
-    `Unlock spend: ${inr(pricing.spend_required_to_unlock_inr)}`,
-    `Stated base resale price: ${resale}`,
-    pricing.valuation_assumption,
-  ].filter(Boolean).join(' · ');
+function recordedText(value: unknown, key = ''): string {
+  if (!hasRecordedValue(value)) return '';
+  if (typeof value === 'boolean') return value ? 'Yes' : 'No';
+  if (typeof value === 'number') return key.endsWith('_inr') ? `₹${benefitMoney.format(value)}` : key.endsWith('_pct') ? pct(value) : String(value);
+  if (typeof value === 'string') return value.trim().replace(/^([a-z]+_)+[a-z]+$/, (text) => text.replace(/_/g, ' '));
+  if (Array.isArray(value)) return value.map((item) => recordedText(item)).filter(Boolean).join(', ');
+  if (typeof value === 'object' && value !== null) return Object.entries(value)
+    .filter(([name, item]) => name !== 'evidence_ids' && hasRecordedValue(item))
+    .map(([name, item]) => `${name.replace(/_/g, ' ')}: ${recordedText(item, name)}`)
+    .filter((item) => !item.endsWith(': ')).join('; ');
+  return '';
+}
+
+function benefitText(benefit: BenefitRecord): string | null {
+  const { pricing, issuer_terms: terms } = benefit;
+  const parts: string[] = [];
+  const add = (label: string, value: unknown, key = '') => {
+    const text = recordedText(value, key);
+    if (text) parts.push(`${label}: ${text}`);
+  };
+  add('Category', benefit.category);
+  if (hasRecordedValue(benefit.quantity_per_year)) {
+    parts.push(`Quantity: ${benefit.quantity_per_year}${hasRecordedValue(benefit.unit) ? ` ${benefit.unit}` : ''} / year`);
+  } else add('Unit', benefit.unit);
+  add('Applies', benefit.applicability);
+  add('Effective from', benefit.effective_from);
+  add('Stated low-end price', pricing.low_end_value_inr, 'low_end_value_inr');
+  add('Stated base price', pricing.base_case_value_inr, 'base_case_value_inr');
+  add('Stated high-end price', pricing.high_end_value_inr, 'high_end_value_inr');
+  add('Price basis', pricing.value_basis);
+  add('Stated direct cost', pricing.benefit_cost_inr, 'benefit_cost_inr');
+  add('Cost basis', pricing.cost_basis);
+  add('Unlock spend', pricing.spend_required_to_unlock_inr, 'spend_required_to_unlock_inr');
+  add('Scenario utilization quantity', pricing.utilization_quantity);
+  add('Transferable or resellable', pricing.is_transferable_or_resellable);
+  add('Stated low-end resale price', pricing.resale_low_end_inr, 'resale_low_end_inr');
+  add('Stated base resale price', pricing.resale_base_case_inr, 'resale_base_case_inr');
+  add('Stated high-end resale price', pricing.resale_high_end_inr, 'resale_high_end_inr');
+  add('Resale haircut', pricing.resale_haircut_pct, 'resale_haircut_pct');
+  add('Liquidity rating', pricing.liquidity_rating);
+  add('Valuation confidence', pricing.valuation_confidence);
+  add('Last price check', pricing.last_price_check_date);
+  add('Valuation assumption', pricing.valuation_assumption);
+  add('Issuer terms', terms);
+  if (/insurance|protection|accident cover|sum insured/.test(`${normalize(benefit.category)} ${normalize(benefit.benefit_name)}`)) parts.push('Insurance cover excluded from cash value');
+  return parts.length ? parts.join(' · ') : hasRecordedValue(benefit.benefit_name) ? 'Recorded benefit' : null;
 }
 
 /** Match IDs or normalized names; repeated source entries are shown once and never summed. */
@@ -53,6 +89,7 @@ function benefitRows(picked: readonly IndexCard[], full: ReadonlyMap<string, Car
   const groups: Group[] = [];
   for (const card of picked) {
     for (const benefit of full.get(card.id)?.detail?.benefits_catalog ?? []) {
+      if (!benefitText(benefit)) continue;
       const id = normalize(benefit.benefit_id);
       const name = normalize(benefit.benefit_name);
       const matches = groups.filter((group) => (id && group.ids.has(id)) || (name && group.names.has(name)));
@@ -79,7 +116,7 @@ function benefitRows(picked: readonly IndexCard[], full: ReadonlyMap<string, Car
     values: picked.map((card) => {
       const entries = group.members.get(card.id);
       if (!entries?.length) return null;
-      if (entries.length > 1) return 'Unknown — repeated ID or name; source entries are not added together';
+      if (entries.length > 1) return `Repeated entries (not added together): ${entries.map((entry) => benefitText(entry)).filter(Boolean).join(' | ')}`;
       return benefitText(entries[0]!);
     }),
   }));
@@ -103,16 +140,17 @@ function detailComparison(picked: readonly IndexCard[], docs: readonly CardDoc[]
     });
     const label = SCENARIO_LABELS[scenario];
     rows.push(
+      { label: `${label} · documented period`, values: evaluated.map((value) => value?.record.valuation_model.scenarios[scenario].period?.replace('_', ' ') ?? null), better: null, format: 'text' },
       { label: `${label} · assumed annual spend`, values: evaluated.map((value) => value?.record.valuation_model.scenarios[scenario].assumed_annual_spend_inr ?? null), better: null, format: 'inr' },
-      { label: `${label} · renewal fee incl. known tax`, values: evaluated.map((value) => value?.use.fee ?? null), better: 'lower', format: 'inr' },
-      { label: `${label} · direct benefit cost (use)`, values: evaluated.map((value) => value?.use.directCost ?? null), better: 'lower', format: 'inr' },
-      { label: `${label} · rewards`, values: evaluated.map((value) => value?.use.rewards ?? null), better: 'higher', format: 'inr' },
-      { label: `${label} · perks and milestones`, values: evaluated.map((value) => value?.use.perks ?? null), better: 'higher', format: 'inr' },
-      { label: `${label} · gross use value`, values: evaluated.map((value) => value?.use.gross ?? null), better: 'higher', format: 'inr' },
-      { label: `${label} · net use value`, values: evaluated.map((value) => value?.use.net ?? null), better: 'higher', format: 'inr' },
-      { label: `${label} · gross resale proceeds`, values: evaluated.map((value) => value?.resale.resale ?? null), better: 'higher', format: 'inr' },
-      { label: `${label} · direct benefit cost (resale)`, values: evaluated.map((value) => value?.resale.directCost ?? null), better: 'lower', format: 'inr' },
-      { label: `${label} · net resale value`, values: evaluated.map((value) => value?.resale.netResale ?? null), better: 'higher', format: 'inr' },
+      { label: `${label} · fee incl. known tax`, values: evaluated.map((value) => value?.use.fee ?? null), better: null, format: 'inr' },
+      { label: `${label} · direct benefit cost (use)`, values: evaluated.map((value) => value?.use.directCost ?? null), better: null, format: 'inr' },
+      { label: `${label} · rewards`, values: evaluated.map((value) => value?.use.rewards ?? null), better: null, format: 'inr' },
+      { label: `${label} · perks and milestones`, values: evaluated.map((value) => value?.use.perks ?? null), better: null, format: 'inr' },
+      { label: `${label} · gross use value`, values: evaluated.map((value) => value?.use.gross ?? null), better: null, format: 'inr' },
+      { label: `${label} · net use value`, values: evaluated.map((value) => value?.use.net ?? null), better: null, format: 'inr' },
+      { label: `${label} · gross resale proceeds`, values: evaluated.map((value) => value?.resale.resale ?? null), better: null, format: 'inr' },
+      { label: `${label} · direct benefit cost (resale)`, values: evaluated.map((value) => value?.resale.directCost ?? null), better: null, format: 'inr' },
+      { label: `${label} · net resale value`, values: evaluated.map((value) => value?.resale.netResale ?? null), better: null, format: 'inr' },
     );
   }
   rows.push(...benefitRows(picked, full));
@@ -143,6 +181,11 @@ function knownLabel(row: CompareRow, tied: boolean): string {
   return `${tied ? 'Joint ' : ''}${row.better === 'lower' ? 'lowest' : 'highest'} known`;
 }
 
+function visibleRows(rows: readonly CompareRow[], onlyDiff: boolean): CompareRow[] {
+  return rows.filter((row) => row.values.some(hasRecordedValue) &&
+    (!onlyDiff || new Set(row.values.map((value) => hasRecordedValue(value) ? value : null)).size > 1));
+}
+
 function ComparisonTable({ picked, groups, onlyDiff, label, describedBy, primary = false, onRemove }: {
   readonly picked: readonly IndexCard[];
   readonly groups: readonly CompareGroup[];
@@ -152,7 +195,7 @@ function ComparisonTable({ picked, groups, onlyDiff, label, describedBy, primary
   readonly primary?: boolean;
   readonly onRemove?: (id: string) => void;
 }) {
-  const visible = groups.map((group) => ({ ...group, rows: onlyDiff ? group.rows.filter((row) => new Set(row.values).size > 1) : group.rows })).filter((group) => group.rows.length > 0);
+  const visible = groups.map((group) => ({ ...group, rows: visibleRows(group.rows, onlyDiff) })).filter((group) => group.rows.length > 0);
   return (
     <div role="region" aria-label={label} aria-describedby={describedBy} tabIndex={0} className="cards-compare-scroll">
       <table className="cards-compare-table" data-testid={primary ? 'compare-table' : undefined}>
@@ -185,7 +228,7 @@ function ComparisonTable({ picked, groups, onlyDiff, label, describedBy, primary
                   <th scope="row" className="cards-compare-row-label">{row.label}</th>
                   {row.values.map((value, column) => (
                     <td key={picked[column]?.id ?? column} className={best.includes(column) ? 'cards-compare-best' : undefined}>
-                      <span className={value === null ? 'cards-compare-unknown' : undefined}>{row.label === 'Data checked' && value !== null ? (value === true ? 'Checked' : 'Not checked') : show(row, value)}</span>
+                      <span className={!hasRecordedValue(value) ? 'cards-compare-unknown' : undefined}>{row.label === 'Data checked' && value !== null ? (value === true ? 'Checked' : 'Not checked') : show(row, hasRecordedValue(value) ? value : null)}</span>
                       {best.includes(column) && <span className="cards-compare-best-label">{knownLabel(row, best.length > 1)}</span>}
                     </td>
                   ))}
@@ -228,10 +271,15 @@ export default function CompareTool({ pairs }: { readonly pairs: readonly PairLi
   const selected = useSelectedCards(picked);
   const baseRows = useMemo(() => compareRows(picked), [picked]);
   const detail = useMemo(() => detailComparison(picked, selected.cards), [picked, selected.cards]);
-  const primaryRows = [...baseRows, ...detail.rows.filter((row) => !scenarioLabel(row) && !row.label.startsWith('Benefit · '))];
+  const primaryRows = [
+    ...baseRows.map((row) => row.label === 'Annual fee waived on yearly spend of'
+      ? { ...row, label: 'Annual fee waiver spend (period may vary)', better: null }
+      : row),
+    ...detail.rows.filter((row) => !scenarioLabel(row) && !row.label.startsWith('Benefit · ')),
+  ];
   const primaryGroups = PRIMARY_GROUPS.map((group) => ({ ...group, rows: primaryRows.filter((row) => primaryGroup(row) === group.label) }));
-  const scenarioGroups = Object.values(SCENARIO_LABELS).map((label) => ({ label, note: 'Documented assumptions; use and resale are alternatives', tone: 'blue', rows: detail.rows.filter((row) => scenarioLabel(row) === label) }));
-  const benefits = detail.rows.filter((row) => row.label.startsWith('Benefit · '));
+  const scenarioGroups = Object.values(SCENARIO_LABELS).map((label) => ({ label, note: 'Documented assumptions; use and resale are alternatives', tone: 'blue', rows: visibleRows(detail.rows.filter((row) => scenarioLabel(row) === label), onlyDiff) })).filter((group) => group.rows.length > 0);
+  const benefits = visibleRows(detail.rows.filter((row) => row.label.startsWith('Benefit · ')), onlyDiff);
   const highlights = baseRows.filter((row) => ['Annual fee (before GST)', 'Forex markup', 'Base reward rate', 'Domestic lounge visits'].includes(row.label)).flatMap((row) => {
     const best = bestColumns(row);
     if (!best.length) return [];
@@ -292,26 +340,26 @@ export default function CompareTool({ pairs }: { readonly pairs: readonly PairLi
           </section>}
           <section aria-labelledby="compare-detail-heading" className="cards-compare-details">
             <h2 id="compare-detail-heading">Scenarios & benefit details</h2>
-            <p className="cards-compare-detail-intro">Open a section for the full figures. The differences filter applies here too.</p>
+            <p className="cards-compare-detail-intro">Only recorded figures and supported calculations are shown. Missing data is unknown, not zero. The differences filter applies here too.</p>
             <LoadState error={selected.error} loading={selected.loading} />
-            <details className="cards-compare-disclosure">
+            {scenarioGroups.length > 0 && <details className="cards-compare-disclosure">
               <summary>How to read valuation scenarios</summary>
-              <p id="compare-assumptions" className="cards-compare-disclosure-body">Scenarios use each card’s documented annual-spend assumptions and renewal fees. Use and resale are alternatives, never added. Benefit prices follow the stated unit and valuation assumption, not guaranteed savings. Missing data is unknown; absence is not zero. Compare assumptions before comparing net values.</p>
-            </details>
+              <p id="compare-assumptions" className="cards-compare-disclosure-body">Scenarios use each card’s documented assumptions. When a period is absent, the evaluator uses renewal; an explicitly unknown period remains unknown. Use and resale are alternatives, never added. Benefit prices follow the stated unit and valuation assumption, not guaranteed savings. Compare periods and spend assumptions before interpreting values.</p>
+            </details>}
             {scenarioGroups.map((group) => <details key={group.label} className="cards-compare-disclosure">
               <summary>{group.label} scenario <span>{group.rows.length} figures · use and resale shown separately</span></summary>
               <div className="cards-compare-disclosure-body">
-                <p id={`compare-scenario-${group.label}`} className="cards-compare-detail-intro">Compare each card’s assumed annual spend first. Known row values are not like-for-like savings when assumptions differ; use and resale are alternatives, never added.</p>
+                <p id={`compare-scenario-${group.label}`} className="cards-compare-detail-intro">Compare each card’s period and assumed annual spend first. Known row values are not like-for-like savings when assumptions differ; use and resale are alternatives, never added.</p>
                 <ComparisonTable picked={picked} groups={[group]} onlyDiff={onlyDiff} label={`${group.label} scenario comparison`} describedBy={`compare-scenario-${group.label}`} />
               </div>
             </details>)}
-            <details className="cards-compare-disclosure">
+            {benefits.length > 0 && <details className="cards-compare-disclosure">
               <summary>Benefit-level pricing <span>{benefits.length} matched benefits · stated prices and conditions</span></summary>
               <div className="cards-compare-disclosure-body">
                 <p id="compare-benefit-note" className="cards-compare-detail-intro">Stated prices follow the source’s unit and valuation assumption, not guaranteed savings. Repeated IDs or names are not added together. Insurance cover is excluded from cash value.</p>
-                {benefits.length > 0 ? <ComparisonTable picked={picked} groups={[{ label: 'Benefits', note: 'Stated quantities, direct costs, unlock spend and resale', tone: 'emerald', rows: benefits }]} onlyDiff={onlyDiff} label="Benefit-level pricing comparison" describedBy="compare-benefit-note" /> : <p className="cards-compare-detail-intro">{selected.loading ? 'Loading benefit-level pricing…' : selected.error ? 'Benefit-level pricing could not be loaded. See the data error above.' : 'Benefit-level pricing is not yet available for these selections. Unknown scenarios are not estimates of zero.'}</p>}
+                <ComparisonTable picked={picked} groups={[{ label: 'Benefits', note: 'Stated quantities, direct costs, unlock spend and resale', tone: 'emerald', rows: benefits }]} onlyDiff={onlyDiff} label="Benefit-level pricing comparison" describedBy="compare-benefit-note" />
               </div>
-            </details>
+            </details>}
             {detail.warnings.length > 0 && <details className="cards-compare-disclosure cards-compare-warnings"><summary>Valuation assumptions and gaps <span>{detail.warnings.length} warnings to review before using scenario values</span></summary><ul className="cards-compare-warning-list">{detail.warnings.map((warning) => <li key={warning}>{warning}</li>)}</ul></details>}
           </section>
           {context && <AiPanel feature="cards.compare" title="Explain this comparison (optional AI)" instruction="You explain a side-by-side comparison of Indian cards in plain English, in under 120 words." context={context} label="Explain" />}

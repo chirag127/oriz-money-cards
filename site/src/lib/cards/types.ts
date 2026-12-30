@@ -128,6 +128,11 @@ export interface IndexCard {
   readonly rates: Partial<Record<SpendCategory, number>>;
   readonly pointValueInr: number | null;
   readonly rewardCurrency: string | null;
+  /** Display-only source wording; never used as an effective numeric reward rate. */
+  readonly rewardText?: string | null;
+  /** Display-only periods and spend gates; numeric annual allowances remain separate. */
+  readonly loungeDetails?: Partial<Record<'domestic' | 'international' | 'railway',
+    Pick<CardRecordV2['lounge_access']['domestic_airport'], 'enabled' | 'visits_count' | 'period' | 'spend_condition_inr' | 'spend_condition_period'> & { readonly visits_unlimited?: boolean | null }>>;
   readonly loungeDomestic: number | null;
   readonly loungeInternational: number | null;
   readonly loungeRailway: number | null;

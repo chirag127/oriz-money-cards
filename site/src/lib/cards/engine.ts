@@ -16,6 +16,14 @@ export const CATEGORY_LABEL: Record<SpendCategory, string> = {
   other: 'Everything else',
 };
 
+function displayLounge(access: NonNullable<NonNullable<IndexCard['loungeDetails']>['domestic']>) {
+  return {
+    enabled: access.enabled, visits_count: access.visits_count, period: access.period,
+    spend_condition_inr: access.spend_condition_inr, spend_condition_period: access.spend_condition_period,
+    ...('visits_unlimited' in access ? { visits_unlimited: access.visits_unlimited } : {}),
+  };
+}
+
 /** Slim index row for one full card (written to public/data/index.json at build time). */
 export function toIndexCard(card: CardDoc): IndexCard {
   const detail = card.detail;
@@ -67,6 +75,12 @@ export function toIndexCard(card: CardDoc): IndexCard {
     rates,
     pointValueInr: detail ? detail.rewards.best_redemption_value_inr : card.rewards.pointValueInr,
     rewardCurrency: detail ? detail.rewards.unit_name : card.rewards.currency,
+    rewardText: detail ? detail.rewards.base_earn_raw : card.rewards.baseText,
+    ...(detail ? { loungeDetails: {
+      domestic: displayLounge(detail.lounge_access.domestic_airport),
+      international: displayLounge(detail.lounge_access.international_airport),
+      railway: displayLounge(detail.lounge_access.railway),
+    } } : {}),
     loungeDomestic: lounge ? lounge[0] ?? null : card.lounge.domestic,
     loungeInternational: lounge ? lounge[1] ?? null : card.lounge.international,
     loungeRailway: lounge ? lounge[2] ?? null : card.lounge.railway,

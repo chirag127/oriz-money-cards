@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oriz.in/money/cards/research-dossier-schema.json",
+  "title": "Public card research dossier",
+  "description": "A non-executable evidence sidecar; unknown values carry a reason. Empty collections do not imply completeness.",
+  "$ref": "#/$defs/dossier",
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "text": { "type": "string", "minLength": 1 },
+    "date": { "type": "string", "format": "date" },
+    "url": { "type": "string", "format": "uri" },
+    "unknownText": {
+      "type": "object", "additionalProperties": false, "required": ["value", "reason"],
+      "properties": { "value": { "type": ["string", "null"], "minLength": 1 }, "reason": { "type": ["string", "null"], "minLength": 1 } }
+    },
+    "unknownDate": {
+      "type": "object", "additionalProperties": false, "required": ["value", "reason"],
+      "properties": { "value": { "type": ["string", "null"], "format": "date" }, "reason": { "type": ["string", "null"], "minLength": 1 } }
+    },
+    "unknownAmount": {
+      "type": "object", "additionalProperties": false, "required": ["value", "reason"],
+      "properties": { "value": { "type": ["number", "null"], "minimum": 0 }, "reason": { "type": ["string", "null"], "minLength": 1 } }
+    },
+    "unknownCurrency": {
+      "type": "object", "additionalProperties": false, "required": ["value", "reason"],
+      "properties": { "value": { "type": ["string", "null"], "pattern": "^[A-Z]{3}$" }, "reason": { "type": ["string", "null"], "minLength": 1 } }
+    },
+    "unknownPath": {
+      "type": "object", "additionalProperties": false, "required": ["value", "reason"],
+      "properties": { "value": { "type": ["string", "null"], "pattern": "^[a-z][a-z0-9_]*(?:\\[(?:[a-z0-9-]+|\\*)\\])?(?:\\.[a-z][a-z0-9_]*(?:\\[(?:[a-z0-9-]+|\\*)\\])?)*$" }, "reason": { "type": ["string", "null"], "minLength": 1 } }
+    },
+    "domain": { "enum": ["identity", "fees_and_charges", "limits_and_non_credit_fields", "category_rates", "benefits_catalog", "valuation_model", "rewards", "lounge_access", "lifestyle_and_perks", "insurance_and_protection", "exclusions", "operational_and_friction", "eligibility_and_application", "audit_and_evidence"] },
+    "video": {
+      "type": "object", "additionalProperties": false, "required": ["platform", "channel", "published_on", "duration_seconds"],
+      "properties": { "platform": { "$ref": "#/$defs/text" }, "channel": { "$ref": "#/$defs/unknownText" }, "published_on": { "$ref": "#/$defs/unknownDate" }, "duration_seconds": { "$ref": "#/$defs/unknownAmount" } }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false, "required": ["id", "kind", "url", "title", "checked_at"],
+      "properties": { "id": { "$ref": "#/$defs/id" }, "kind": { "enum": ["official", "unofficial", "market", "asset"] }, "url": { "$ref": "#/$defs/url" }, "title": { "$ref": "#/$defs/text" }, "checked_at": { "$ref": "#/$defs/date" }, "video": { "$ref": "#/$defs/video" } }
+    },
+    "citation": {
+      "type": "object", "additionalProperties": false, "required": ["source_id", "quotation", "locator", "effective_from", "effective_to", "status"],
+      "properties": {
+        "source_id": { "$ref": "#/$defs/id" }, "quotation": { "$ref": "#/$defs/unknownText" }, "locator": { "$ref": "#/$defs/unknownText" },
+        "effective_from": { "$ref": "#/$defs/unknownDate" }, "effective_to": { "$ref": "#/$defs/unknownDate" },
+        "status": { "enum": ["supported", "conflicting", "superseded", "unverified"] }
+      }
+    },
+    "claim": {
+      "type": "object", "additionalProperties": false, "required": ["id", "domain", "field_path", "reported_value_json", "citation"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" }, "domain": { "$ref": "#/$defs/domain" }, "field_path": { "$ref": "#/$defs/unknownPath" },
+        "reported_value_json": { "$ref": "#/$defs/unknownText" }, "citation": { "$ref": "#/$defs/citation" }
+      }
+    },
+    "coverage": {
+      "type": "object", "additionalProperties": false, "required": ["domain", "field_path", "status", "reason", "source_ids"],
+      "properties": {
+        "domain": { "$ref": "#/$defs/domain" }, "field_path": { "$ref": "#/$defs/unknownPath" },
+        "status": { "enum": ["not_reviewed", "partial", "reviewed", "unavailable", "conflicting"] }, "reason": { "$ref": "#/$defs/unknownText" },
+        "source_ids": { "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true }
+      }
+    },
+    "permission": {
+      "type": "object", "additionalProperties": false, "required": ["value", "reason", "citations"],
+      "properties": {
+        "value": { "enum": ["allowed", "prohibited", null] }, "reason": { "type": ["string", "null"], "minLength": 1 },
+        "citations": { "type": "array", "items": { "$ref": "#/$defs/citation" } }
+      }
+    },
+    "benefit": {
+      "type": "object", "additionalProperties": false, "required": ["benefit_id", "name", "transfer", "gifting", "resale"],
+      "properties": { "benefit_id": { "$ref": "#/$defs/id" }, "name": { "$ref": "#/$defs/text" }, "transfer": { "$ref": "#/$defs/permission" }, "gifting": { "$ref": "#/$defs/permission" }, "resale": { "$ref": "#/$defs/permission" } }
+    },
+    "observation": {
+      "type": "object", "additionalProperties": false, "required": ["id", "benefit_id", "kind", "observed_on", "amount", "currency", "unit", "conditions", "citation"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" }, "benefit_id": { "$ref": "#/$defs/id" }, "kind": { "enum": ["asking_price", "completed_sale"] },
+        "observed_on": { "$ref": "#/$defs/date" }, "amount": { "$ref": "#/$defs/unknownAmount" }, "currency": { "$ref": "#/$defs/unknownCurrency" },
+        "unit": { "$ref": "#/$defs/text" }, "conditions": { "$ref": "#/$defs/unknownText" }, "citation": { "$ref": "#/$defs/citation" }
+      }
+    },
+    "estimate": {
+      "type": "object", "additionalProperties": false, "required": ["id", "benefit_id", "kind", "status", "minimum", "base", "maximum", "currency", "unit", "as_of", "rationale", "source_ids", "observation_ids"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" }, "benefit_id": { "$ref": "#/$defs/id" }, "kind": { "enum": ["retail_full_price", "resale_executable", "resale_hypothetical"] }, "status": { "const": "hypothesis" },
+        "minimum": { "$ref": "#/$defs/unknownAmount" }, "base": { "$ref": "#/$defs/unknownAmount" }, "maximum": { "$ref": "#/$defs/unknownAmount" },
+        "currency": { "$ref": "#/$defs/unknownCurrency" }, "unit": { "$ref": "#/$defs/text" }, "as_of": { "$ref": "#/$defs/unknownDate" }, "rationale": { "$ref": "#/$defs/text" },
+        "source_ids": { "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true }, "observation_ids": { "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true }
+      }
+    },
+    "offer": {
+      "type": "object", "additionalProperties": false, "required": ["id", "employer", "description", "conditions", "starts_on", "ends_on", "citation"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" }, "employer": { "$ref": "#/$defs/text" }, "description": { "$ref": "#/$defs/text" },
+        "conditions": { "type": "array", "items": { "$ref": "#/$defs/text" } }, "starts_on": { "$ref": "#/$defs/unknownDate" }, "ends_on": { "$ref": "#/$defs/unknownDate" }, "citation": { "$ref": "#/$defs/citation" }
+      }
+    },
+    "asset": {
+      "type": "object", "additionalProperties": false, "required": ["id", "kind", "asset_url", "license", "reuse_status", "attribution", "citation"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" }, "kind": { "enum": ["bank_logo", "card_art"] }, "asset_url": { "$ref": "#/$defs/url" },
+        "license": { "$ref": "#/$defs/unknownText" }, "reuse_status": { "enum": ["permitted", "restricted", "prohibited", "unknown"] },
+        "attribution": { "$ref": "#/$defs/unknownText" }, "citation": { "$ref": "#/$defs/citation" }
+      }
+    },
+    "personalEligibility": {
+      "type": "object", "additionalProperties": false, "required": ["value", "reason"],
+      "properties": { "value": { "const": null }, "reason": { "$ref": "#/$defs/text" } }
+    },
+    "dossier": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schema_version", "cardId", "personal_eligibility", "sources", "coverage", "official_facts", "unofficial_reports", "benefits", "market_observations", "model_estimates", "public_employer_offers", "assets"],
+      "properties": {
+        "schema_version": { "const": "1.0.0" }, "cardId": { "$ref": "#/$defs/id" }, "personal_eligibility": { "$ref": "#/$defs/personalEligibility" },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } }, "coverage": { "type": "array", "items": { "$ref": "#/$defs/coverage" } },
+        "official_facts": { "type": "array", "items": { "$ref": "#/$defs/claim" } }, "unofficial_reports": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+        "benefits": { "type": "array", "items": { "$ref": "#/$defs/benefit" } }, "market_observations": { "type": "array", "items": { "$ref": "#/$defs/observation" } },
+        "model_estimates": { "type": "array", "items": { "$ref": "#/$defs/estimate" } }, "public_employer_offers": { "type": "array", "items": { "$ref": "#/$defs/offer" } },
+        "assets": { "type": "array", "items": { "$ref": "#/$defs/asset" } }
+      }
+    }
+  }
+}

@@ -90,6 +90,24 @@ describe('authoritative detail in finder and comparison', () => {
     expect(toIndexCard(LEGACY)).toMatchObject({ annualInr: 0, basePct: 1.5, interestMonthlyPct: 3.6, rates: { online: 5 } });
   });
 
+  it('retains display-only earn wording and gated quarterly lounge terms without changing numeric filters', () => {
+    const detail = createEmptyRecord({ id: LEGACY.id, name: LEGACY.name, bank_slug: LEGACY.issuerId, bank_name: LEGACY.issuerName });
+    detail.rewards.base_earn_raw = '2 points per ₹100 spent';
+    Object.assign(detail.lounge_access.domestic_airport, {
+      enabled: true, visits_count: 2, period: 'calendar_quarter',
+      spend_condition_inr: 75000, spend_condition_period: 'previous_calendar_quarter',
+    });
+    const projected = toIndexCard({ ...LEGACY, detail });
+    expect(projected.rewardText).toBe('2 points per ₹100 spent');
+    expect(projected.basePct).toBeNull();
+    expect(projected.loungeDomestic).toBeNull();
+    expect(projected.loungeDetails?.domestic).toMatchObject({
+      enabled: true, visits_count: 2, period: 'calendar_quarter',
+      spend_condition_inr: 75000, spend_condition_period: 'previous_calendar_quarter',
+    });
+    expect(filterCards([projected], { ...DEFAULT_SCREENER, lounge: 'domestic' })).toEqual([]);
+  });
+
   it('does not flatten merchant-restricted or capped rates into universal rewards', () => {
     const detail = createEmptyRecord({ id: LEGACY.id, name: LEGACY.name, bank_slug: LEGACY.issuerId, bank_name: LEGACY.issuerName });
     detail.category_rates.online = { reward_pct: 5, monthly_cap_inr: null, notes: 'Only at the co-brand merchant' };

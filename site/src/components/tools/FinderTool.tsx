@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ConfidenceBadge, LoadState } from '@/components/cards/bits';
+import { BankLogo } from '@/components/cards/BankLogo';
 import { CardFacts, indexFacts } from '@/components/cards/CardFacts';
 import Link from '@/components/Link';
 import { Button } from '@/components/ui/button';
@@ -182,31 +183,33 @@ export default function FinderTool() {
       <ul className="cards-finder-grid" aria-label="Matching cards">
         {results.slice(0, limit).map((c) => {
           const selected = picked.includes(c.id);
+          const facts = indexFacts(c);
           return (
             <li key={c.id} className={`cards-finder-card ${selected ? 'cards-finder-card-selected' : ''}`}>
               <div className="cards-finder-card-heading cards-tone-blue">
                 <div className="min-w-0">
                   <h3><Link className="break-words rounded font-semibold hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring" href={cardHref(c)}>{c.name}</Link></h3>
-                  <p>{c.issuerName} · {TYPE_LABEL[c.type]}{c.networks.length > 0 && ` · ${c.networks.join(', ')}`}</p>
+                  <p className="cards-issuer-line"><BankLogo issuerId={c.issuerId} issuerName={c.issuerName} /><span>{c.issuerName} · {TYPE_LABEL[c.type]}{c.networks.length > 0 && ` · ${c.networks.join(', ')}`}</span></p>
+                  <div className="cards-finder-card-meta"><span>{STATUS_LABEL[c.status]}</span><ConfidenceBadge confidence={c.confidence} /></div>
+                  {c.category21 && <p className="cards-finder-category">{CATEGORY_21_LABELS[c.category21]}</p>}
                 </div>
-                <ConfidenceBadge confidence={c.confidence} />
               </div>
               <div className="cards-finder-card-body">
-                <p className="cards-finder-category">{c.category21 ? CATEGORY_21_LABELS[c.category21] : 'Category not yet classified'} · {STATUS_LABEL[c.status]}</p>
-                <CardFacts facts={indexFacts(c).filter((fact) => ['annual', 'reward', 'forex', 'domestic'].includes(fact.kind))} />
-                <details className="cards-finder-more">
+                {facts.length > 0 && <CardFacts facts={facts.slice(0, 4)} />}
+                {facts.length < 4 && <p className="text-xs text-muted-foreground">More details need checking; missing information does not mean ₹0 or no benefit.</p>}
+                {facts.length > 4 && <details className="cards-card-more">
                   <summary>More details</summary>
-                  <CardFacts facts={indexFacts(c).filter((fact) => !['annual', 'reward', 'forex', 'domestic'].includes(fact.kind))} />
-                </details>
-              {(f.sort === 'valuation' || f.sort === 'resale') && <p className="text-xs text-muted-foreground">Base-case net {f.sort === 'valuation' ? 'use' : 'resale'} value: <span className="font-medium text-foreground">{inr((f.sort === 'valuation' ? c.valuationBase : c.resaleBase) ?? null)}</span></p>}
-              <div className="cards-finder-card-actions">
-                <label>
-                  <input className={CHECKBOX} type="checkbox" checked={selected} disabled={!selected && picked.length >= MAX_COMPARE} aria-label={`Compare ${c.name}`} aria-describedby="finder-selection-limit" onChange={() => toggle(c.id)} />
-                  {selected ? 'Added to compare' : 'Add to compare'}
-                </label>
-                <Link href={cardHref(c)} aria-label={`View ${c.name}`}>View card</Link>
-                <Link href={`/estimate/?card=${encodeURIComponent(c.id)}`} aria-label={`Estimate value of ${c.name}`}>Estimate</Link>
-              </div>
+                  <CardFacts facts={facts.slice(4)} />
+                </details>}
+                {(f.sort === 'valuation' || f.sort === 'resale') && <p className="text-xs text-muted-foreground">Base-case net {f.sort === 'valuation' ? 'use' : 'resale'} value: <span className="font-medium text-foreground">{inr((f.sort === 'valuation' ? c.valuationBase : c.resaleBase) ?? null)}</span></p>}
+                <div className="cards-finder-card-actions">
+                  <label>
+                    <input className={CHECKBOX} type="checkbox" checked={selected} disabled={!selected && picked.length >= MAX_COMPARE} aria-label={`Compare ${c.name}`} aria-describedby="finder-selection-limit" onChange={() => toggle(c.id)} />
+                    {selected ? 'Selected' : 'Compare'}
+                  </label>
+                  <Link href={cardHref(c)} aria-label={`View card: ${c.name}`}>View card</Link>
+                  <Link href={`/estimate/?card=${encodeURIComponent(c.id)}`} aria-label={`Estimate value of ${c.name}`}>Estimate</Link>
+                </div>
               </div>
             </li>
           );

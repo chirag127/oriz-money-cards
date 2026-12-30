@@ -1,8 +1,9 @@
 ---
 import CardArtwork from '@/components/cards/CardArtwork.astro';
+import { BankLogo } from '@/components/cards/BankLogo';
 import CatalogCard from '@/components/cards/CatalogCard.astro';
 import CardsLayout from '@/layouts/CardsLayout.astro';
-import { CARD_ARTWORK } from '@/lib/cards/artwork';
+import { FEATURED_CARDS } from '@/lib/cards/artwork';
 import { getIssuers, getPopularPairs, loadAllCards } from '@/lib/cards/loader';
 import { cardHref, compareHref } from '@/lib/cards/paths';
 import { CATEGORY_21, CATEGORY_21_LABELS } from '@/lib/cards/research';
@@ -12,21 +13,20 @@ const all = loadAllCards();
 const issuers = getIssuers();
 const pairs = getPopularPairs();
 const directoryPreview = all.slice(0, 12);
-const picturedCards = CARD_ARTWORK.flatMap((artwork) => {
-  const card = all.find((entry) => entry.id === artwork.cardId);
-  return card ? [{ artwork, card }] : [];
-}).slice(0, 3);
-const tones = ['violet', 'blue', 'emerald'] as const;
+const featuredCards = FEATURED_CARDS.flatMap((featured) => {
+  const card = all.find((entry) => entry.id === featured.cardId);
+  return card ? [{ featured, card }] : [];
+});
 const categoryCounts = new Map<string, number>();
 for (const card of all) {
   const category = card.detail?.identity.category_21;
   if (category) categoryCounts.set(category, (categoryCounts.get(category) ?? 0) + 1);
 }
 const starts = [
-  { title: 'Screen cards', text: 'Fees, networks and benefits', href: '/finder/', tone: 'violet' },
-  { title: 'Compare cards', text: 'Up to four, side by side', href: '/compare/', tone: 'blue' },
-  { title: 'Estimate value', text: 'Benefits you can actually use', href: '/estimate/', tone: 'emerald' },
-  { title: 'Match my spending', text: 'Explore your spending mix', href: '/pick/', tone: 'violet' },
+  { title: 'Screen cards', text: 'Fees, networks and benefits', href: '/finder/' },
+  { title: 'Compare cards', text: 'Up to four, side by side', href: '/compare/' },
+  { title: 'Estimate value', text: 'Benefits you can actually use', href: '/estimate/' },
+  { title: 'Match my spending', text: 'Explore your spending mix', href: '/pick/' },
 ];
 const jsonLd = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Oriz Indian Card Tools', itemListElement: CARD_TOOLS.map((tool, index) => ({ '@type': 'ListItem', position: index + 1, name: tool.name, url: absoluteUrl(toolHref(tool.slug)) })) }];
 ---
@@ -47,14 +47,13 @@ const jsonLd = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: '
           <a href={withBase('/estimate/')}>Estimate value</a>
         </nav>
       </div>
-      {picturedCards.length > 0 && <aside class="home-artwork cards-tone-blue" aria-labelledby="artwork-heading">
+      {featuredCards.length > 0 && <aside class="home-artwork" aria-labelledby="artwork-heading">
         <h2 id="artwork-heading">A closer look at HDFC cards</h2>
-        <p class="home-artwork-intro">Official product images, not recommendations.</p>
-        <ul class="home-artwork-list">{picturedCards.map(({ artwork, card }) => <li>
-          <CardArtwork cardId={card.id} cardName={card.name} loading="eager" />
-          <a class="home-artwork-name" href={withBase(cardHref(card))}>{artwork.name}</a>
+        <p class="home-artwork-intro">Explore these catalog entries; they are not recommendations.</p>
+        <p class="home-artwork-intro">Bank logos identify issuers; card artwork is shown on official product pages.</p>
+        <ul class="home-artwork-list">{featuredCards.map(({ featured, card }) => <li>
+          <CardArtwork cardName={card.name} displayName={featured.name} issuerId={card.issuerId} issuerName={card.issuerName} profileHref={withBase(cardHref(card))} productUrl={featured.productUrl} />
         </li>)}</ul>
-        <p class="home-artwork-rights">Artwork belongs to HDFC Bank and respective owners; not covered by this site’s MIT licence.</p>
       </aside>}
     </header>
     {directoryPreview.length > 0 && <section class="home-section home-directory" aria-labelledby="catalog-heading">
@@ -62,10 +61,10 @@ const jsonLd = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: '
         <div><h2 id="catalog-heading">Browse the card directory</h2><p>{directoryPreview.length} of {all.length.toLocaleString('en-IN')} entries, in issuer and card-name order—not recommendations. Open a profile for conditions and evidence.</p></div>
         <a href={withBase('/finder/')}>Filter the full catalog <span aria-hidden="true">→</span></a>
       </div>
-      <ul class="cards-grid cards-grid-three">{directoryPreview.map((card, index) => <li><CatalogCard card={card} tone={tones[index % tones.length]} /></li>)}</ul>
+      <ul class="cards-grid cards-grid-three">{directoryPreview.map((card) => <li><CatalogCard card={card} /></li>)}</ul>
     </section>}
     <nav class="home-section" aria-label="Card decision tools">
-      <ul class="home-tool-strip">{starts.map((item) => <li><a class:list={[`cards-tone-${item.tone}`]} href={withBase(item.href)}><strong>{item.title} <span aria-hidden="true">→</span></strong><span>{item.text}</span></a></li>)}</ul>
+      <ul class="home-tool-strip">{starts.map((item) => <li><a href={withBase(item.href)}><strong>{item.title} <span aria-hidden="true">→</span></strong><span>{item.text}</span></a></li>)}</ul>
     </nav>
     <section class="home-section" aria-labelledby="categories-heading">
       <div class="cards-section-head"><div><p class="cards-eyebrow">Explore by purpose</p><h2 id="categories-heading">All {CATEGORY_21.length} card categories</h2><p>Editorial groupings for credit, debit, travel, business and more. Counts reflect classified entries.</p></div><a href={withBase('/categories/')}>Category directory</a></div>
@@ -73,7 +72,7 @@ const jsonLd = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: '
     </section>
     <section class="home-section" aria-labelledby="banks-heading">
       <div class="cards-section-head"><div><h2 id="banks-heading">Browse banks &amp; issuers</h2></div><a href={withBase('/banks/')}>All {issuers.length} issuers</a></div>
-      <ul class="home-link-list home-issuers">{issuers.slice(0, 8).map((issuer) => <li><a href={withBase(`/banks/${issuer.id}/`)}><strong>{issuer.name}</strong><span>{issuer.total} entries <span aria-hidden="true">→</span></span></a></li>)}</ul>
+      <ul class="home-link-list home-issuers">{issuers.slice(0, 8).map((issuer) => <li><a href={withBase(`/banks/${issuer.id}/`)}><span class="cards-issuer-line"><BankLogo issuerId={issuer.id} issuerName={issuer.name} /><strong>{issuer.name}</strong></span><span>{issuer.total} entries <span aria-hidden="true">→</span></span></a></li>)}</ul>
     </section>
     {pairs.length > 0 && <section class="home-section" aria-labelledby="pairs-heading"><div class="cards-section-head"><div><h2 id="pairs-heading">A comparison to start with</h2><p>Existing catalog pairs; check current terms before deciding.</p></div></div><ul class="cards-grid">{pairs.map((pair) => <li><a class="cards-directory-link" href={withBase(compareHref(pair.ids))}><div><strong>{pair.title}</strong><small>{pair.summary}</small></div><span aria-hidden="true">→</span></a></li>)}</ul></section>}
     <section class="home-section" aria-labelledby="tools-heading">
@@ -97,13 +96,12 @@ const jsonLd = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: '
   .home-search button { flex: 0 0 auto; padding-inline: .8rem; cursor: pointer; }
   .home-actions { display: flex; flex-wrap: wrap; gap: .1rem 1rem; margin-top: .35rem; }
   .home-actions a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .8125rem; font-weight: 600; text-decoration: underline; }
-  .home-artwork { min-width: 0; padding: .9rem; border: 1px solid; border-radius: .8rem; }
+  .home-artwork { min-width: 0; padding: .9rem; border: 1px solid var(--border); border-radius: .8rem; background: var(--background); }
   .home-artwork h2 { font-size: .875rem; font-weight: 650; }
   .home-artwork-intro { margin-top: .2rem; font-size: .75rem; line-height: 1.5; }
-  .home-artwork-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; margin-top: .4rem; }
-  .home-artwork-list li { min-width: 0; }
-  .home-artwork-name { display: flex; justify-content: center; align-items: center; min-height: 2.75rem; margin-top: .15rem; font-size: .75rem; font-weight: 600; line-height: 1.35; text-align: center; text-decoration: underline; }
-  .home-artwork-rights { margin-top: .3rem; font-size: .625rem; line-height: 1.5; }
+  .home-artwork-list { display: grid; gap: .4rem; margin-top: .65rem; }
+  .home-artwork-list li { min-width: 0; padding-block: .35rem; }
+  .home-artwork-list li + li { border-top: 1px solid var(--border); }
   .home-section { margin-top: 2rem; }
   .home-directory { margin-top: 1.5rem; }
   .cards-section-head { margin-bottom: .85rem; }
@@ -111,7 +109,7 @@ const jsonLd = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: '
   .cards-section-head p { margin-top: .4rem; font-size: .8125rem; }
   .home-tool-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
   .home-tool-strip li { min-width: 0; }
-  .home-tool-strip a { display: flex; flex-direction: column; height: 100%; gap: .2rem; padding: .75rem; border: 1px solid; border-radius: .6rem; }
+  .home-tool-strip a { display: flex; flex-direction: column; height: 100%; gap: .2rem; padding: .75rem; border: 1px solid var(--border); border-radius: .6rem; background: var(--background); }
   .home-tool-strip a:hover strong { text-decoration: underline; }
   .home-tool-strip strong { font-size: .8125rem; font-weight: 650; }
   .home-tool-strip a > span { font-size: .75rem; line-height: 1.5; }
